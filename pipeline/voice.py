@@ -164,22 +164,78 @@ def tempo(a, f):
 
 
 # ------------------------------------------------------------------------- timing
-def whisper_words(audio, hinglish):
+_WM = {}
+
+
+def whisper_words(audio, hinglish, offset=0.0, vad=False):
     from faster_whisper import WhisperModel
     name = os.environ.get("WHISPER_MODEL") or ("small" if hinglish else "base.en")
-    wm = WhisperModel(name, device="cpu", compute_type="int8")
+    if name not in _WM:
+        _WM[name] = WhisperModel(name, device="cpu", compute_type="int8")
     a16 = np.interp(np.linspace(0, len(audio) - 1, int(len(audio) * 16000 / SR)), np.arange(len(audio)), audio).astype(np.float32)
-    kw = {"language": "hi"} if hinglish else {"language": "en"}
-    segs, _ = wm.transcribe(a16, word_timestamps=True, beam_size=5, vad_filter=False, condition_on_previous_text=False, **kw)
-    return [(w.word.strip(), w.start, w.end) for s in segs for w in (s.words or [])]
+    segs, _ = _WM[name].transcribe(a16, word_timestamps=True, beam_size=5, vad_filter=vad, condition_on_previous_text=False,
+                                   language="hi" if hinglish else "en")
+    return [(w.word.strip(), w.start + offset, w.end + offset) for s in segs for w in (s.words or [])]
 
 
-def align(keys, ww, total):
+def pause_split(audio, weights):
+    """Line boundaries from the pauses in one continuous take: pick len(weights)-1 silent gaps, in order, closest to
+    where the text lengths say each line should end (longer pauses preferred)."""
+    hop = int(SR * 0.01)
+    env = np.array([np.sqrt(np.mean(audio[i:i + hop] ** 2)) for i in range(0, len(audio) - hop, hop)])
+    thr = max(1e-4, np.percentile(env, 90) * 0.06)
+    quiet = env < thr
+    gaps, i = [], 0
+    while i < len(quiet):
+        if quiet[i]:
+            j = i
+            while j < len(quiet) and quiet[j]:
+                j += 1
+            if j - i >= 12 and i > 0 and j < len(quiet):  # >= 120 ms of silence inside the take
+                gaps.append(((i + j) / 2 * 0.01, (j - i) * 0.01, i * 0.01, j * 0.01))
+            i = j
+        else:
+            i += 1
+    total = len(audio) / SR
+    n = len(weights)
+    cum, acc = [], 0
+    for w in weights[:-1]:
+        acc += w; cum.append(total * acc / sum(weights))
+    G = len(gaps)
+    if G < n - 1:
+        return None
+    INF = 1e18
+    # dp[k][g]: best cost placing boundary k at gap g
+    dp = [[INF] * G for _ in range(n - 1)]
+    back = [[-1] * G for _ in range(n - 1)]
+    for g in range(G):
+        dp[0][g] = abs(gaps[g][0] - cum[0]) - 2.0 * gaps[g][1]
+    for k in range(1, n - 1):
+        best, bi = INF, -1
+        for g in range(G):
+            if g - 1 >= 0 and dp[k - 1][g - 1] < best:
+                best, bi = dp[k - 1][g - 1], g - 1
+            if bi >= 0:
+                dp[k][g] = best + abs(gaps[g][0] - cum[k]) - 2.0 * gaps[g][1]
+                back[k][g] = bi
+    g = min(range(G), key=lambda x: dp[n - 2][x])
+    chosen = []
+    for k in range(n - 2, -1, -1):
+        chosen.append(gaps[g]); g = back[k][g]
+    chosen.reverse()
+    bounds, start = [], 0.0
+    for gp in chosen:
+        bounds.append((start, gp[2])); start = gp[3]
+    bounds.append((start, total))
+    return bounds
+
+
+def align(keys, ww, total, lo0=None):
     """keys: normalised script tokens; ww: whisper (word, start, end). -> [(start, end)] per key, gaps interpolated."""
     n = len(keys)
     times = [None] * n
     b = [norm(w) for w, _, _ in ww]
-    for blk in difflib.SequenceMatcher(a=keys, b=b, autojunk=False).get_matching_blocks():
+    for blk in difflib.SequenceMatcher(a=keys, b=b, autojunk=False).get_matching_blocks() if keys and b else []:
         for k in range(blk.size):
             _, s, e = ww[blk.b + k]
             times[blk.a + k] = (s, e)
@@ -191,7 +247,7 @@ def align(keys, ww, total):
         j = i
         while j < n and times[j] is None:
             j += 1
-        lo = times[i - 1][1] if i > 0 else (ww[0][1] if ww else 0.0)
+        lo = times[i - 1][1] if i > 0 else (lo0 if lo0 is not None else (ww[0][1] if ww else 0.0))
         hi = times[j][0] if j < n else (ww[-1][2] if ww else total)
         hi = max(hi, lo + 0.08 * (j - i))
         wts = [max(2, len(keys[k])) for k in range(i, j)]
@@ -213,12 +269,26 @@ def build_timing(lines, hinglish, audio, ww):
             flat = [k for grp in ks for k in grp]
         else:
             flat = [norm(v) for v in voice.split()]
-        per_line.append((cap, groups, len(flat)))
+        per_line.append((cap, groups, flat, voice))
         keys += flat
     times, matched = align(keys, ww, total)
-    print(f"aligned {matched}/{len(keys)} words to the voice")
+    print(f"aligned {matched}/{len(keys)} words to the voice in one pass")
+    if matched < 0.8 * len(keys):
+        # Whisper drifted on the long take (common with Hinglish): cut the take into lines at its pauses,
+        # then transcribe and align each short line on its own.
+        bounds = pause_split(audio, [max(1, len(re.sub(r"\s", "", v))) for _, _, _, v in per_line])
+        if bounds:
+            times, got = [], 0
+            for (cap, groups, flat, _), (s0, s1) in zip(per_line, bounds):
+                chunk = audio[int(s0 * SR): int(s1 * SR)]
+                wl = whisper_words(chunk, hinglish, offset=s0, vad=False) if len(chunk) > SR * 0.3 else []
+                tl, m = align(flat, wl, s1, lo0=s0)
+                tl = [(max(s0, a), min(s1, max(a + 0.04, b))) for a, b in tl]
+                times += tl; got += m
+            print(f"per-line pass: {len(bounds)} lines cut at pauses, aligned {got}/{len(keys)} words")
     out, k = [], 0
-    for cap, groups, nk in per_line:
+    for cap, groups, flat, _ in per_line:
+        nk = len(flat)
         tt = times[k:k + nk]; k += nk
         words = []
         if groups is not None:
