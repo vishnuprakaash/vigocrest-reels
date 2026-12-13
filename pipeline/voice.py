@@ -117,8 +117,8 @@ class Indic:
         except ImportError:  # installed only when needed (a few minutes), so normal Gemini days stay fast
             print("installing the local voice (Indic Parler-TTS)...", flush=True)
             subprocess.run([sys.executable, "-m", "pip", "install", "-q", "torch", "--index-url", "https://download.pytorch.org/whl/cpu"], check=True)
-            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "git+https://github.com/huggingface/parler-tts.git",
-                            "protobuf>=5.28", "sentencepiece"], check=True)
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "git+https://github.com/huggingface/parler-tts.git"], check=True)
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "protobuf>=5.28", "sentencepiece"], check=True)
         import torch
         from parler_tts import ParlerTTSForConditionalGeneration
         from transformers import AutoTokenizer
