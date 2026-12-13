@@ -1,0 +1,7 @@
+out/
+__pycache__/
+*.pyc
+studio/node_modules/
+studio/public/*
+!studio/public/.keep
+.DS_Store

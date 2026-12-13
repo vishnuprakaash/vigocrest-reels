@@ -1,0 +1,686 @@
+[
+ {
+  "id": "nirma-3-rupees",
+  "pillar": "story",
+  "segments": [
+   "makers",
+   "shops"
+  ],
+  "hook": "He sold detergent at one-third the price",
+  "story": "Karsanbhai Patel made detergent in his Ahmedabad backyard in 1969 and sold it door to door from his cycle at about ₹3/kg, far below big brands. Lesson: price low only if your costs are lower too.",
+  "sources": [
+   {
+    "title": "Business Standard: Inventor of low-cost detergents",
+    "url": "https://www.business-standard.com/article/economy-policy/inventor-of-low-cost-detergents-110080400121_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "haldiram-thin-bhujia",
+  "pillar": "story",
+  "segments": [
+   "fnb",
+   "shops"
+  ],
+  "hook": "One small change built Haldiram's",
+  "story": "In Bikaner, Haldiram Ji made bhujia thinner, using moth flour; one product difference grew into a huge snack business. Lesson: one clear product difference beats copying.",
+  "sources": [
+   {
+    "title": "Business Standard: The Haldiram's story",
+    "url": "https://business-standard.com/companies/news/from-bikaneri-bhujia-to-india-s-top-snack-empire-the-haldiram-s-story-123090700593_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "lijjat-80-rupees",
+  "pillar": "story",
+  "segments": [
+   "home",
+   "makers"
+  ],
+  "hook": "Seven women, ₹80, and one rule",
+  "story": "Lijjat began in 1959 with ₹80 borrowed by seven women in Mumbai, refused charity and threw out any papad not good enough to sell. Lesson: quality rules from day one.",
+  "sources": [
+   {
+    "title": "WIPO: Lijjat, Pappadums and the path to empowerment",
+    "url": "https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "byjus-insolvency",
+  "pillar": "giants",
+  "segments": [
+   "freelancers",
+   "services"
+  ],
+  "hook": "From $22 billion to an insolvency court",
+  "story": "Byju's, once India's most valuable startup, was admitted to insolvency in July 2024 over about $19 million owed to the BCCI. Lesson: growth on borrowed money breaks on small unpaid dues.",
+  "sources": [
+   {
+    "title": "TechCrunch: Byju's faces insolvency proceedings",
+    "url": "https://techcrunch.com/2024/07/16/byjus-once-valued-at-22-billion-faces-insolvency-proceedings",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "tata-ford-jlr",
+  "pillar": "story",
+  "segments": [
+   "makers"
+  ],
+  "hook": "Ford mocked him. Nine years later...",
+  "story": "In 1999 Ford officials reportedly asked Tata why it entered cars at all; in 2008 Tata bought Jaguar Land Rover from Ford for $2.3 billion. Lesson: let results answer insults.",
+  "sources": [
+   {
+    "title": "ThePrint: Tata, Ford and Jaguar Land Rover",
+    "url": "https://theprint.in/economy/humiliated-by-ford-ratan-tata-got-revenge-by-buying-jaguar-and-land-rover/2305753",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "chik-1-rupee-sachet",
+  "pillar": "tips",
+  "segments": [
+   "shops",
+   "makers"
+  ],
+  "hook": "Shampoo for ₹1 changed rural India",
+  "story": "Chik made shampoo affordable in ₹1 sachets and is credited with the sachet revolution. Lesson: price the first try, not the bottle.",
+  "sources": [
+   {
+    "title": "Business Standard: Chik shampoo in new avatar",
+    "url": "https://www.business-standard.com/article/press-releases/chik-shampoo-in-new-avatar-111091400108_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "dabbawala-reliability",
+  "pillar": "tips",
+  "segments": [
+   "services",
+   "fnb"
+  ],
+  "hook": "Lakhs of lunches a day, almost no mistakes",
+  "story": "Mumbai's dabbawalas sell one thing: reliability, using a simple colour and number code that Harvard studied. Lesson: a simple system beats talent.",
+  "sources": [
+   {
+    "title": "The World: What Harvard learned from the dabbawalas",
+    "url": "https://theworld.org/stories/2014/04/16/what-harvard-learned-studying-indias-lunch-box-delivery-system-0",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "flipkart-cod",
+  "pillar": "tips",
+  "segments": [
+   "shops",
+   "freelancers"
+  ],
+  "hook": "Remove the one fear that stops buyers",
+  "story": "Flipkart let people pay cash on delivery; it quickly became a large share of sales. Lesson: find the fear that stops the first purchase and remove it.",
+  "sources": [
+   {
+    "title": "Business Standard: Flipkart cash on delivery",
+    "url": "https://www.business-standard.com/article/management/cash-on-delivery-110071900074_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "zomato-scanned-menus",
+  "pillar": "tips",
+  "segments": [
+   "fnb",
+   "freelancers"
+  ],
+  "hook": "Zomato started with scanned menu cards",
+  "story": "In 2008 Foodiebay was just scanned Delhi menu cards with plain links and no search. Lesson: start ugly, start now.",
+  "sources": [
+   {
+    "title": "Entrepreneur India: The Zomato story",
+    "url": "https://india.entrepreneur.com/news-and-trends/from-featuring-scanned-restaurant-menu-cards-to-ipo-the/377361",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "nykaa-at-49",
+  "pillar": "tips",
+  "segments": [
+   "freelancers",
+   "shops"
+  ],
+  "hook": "She started over at 49",
+  "story": "Falguni Nayar left a top banking job and launched Nykaa in 2012 at 49; it listed as a profitable company about nine years later. Lesson: it's not too late.",
+  "sources": [
+   {
+    "title": "Business Today: Falguni Nayar and Nykaa",
+    "url": "https://www.businesstoday.in/amp/magazine/business-today-leaders/story/mpw-2023-why-falguni-nayar-turned-entrepreneur-with-nykaa-at-49-408931-2023-12-11",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "cash-269st-ramesh",
+  "pillar": "money",
+  "segments": [
+   "fnb",
+   "services"
+  ],
+  "hook": "₹2 lakh cash can cost ₹2 lakh",
+  "story": "Ramesh the caterer takes ₹2.5 lakh cash for one wedding order. Section 269ST bars ₹2 lakh+ cash from one person per day/transaction/event; penalty under 271DA equals the amount.",
+  "sources": [
+   {
+    "title": "Income Tax Department: Mode of receipts and payments",
+    "url": "https://www.incometaxindia.gov.in/w/mode-of-receipts-and-payments",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "gstr3b-late-fee",
+  "pillar": "money",
+  "segments": [
+   "shops",
+   "services",
+   "makers"
+  ],
+  "hook": "The GST return you forgot costs money",
+  "story": "A late GSTR-3B adds a late fee (capped at ₹1,000 for small taxpayers, ₹500 for nil returns per CGST+SGST; check current caps) plus interest. A monthly reminder habit avoids it.",
+  "sources": [
+   {
+    "title": "CAclubindia: CBIC notification 19/2021 on GSTR-3B late fees",
+    "url": "https://www.caclubindia.com/news/cbic-rationalizes-late-fee-for-delay-filing-return-form-gstr-3b-20278.asp",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "udyam-is-free",
+  "pillar": "money",
+  "segments": [
+   "home",
+   "services",
+   "makers",
+   "freelancers"
+  ],
+  "hook": "Never pay an agent for this",
+  "story": "Udyam (MSME) registration on the government portal is free, yet agents and look-alike sites charge for it. Lesson: register yourself on the official site.",
+  "sources": [
+   {
+    "title": "Udyam Registration portal",
+    "url": "https://udyamregistration.gov.in/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "pmsby-20-rupees",
+  "pillar": "money",
+  "segments": [
+   "shops",
+   "services",
+   "home"
+  ],
+  "hook": "₹20 a year that protects your shop",
+  "story": "PMSBY gives ₹2 lakh accidental death/disability cover for ₹20 a year, ages 18 to 70, via your bank. One accident without cover can close a small business.",
+  "sources": [
+   {
+    "title": "ICICI Bank: PMSBY",
+    "url": "https://www.icici.bank.in/personal-banking/insurance/government-schemes/pmsby",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "upi-no-mdr",
+  "pillar": "money",
+  "segments": [
+   "shops",
+   "fnb"
+  ],
+  "hook": "Still saying \"cash only, UPI is costly\"?",
+  "story": "Since 1 January 2020 there is no MDR on UPI and RuPay debit payments to merchants. Refusing UPI loses customers for nothing.",
+  "sources": [
+   {
+    "title": "Business Standard: No MDR on UPI and RuPay from 1 January 2020",
+    "url": "https://business-standard.com/amp/article/news-ani/no-mdr-charge-on-payment-via-rupay-debit-card-upi-upi-qr-code-from-jan-1-119123100145_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "restaurant-gst-no-itc",
+  "pillar": "money",
+  "segments": [
+   "fnb"
+  ],
+  "hook": "Why restaurants can't claim this GST credit",
+  "story": "Standalone restaurants charge 5% GST without input tax credit, so GST paid on supplies is a cost. Lesson: price menus knowing ITC isn't available.",
+  "sources": [
+   {
+    "title": "Razorpay: GST on food and restaurants",
+    "url": "https://razorpay.com/learn/gst-on-food-and-restaurants/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "presumptive-44ada",
+  "pillar": "money",
+  "segments": [
+   "professionals",
+   "freelancers"
+  ],
+  "hook": "Doctors can declare half their receipts as income",
+  "story": "Under Section 44ADA, eligible professionals with receipts up to ₹75 lakh (with mostly digital receipts) can declare 50% as income. Lesson: know the simpler scheme before you overpay for paperwork.",
+  "sources": [
+   {
+    "title": "Business Standard: Section 44AD vs 44ADA explainer",
+    "url": "https://www.business-standard.com/amp/economy/news/explainer-difference-between-section-44ad-and-section-44ada-of-i-t-act-125091601204_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "chai-10-rupees",
+  "pillar": "math",
+  "segments": [
+   "fnb"
+  ],
+  "hook": "What a ₹10 chai really earns",
+  "story": "Worked example: milk, tea, sugar, gas and cups per cup vs ₹10-15 price, then daily volume. Use real Amul/local prices on the day and label as an example.",
+  "sources": [
+   {
+    "title": "Business Today: Amul and Mother Dairy milk prices, May 2026",
+    "url": "https://www.businesstoday.in/personal-finance/news/story/amul-mother-dairy-raise-milk-prices-by-rs-2-per-litre-from-may-14-check-new-rates-here-531378-2026-05-14",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "pani-puri-profit",
+  "pillar": "math",
+  "segments": [
+   "fnb"
+  ],
+  "hook": "A pani puri cart's real profit",
+  "story": "Worked example: cost of one plate, plates per evening, cart costs and wastage. Needs on-the-day input prices from two sources.",
+  "sources": [],
+  "added": "2026-12-13",
+  "checked": "",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "tiffin-100-thali",
+  "pillar": "math",
+  "segments": [
+   "home",
+   "fnb"
+  ],
+  "hook": "Home tiffin: ₹100 thali, how much stays?",
+  "story": "Worked example: ingredients, LPG, packing, delivery per meal. LPG price from the oil company site on the day.",
+  "sources": [
+   {
+    "title": "To find on the day: IOCL LPG price page",
+    "url": "https://iocl.com/prices-of-petroleum-products",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "tailor-alterations",
+  "pillar": "math",
+  "segments": [
+   "services"
+  ],
+  "hook": "Why the tailor earns more on alterations",
+  "story": "Worked example: minutes per job vs price; alterations beat new stitching per hour. Needs two sources for typical rates.",
+  "sources": [],
+  "added": "2026-12-13",
+  "checked": "",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "photocopy-shop",
+  "pillar": "math",
+  "segments": [
+   "shops",
+   "services"
+  ],
+  "hook": "The photocopy shop's hidden money maker",
+  "story": "Worked example: per-page cost (paper, toner, power) vs ₹2 a page, and what lamination/printing adds.",
+  "sources": [],
+  "added": "2026-12-13",
+  "checked": "",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "maggi-320-crore",
+  "pillar": "wwyd",
+  "segments": [
+   "fnb",
+   "makers"
+  ],
+  "hook": "Burn ₹320 crore of your own product?",
+  "story": "In 2015 Nestlé India withdrew Maggi and destroyed stock worth about ₹320 crore, then relaunched. What would you do?",
+  "sources": [
+   {
+    "title": "FoodNavigator: Nestlé India to destroy Maggi stock",
+    "url": "https://www.foodnavigator.com/Article/2015/06/16/Nestle-estimates-cost-of-withdrawn-Maggi-stock/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "infosys-1-million",
+  "pillar": "wwyd",
+  "segments": [
+   "freelancers",
+   "services"
+  ],
+  "hook": "Sell for $1 million, or keep going?",
+  "story": "In 1990 Infosys founders discussed selling for $1 million; Murthy offered to buy the others out and they stayed. What would you do?",
+  "sources": [
+   {
+    "title": "Sramana Mitra: Narayana Murthy's NYU speech",
+    "url": "https://www.sramanamitra.com/2007/07/06/narayan-murthys-speech-at-nyu-part-3/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "cadbury-worms",
+  "pillar": "wwyd",
+  "segments": [
+   "fnb",
+   "shops",
+   "makers"
+  ],
+  "hook": "Worms in your best-selling chocolate",
+  "story": "In October 2003 worms were found in Dairy Milk; Cadbury changed its packaging and ran a trust campaign, recovering by 2004. What would you do?",
+  "sources": [
+   {
+    "title": "Business Standard: Cadbury recovers from worm shock",
+    "url": "https://www.business-standard.com/article/companies/cadbury-recovers-from-worm-shock-104070301003_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "zerodha-zero-brokerage",
+  "pillar": "wwyd",
+  "segments": [
+   "services",
+   "professionals"
+  ],
+  "hook": "Give your main product away free?",
+  "story": "In December 2015 Zerodha made equity delivery brokerage free for retail investors. What would you do?",
+  "sources": [
+   {
+    "title": "Zerodha: Going zero brokerage",
+    "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "sudha-murty-10000",
+  "pillar": "wwyd",
+  "segments": [
+   "freelancers",
+   "home"
+  ],
+  "hook": "Hand ₹10,000 savings to a failed founder?",
+  "story": "In 1981 Sudha Murty gave ₹10,000 of her ₹10,250 savings to start Infosys after his first venture had failed. What would you do?",
+  "sources": [
+   {
+    "title": "Business Standard: Sudha Murty on the ₹10,000",
+    "url": "https://www.business-standard.com/india-news/took-risk-when-i-gave-narayana-rs-10-000-to-start-infosys-sudha-murty-124031500782_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "kodak-digital-camera",
+  "pillar": "giants",
+  "segments": [
+   "makers",
+   "shops"
+  ],
+  "hook": "Kodak invented the thing that killed it",
+  "story": "A Kodak engineer built the first digital camera in 1975; bosses sat on it. Kodak filed for bankruptcy in 2012.",
+  "sources": [
+   {
+    "title": "Business Insider: Kodak and the first digital camera",
+    "url": "https://www.businessinsider.in/tech/this-man-invented-the-digital-camera-in-1975-and-his-bosses-at-kodak-never-let-it-see-the-light-of-day/articleshow/48520882.cms",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "nokia-sold",
+  "pillar": "giants",
+  "segments": [
+   "shops",
+   "makers"
+  ],
+  "hook": "Every Indian had a Nokia. Then...",
+  "story": "Nokia sold its phone business to Microsoft in 2013 for €5.44 billion including patents, after missing the smartphone shift.",
+  "sources": [
+   {
+    "title": "Microsoft: Acquisition of Nokia's devices business",
+    "url": "https://news.microsoft.com/source/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "jet-airways-grounded",
+  "pillar": "giants",
+  "segments": [
+   "services"
+  ],
+  "hook": "Every plane grounded in one night",
+  "story": "Jet Airways stopped flying on 17 April 2019 under heavy debt, with 20,000+ jobs at stake.",
+  "sources": [
+   {
+    "title": "Al Jazeera: Jet Airways suspends all operations",
+    "url": "https://www.aljazeera.com/economy/2019/4/17/indias-debt-ridden-jet-airways-suspends-all-operations",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "kingfisher-licence",
+  "pillar": "giants",
+  "segments": [
+   "services",
+   "fnb"
+  ],
+  "hook": "The airline that lived like a king",
+  "story": "Kingfisher Airlines lost its licence in October 2012 with heavy debt and unpaid salaries.",
+  "sources": [
+   {
+    "title": "Business Standard: Kingfisher Airlines loses licence",
+    "url": "https://www.business-standard.com/amp/article/companies/kingfisher-airlines-loses-licence-to-fly-112102100028_1.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ },
+ {
+  "id": "ambassador-halted",
+  "pillar": "giants",
+  "segments": [
+   "makers"
+  ],
+  "hook": "India's car stopped being made",
+  "story": "Hindustan Motors halted Ambassador production in 2014, citing low demand, funds shortage and liabilities.",
+  "sources": [
+   {
+    "title": "CNN Money: Ambassador production halted",
+    "url": "https://money.cnn.com/2014/05/26/autos/india-ambassador-car/index.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "added": "2026-12-13",
+  "checked": "2026-12-13",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "concept doc"
+ }
+]

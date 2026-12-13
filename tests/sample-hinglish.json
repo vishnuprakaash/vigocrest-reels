@@ -1,0 +1,303 @@
+{
+ "date": "sample-hinglish",
+ "title": "₹2 lakh cash can cost you ₹2 lakh",
+ "topic_id": "cash-269st-ramesh",
+ "pillar": "money",
+ "segment": "fnb",
+ "segments": [
+  "fnb",
+  "services"
+ ],
+ "language": "hinglish",
+ "music": "lofi-warm",
+ "lines": [
+  {
+   "voice": "पूरा payment cash में? पूरा penalty में।",
+   "caption": "Poora payment cash mein? Poora penalty mein."
+  },
+  {
+   "voice": "अगर आप catering, decoration या कोई भी बड़ा order cash में लेते हैं, तो ये story ध्यान से सुनिए।",
+   "caption": "Agar aap catering, decoration ya koi bhi bada order cash mein lete hain, toh ye story dhyan se suniye."
+  },
+  {
+   "voice": "ये हैं रमेश। Catering का छोटा सा business है।",
+   "caption": "Ye hain Ramesh. Catering ka chhota sa business hai."
+  },
+  {
+   "voice": "एक दिन phone आता है। एक शादी का order, ढाई लाख रुपये का।",
+   "caption": "Ek din phone aata hai. Ek shaadi ka order, ₹2.5 lakh ka."
+  },
+  {
+   "voice": "Customer कहता है, पूरा payment cash में ले लो। रमेश खुश।",
+   "caption": "Customer kehta hai, poora payment cash mein le lo. Ramesh khush."
+  },
+  {
+   "voice": "लेकिन Income Tax का एक rule है, जो बहुत लोगों को पता ही नहीं।",
+   "caption": "Lekin Income Tax ka ek rule hai, jo bahut logon ko pata hi nahi."
+  },
+  {
+   "voice": "किसी एक इंसान से, एक दिन में, दो लाख या उससे ज़्यादा cash नहीं ले सकते।",
+   "caption": "Kisi ek insaan se, ek din mein, ₹2 lakh ya usse zyada cash nahi le sakte."
+  },
+  {
+   "voice": "और एक ही event के लिए भी यही limit है, चाहे payment अलग अलग दिन आए।",
+   "caption": "Aur ek hi event ke liye bhi yahi limit hai, chahe payment alag alag din aaye."
+  },
+  {
+   "voice": "तोड़ा, तो penalty पूरी रक़म के बराबर। यानी ढाई लाख का order, और ढाई लाख की penalty।",
+   "caption": "Toda, toh penalty poori rakam ke barabar. Yaani ₹2.5 lakh ka order, aur ₹2.5 lakh ki penalty."
+  },
+  {
+   "voice": "और ये penalty लेने वाले पर लगती है, देने वाले पर नहीं। यानी रमेश पर।",
+   "caption": "Aur ye penalty lene wale par lagti hai, dene wale par nahi. Yaani Ramesh par."
+  },
+  {
+   "voice": "रमेश ने सोचा, आज एक लाख ले लूँगा, कल डेढ़ लाख।",
+   "caption": "Ramesh ne socha, aaj ₹1 lakh le lunga, kal ₹1.5 lakh."
+  },
+  {
+   "voice": "पर order तो एक ही शादी का है। Rule फिर भी लागू।",
+   "caption": "Par order toh ek hi shaadi ka hai. Rule phir bhi laagu."
+  },
+  {
+   "voice": "तो रमेश ने customer से कहा, cash में बस थोड़ा सा दीजिए, बाक़ी UPI या bank transfer से।",
+   "caption": "Toh Ramesh ne customer se kaha, cash mein bas thoda sa dijiye, baaki UPI ya bank transfer se."
+  },
+  {
+   "voice": "ना penalty का डर, और हर रुपये का पक्का record भी।",
+   "caption": "Na penalty ka darr, aur har rupaye ka pakka record bhi."
+  },
+  {
+   "voice": "तो याद रखिए। एक customer, एक दिन या एक event, दो लाख या ज़्यादा? Cash मत लो।",
+   "caption": "Toh yaad rakhiye. Ek customer, ek din ya ek event, ₹2 lakh ya zyada? Cash mat lo."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "notes",
+   "label": "CASH",
+   "action": "slam",
+   "stamp": "PENALTY",
+   "stamp_at": "penalty"
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "characters": [
+    {
+     "who": "ramesh",
+     "x": 40,
+     "expression": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "plate",
+     "x": 72,
+     "at": "catering"
+    }
+   ],
+   "sign": "RAMESH CATERERS"
+  },
+  {
+   "from_line": 3,
+   "kind": "character",
+   "who": "ramesh",
+   "expression": "happy",
+   "gesture": "none",
+   "bubble": "₹2.5 lakh order!",
+   "bubble_at": "shaadi",
+   "props": [
+    {
+     "type": "phone",
+     "label": "ORDER",
+     "sub": "Wedding",
+     "at": "phone"
+    }
+   ],
+   "change": [
+    {
+     "at": "khush",
+     "expression": "happy",
+     "gesture": "cheer"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Customer",
+     "icon": "person"
+    },
+    {
+     "label": "Ramesh",
+     "icon": "cashbox",
+     "value": "₹2.5 lakh cash",
+     "value_at": "cash",
+     "tone": "gain"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "poora",
+     "item": "note",
+     "count": 7,
+     "label": "CASH"
+    }
+   ]
+  },
+  {
+   "from_line": 5,
+   "kind": "headline",
+   "paper": "THE MARKET DAILY",
+   "date": "INCOME TAX RULE",
+   "text": "₹2 lakh or more in cash from one person? Not allowed",
+   "icon": "doc",
+   "icon_label": "TAX"
+  },
+  {
+   "from_line": 7,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "Day 1",
+     "label": "₹1 lakh cash",
+     "icon": "notes",
+     "at": "limit"
+    },
+    {
+     "year": "Day 2",
+     "label": "₹1.5 lakh cash",
+     "icon": "notes",
+     "at": "alag"
+    },
+    {
+     "year": "Same wedding",
+     "label": "Total ₹2.5 lakh",
+     "icon": "warning",
+     "tone": "down",
+     "at": "aaye"
+    }
+   ]
+  },
+  {
+   "from_line": 8,
+   "kind": "counter",
+   "from": 0,
+   "to": 250000,
+   "prefix": "₹",
+   "label": "Penalty",
+   "at": "penalty",
+   "tone": "loss",
+   "icon": "doc",
+   "icon_label": "PENALTY"
+  },
+  {
+   "from_line": 9,
+   "kind": "character",
+   "who": "ramesh",
+   "expression": "worried",
+   "gesture": "none",
+   "change": [
+    {
+     "at": "Ramesh",
+     "expression": "shocked",
+     "gesture": "shrug"
+    }
+   ]
+  },
+  {
+   "from_line": 10,
+   "kind": "split",
+   "mode": "vs",
+   "title": "Ramesh's trick",
+   "left": {
+    "label": "Today",
+    "icon": "calendar",
+    "icon_label": "1",
+    "icon_sub": "DAY",
+    "value": "₹1 lakh"
+   },
+   "right": {
+    "label": "Tomorrow",
+    "icon": "calendar",
+    "icon_label": "2",
+    "icon_sub": "DAY",
+    "value": "₹1.5 lakh",
+    "at": "kal"
+   },
+   "reveal": {
+    "side": "left",
+    "at": "laagu",
+    "text": "Same wedding = same rule"
+   }
+  },
+  {
+   "from_line": 12,
+   "kind": "object",
+   "item": "phone",
+   "label": "₹2.5L",
+   "sub": "UPI received",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "bank",
+     "label": "BANK",
+     "at": "bank"
+    },
+    {
+     "item": "check",
+     "at": "record"
+    }
+   ]
+  },
+  {
+   "from_line": 14,
+   "kind": "character",
+   "who": "ramesh",
+   "expression": "confident",
+   "gesture": "point",
+   "bubble": "Cash mat lo!",
+   "bubble_at": "Cash"
+  }
+ ],
+ "cover": {
+  "title": "Cash order, full penalty",
+  "key": "penalty",
+  "key_color": "red",
+  "who": "ramesh",
+  "expression": "shocked",
+  "bg": "forest",
+  "tag": "MONEY MISTAKE"
+ },
+ "caption": "Took a big order in cash? Under the Income Tax rules you can't receive ₹2 lakh or more in cash from one person in a day, for one transaction, or for one event. The penalty equals the amount, and it's on the receiver. Save this for your next big order.",
+ "hashtags": [
+  "#smallbusiness",
+  "#incometax",
+  "#caterers",
+  "#cashpayment",
+  "#upi",
+  "#moneytips",
+  "#vigocrest"
+ ],
+ "sources": [
+  {
+   "title": "Income Tax Department: Mode of receipts and payments",
+   "url": "https://www.incometaxindia.gov.in/w/mode-of-receipts-and-payments",
+   "claims": "₹2 lakh+ cash barred from one person in a day, for a single transaction, or for transactions of one event/occasion; penalty 100% of the amount (271DA)"
+  },
+  {
+   "title": "TaxClue: Section 186 of the Income-tax Act 2025 (successor to 269ST)",
+   "url": "https://taxclue.in/blog/section-186-income-tax-act-2025-cash-receipt-limit/",
+   "claims": "same three limbs under the new Act in force from 1 April 2026; penalty equal to the amount (section 451) on the recipient; wedding vendor example"
+  }
+ ],
+ "_fact_check_notes": "SAMPLE for review. The Income-tax Act 2025 replaced the 1961 Act on 1 April 2026 and renumbered 269ST as section 186 (penalty section 451), so the reel says 'Income Tax rule' and quotes no section number. Ramesh is a fictional example. Both sources agree on the three limbs and the penalty equal to the amount on the receiver."
+}

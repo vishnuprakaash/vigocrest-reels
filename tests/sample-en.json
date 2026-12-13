@@ -1,0 +1,260 @@
+{
+ "date": "sample-en",
+ "title": "He sold detergent for just ₹3 a kilo",
+ "pillar": "story",
+ "segment": "shops",
+ "segments": [
+  "makers",
+  "shops"
+ ],
+ "language": "en",
+ "music": "docu-pluck",
+ "lines": [
+  "He sold detergent for just {₹3|three rupees} a kilo.",
+  "If you run a small shop and think big brands can't be beaten on price, this story is for you.",
+  "It's {1969|nineteen sixty-nine}, in a small house near {Ahmedabad|अहमदाबाद}.",
+  "{Karsanbhai Patel|करसनभाई पटेल} is {24|twenty-four}, he studied chemistry, and he has a steady day job.",
+  "But he notices something. Washing powder from the big brands is too costly for most families.",
+  "So in his backyard, he starts mixing his own detergent powder by hand.",
+  "He doesn't quit his job. Every morning he packs the powder and sells it while cycling to work.",
+  "His price? Just {₹3|three rupees} a kilo, when popular brands cost several times more.",
+  "And he adds a promise: if it doesn't work, you get your money back.",
+  "People try it because it's cheap. They buy it again because it works.",
+  "That backyard powder becomes {Nirma|निरमा}, and it spreads across India.",
+  "But here's the part most people miss.",
+  "Low price alone didn't win. He kept his costs low, so even at three rupees, every packet still made money.",
+  "So before you cut your price to fight a big competitor, ask one question.",
+  "Can my costs go lower too? Because cheap only wins when it's still profitable."
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "packet",
+   "label": "DETERGENT",
+   "sub": "₹3/kg",
+   "action": "slam"
+  },
+  {
+   "from_line": 1,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Your shop",
+    "icon": "shop",
+    "icon_label": "KIRANA"
+   },
+   "right": {
+    "label": "Big brand",
+    "icon": "factory"
+   }
+  },
+  {
+   "from_line": 2,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Ahmedabad",
+     "label": "Near Ahmedabad",
+     "at": "Ahmedabad"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "character",
+   "who": {
+    "name": "Karsanbhai",
+    "look": "young_man",
+    "outfit": "cream",
+    "mustache": true
+   },
+   "expression": "confident",
+   "gesture": "none",
+   "props": [
+    {
+     "type": "doc",
+     "label": "BSc",
+     "sub": "Chemistry",
+     "at": "chemistry"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "chart",
+   "type": "bar",
+   "title": "Too costly",
+   "items": [
+    {
+     "label": "Family budget",
+     "value": 4,
+     "display": "tight",
+     "tone": "gain"
+    },
+    {
+     "label": "Big brand powder",
+     "value": 9,
+     "display": "costly",
+     "tone": "loss",
+     "at": "costly"
+    }
+   ]
+  },
+  {
+   "from_line": 5,
+   "kind": "object",
+   "item": "sack",
+   "label": "POWDER",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "box",
+     "label": "",
+     "at": "hand"
+    }
+   ]
+  },
+  {
+   "from_line": 6,
+   "kind": "diorama",
+   "setting": "street",
+   "characters": [
+    {
+     "who": {
+      "name": "Karsanbhai",
+      "look": "young_man",
+      "outfit": "cream",
+      "mustache": true
+     },
+     "x": 30,
+     "expression": "happy",
+     "gesture": "wave"
+    }
+   ],
+   "props": [
+    {
+     "type": "cycle",
+     "x": 62,
+     "y": 70,
+     "size": 260,
+     "at": "cycling"
+    }
+   ]
+  },
+  {
+   "from_line": 7,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "His powder",
+    "icon": "packet",
+    "icon_label": "₹3/kg",
+    "value": "₹3",
+    "tone": "gain"
+   },
+   "right": {
+    "label": "Popular brands",
+    "icon": "packet",
+    "icon_label": "BRAND",
+    "value": "Several times more",
+    "tone": "loss",
+    "at": "popular"
+   }
+  },
+  {
+   "from_line": 8,
+   "kind": "object",
+   "item": "shield",
+   "label": "MONEY BACK",
+   "action": "zoom"
+  },
+  {
+   "from_line": 10,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Ahmedabad",
+     "label": "Nirma"
+    }
+   ],
+   "spread": 34,
+   "spread_at": "spreads"
+  },
+  {
+   "from_line": 11,
+   "kind": "chart",
+   "type": "stack",
+   "prefix": "₹",
+   "total": 3,
+   "total_label": "₹3 a kilo",
+   "items": [
+    {
+     "label": "Low-cost making",
+     "value": 2.2,
+     "display": "kept low",
+     "at": "costs"
+    },
+    {
+     "label": "Still a profit",
+     "value": 0.8,
+     "display": "✓",
+     "at": "money"
+    }
+   ]
+  },
+  {
+   "from_line": 13,
+   "kind": "character",
+   "who": "ramesh",
+   "expression": "thinking",
+   "gesture": "chin",
+   "change": [
+    {
+     "at": "Can",
+     "expression": "confident",
+     "gesture": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "price_tag",
+     "label": "₹?",
+     "at": "price"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "₹3 beat the giants",
+  "key": "beat",
+  "item": "packet",
+  "item_label": "₹3/kg",
+  "bg": "cream",
+  "tag": "STORY"
+ },
+ "caption": "In 1969 a young chemist near Ahmedabad made detergent in his backyard and sold it for ₹3 a kilo from his cycle. The real lesson isn't 'be cheap'. It's 'be cheap to make'. Would your shop survive a price war?",
+ "hashtags": [
+  "#smallbusiness",
+  "#businessstory",
+  "#nirma",
+  "#pricing",
+  "#kirana",
+  "#entrepreneurindia",
+  "#vigocrest"
+ ],
+ "sources": [
+  {
+   "title": "Business Standard: Inventor of low-cost detergents",
+   "url": "https://www.business-standard.com/article/economy-policy/inventor-of-low-cost-detergents-110080400121_1.html",
+   "claims": "1969, age 24, backyard, BSc chemistry, kept day job, sold while cycling to work, ₹3/kg at one-third of the cheapest popular brand, money-back guarantee"
+  },
+  {
+   "title": "YourStory: Karsanbhai Patel's Nirma story",
+   "url": "https://yourstory.com/2016/08/karsanbhai-patel-nirma",
+   "claims": "1969, backyard in Khokhra near Ahmedabad, ₹3/kg door to door while other brands were about ₹13/kg, brand named after his daughter Nirma"
+  }
+ ],
+ "_fact_check_notes": "SAMPLE for review. Both sources agree on 1969, backyard near Ahmedabad and ₹3/kg. BS says one-third of the cheapest popular brand, YourStory says others were about ₹13/kg, so the script says 'several times more'. 'Kept costs low' is the widely reported low-cost-manufacturing model; worded as the lesson, not a quoted figure. Chart values in scene 11 are illustrative and labelled without numbers.",
+ "topic_id": "nirma-3-rupees"
+}
