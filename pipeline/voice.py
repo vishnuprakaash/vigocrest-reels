@@ -116,9 +116,18 @@ class Indic:
             import parler_tts  # noqa: F401
         except ImportError:  # installed only when needed (a few minutes), so normal Gemini days stay fast
             print("installing the local voice (Indic Parler-TTS)...", flush=True)
-            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "torch", "--index-url", "https://download.pytorch.org/whl/cpu"], check=True)
-            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "git+https://github.com/huggingface/parler-tts.git"], check=True)
-            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "protobuf>=5.28", "sentencepiece"], check=True)
+            pip = [sys.executable, "-m", "pip", "install", "-q"]
+            subprocess.run(pip + ["git+https://github.com/huggingface/parler-tts.git"], check=True)
+            subprocess.run(pip + ["-U", "protobuf>=5.28", "sentencepiece"], check=True)
+            # parler pulls CUDA builds of torch/torchaudio; swap in the matching CPU builds (as curiouslydesi does)
+            import importlib.metadata as md
+            tv = md.version("torch").split("+")[0]
+            try:
+                av = md.version("torchaudio").split("+")[0]
+            except md.PackageNotFoundError:
+                av = tv
+            subprocess.run(pip + ["--force-reinstall", "--no-deps", f"torch=={tv}", f"torchaudio=={av}",
+                                  "--index-url", "https://download.pytorch.org/whl/cpu"], check=True)
         import torch
         from parler_tts import ParlerTTSForConditionalGeneration
         from transformers import AutoTokenizer
