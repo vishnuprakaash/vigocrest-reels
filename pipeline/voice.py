@@ -57,6 +57,32 @@ def norm(w):
     return re.sub(r"[^a-z0-9ऀ-ॿ]", "", w)
 
 
+# Whisper writes Hinglish in Devanagari ("पेमेंट") while the script may say "payment", and it spells loosely
+# ("केश" for "कैश"). Matching is done on a consonant skeleton common to both scripts.
+_DEV = {"क": "k", "ख": "k", "ग": "g", "घ": "g", "ङ": "n", "च": "C", "छ": "C", "ज": "j", "झ": "j", "ञ": "n",
+        "ट": "t", "ठ": "t", "ड": "d", "ढ": "d", "ण": "n", "त": "t", "थ": "t", "द": "d", "ध": "d", "न": "n",
+        "प": "p", "फ": "f", "ब": "b", "भ": "b", "म": "m", "य": "", "र": "r", "ल": "l", "व": "v", "श": "s",
+        "ष": "s", "स": "s", "ह": "", "ं": "n", "ॅ": "", "ऍ": "", "़": ""}
+_ROM = [("chh", "C"), ("ch", "C"), ("sh", "s"), ("ph", "f"), ("kh", "k"), ("gh", "g"), ("th", "t"), ("dh", "d"),
+        ("bh", "b"), ("jh", "j"), ("q", "k"), ("ck", "k"), ("c", "k"), ("w", "v"), ("z", "j"), ("x", "ks")]
+
+
+def phon(w):
+    w = w.lower().replace("ड़", "r").replace("ढ़", "r")
+    out = []
+    for ch in w:
+        if "ऀ" <= ch <= "ॿ":
+            out.append(_DEV.get(ch, ""))  # vowels, matras, halant: dropped
+        else:
+            out.append(ch)
+    w = "".join(out)
+    for a, b in _ROM:
+        w = w.replace(a, b)
+    w = re.sub(r"[aeiouyh]", "", w)
+    w = re.sub(r"(.)\1+", r"\1", w)
+    return w or "_"
+
+
 # ------------------------------------------------------------------------- engines
 def _decode(data):
     if isinstance(data, str):
@@ -230,15 +256,46 @@ def pause_split(audio, weights):
     return bounds
 
 
+def _near(a, b, i0, i1, j0, j1):
+    """Ordered near-matches between a[i0:i1] and b[j0:j1] (small LCS with a similarity test)."""
+    n, m = i1 - i0, j1 - j0
+    if n <= 0 or m <= 0 or n * m > 40000:
+        return []
+    ok = lambda x, y: x != "_" and y != "_" and difflib.SequenceMatcher(a=x, b=y).ratio() >= 0.6
+    D = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            D[i][j] = max(D[i + 1][j], D[i][j + 1], D[i + 1][j + 1] + 1 if ok(a[i0 + i], b[j0 + j]) else 0)
+    out, i, j = [], 0, 0
+    while i < n and j < m:
+        if ok(a[i0 + i], b[j0 + j]) and D[i][j] == D[i + 1][j + 1] + 1:
+            out.append((i0 + i, j0 + j)); i += 1; j += 1
+        elif D[i + 1][j] >= D[i][j + 1]:
+            i += 1
+        else:
+            j += 1
+    return out
+
+
 def align(keys, ww, total, lo0=None):
     """keys: normalised script tokens; ww: whisper (word, start, end). -> [(start, end)] per key, gaps interpolated."""
     n = len(keys)
     times = [None] * n
-    b = [norm(w) for w, _, _ in ww]
-    for blk in difflib.SequenceMatcher(a=keys, b=b, autojunk=False).get_matching_blocks() if keys and b else []:
-        for k in range(blk.size):
-            _, s, e = ww[blk.b + k]
-            times[blk.a + k] = (s, e)
+    b = [phon(norm(w)) for w, _, _ in ww]
+    a = [phon(k) for k in keys]
+    pairs = []
+    for blk in difflib.SequenceMatcher(a=a, b=b, autojunk=False).get_matching_blocks() if keys and b else []:
+        pairs += [(blk.a + k, blk.b + k) for k in range(blk.size)]
+    # between exact anchors, also take near matches ("dkrtn" ~ "dkrsn"), keeping order
+    full, prev = [], (-1, -1)
+    for nxt in pairs + [(len(a), len(b))]:
+        full += _near(a, b, prev[0] + 1, nxt[0], prev[1] + 1, nxt[1])
+        if nxt[0] < len(a):
+            full.append(nxt)
+        prev = nxt
+    for i, j in full:
+        _, s, e = ww[j]
+        times[i] = (s, e)
     matched = sum(1 for x in times if x)
     i = 0
     while i < n:
@@ -249,13 +306,16 @@ def align(keys, ww, total, lo0=None):
             j += 1
         lo = times[i - 1][1] if i > 0 else (lo0 if lo0 is not None else (ww[0][1] if ww else 0.0))
         hi = times[j][0] if j < n else (ww[-1][2] if ww else total)
-        hi = max(hi, lo + 0.08 * (j - i))
+        hi = max(hi, lo + 0.03 * (j - i))
         wts = [max(2, len(keys[k])) for k in range(i, j)]
         tot, t = sum(wts), lo
         for k, wt in zip(range(i, j), wts):
             d = (hi - lo) * wt / tot
             times[k] = (t, t + d); t += d
         i = j
+    for k in range(1, n):  # never run backwards in time
+        a0 = max(times[k][0], times[k - 1][0] + 0.02)
+        times[k] = (a0, max(times[k][1], a0 + 0.03))
     return times, matched
 
 
@@ -278,6 +338,7 @@ def build_timing(lines, hinglish, audio, ww):
         # then transcribe and align each short line on its own.
         bounds = pause_split(audio, [max(1, len(re.sub(r"\s", "", v))) for _, _, _, v in per_line])
         if bounds:
+            first, got_first = times, matched
             times, got = [], 0
             for (cap, groups, flat, _), (s0, s1) in zip(per_line, bounds):
                 chunk = audio[int(s0 * SR): int(s1 * SR)]
@@ -286,6 +347,9 @@ def build_timing(lines, hinglish, audio, ww):
                 tl = [(max(s0, a), min(s1, max(a + 0.04, b))) for a, b in tl]
                 times += tl; got += m
             print(f"per-line pass: {len(bounds)} lines cut at pauses, aligned {got}/{len(keys)} words")
+            if got < got_first:
+                times = first
+                print("kept the one-pass timing (it matched more words)")
     out, k = [], 0
     for cap, groups, flat, _ in per_line:
         nk = len(flat)
@@ -319,7 +383,14 @@ def main():
     lines = spec["lines"]
     voice_texts = [tokens(l, hinglish)[1] for l in lines]
     audio, engine = None, a.engine
-    if engine == "gemini" and os.environ.get("GEMINI_API_KEY", "").strip():
+    reuse = os.environ.get("REEL_VOICE_FILE", "").strip()
+    if reuse and os.path.exists(reuse):  # re-time or re-render an earlier take without spending a TTS request
+        audio, sr = sf.read(reuse, dtype="float32")
+        audio = audio if audio.ndim == 1 else audio.mean(axis=1)
+        assert sr == SR, f"{reuse} is {sr} Hz, expected {SR}"
+        engine = "reused"
+        print(f"reusing voice from {reuse}")
+    elif engine == "gemini" and os.environ.get("GEMINI_API_KEY", "").strip():
         try:
             audio = trim(gemini_take("\n".join(voice_texts), STYLE_HI if hinglish else STYLE_EN, os.environ.get("REEL_VOICE", "Charon")))
         except Exception as e:
@@ -332,9 +403,10 @@ def main():
             parts += [trim(tts.say(t, i)), np.zeros(int(0.35 * SR), np.float32)]
             print(f"voiced line {i}: {t}", flush=True)
         audio = np.concatenate(parts)
-    audio = np.concatenate([np.zeros(int(0.2 * SR), np.float32), audio])
     f = 1.0
-    if len(audio) / SR > a.max:
+    if engine != "reused":
+        audio = np.concatenate([np.zeros(int(0.2 * SR), np.float32), audio])
+    if engine != "reused" and len(audio) / SR > a.max:
         f = min(1.12, (len(audio) / SR) / (a.max - 0.5))
         print(f"voice {len(audio) / SR:.1f}s is long; speeding up x{f:.3f}")
         audio = tempo(audio, f)

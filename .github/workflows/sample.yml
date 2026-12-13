@@ -11,6 +11,10 @@ on:
         description: 'JSON list of specs to render (default: both samples)'
         required: false
         default: ''
+      reuse_voice:
+        description: 'Reuse the voice.wav on the samples branch instead of a new TTS request'
+        type: boolean
+        default: false
 
 jobs:
   sample:
@@ -50,6 +54,12 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           REEL_VOICE: ${{ vars.REEL_VOICE || 'Charon' }}
         run: |
+          name=$(basename '${{ matrix.spec }}' .json)
+          if [ "${{ inputs.reuse_voice }}" = "true" ]; then
+            git fetch -q origin samples
+            f=$(git ls-tree -r --name-only origin/samples | grep "/$name/voice.wav$" | head -1)
+            if [ -n "$f" ]; then git show "origin/samples:$f" > "$RUNNER_TEMP/voice.wav"; export REEL_VOICE_FILE="$RUNNER_TEMP/voice.wav"; fi
+          fi
           python pipeline/make_reel.py "${{ matrix.spec }}"
           echo "name=$(basename '${{ matrix.spec }}' .json)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
