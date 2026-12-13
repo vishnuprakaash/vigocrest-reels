@@ -236,7 +236,7 @@ export const MapScene = ({ sc, t, at, bg }: SP) => {
 export const Timeline = ({ sc, t, at, bg }: SP) => {
   const ev: any[] = sc.events || [];
   const gap = 470, y = 930;
-  const times = ev.map((e, i) => at(e.at, 0.3 + i * 1.2));
+  const times = ev.map((e, i) => i === 0 ? Math.min(at(e.at, 0.3), 0.3) : at(e.at, 0.3 + i * 1.2));  // never open on an empty line
   let cur = 0;
   times.forEach((tt, i) => { if (t >= tt) cur = i; });
   // camera glides so the newest event sits in the middle
