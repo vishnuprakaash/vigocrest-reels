@@ -26,7 +26,7 @@ const Hook = ({ plan, t }: { plan: Plan; t: number }) => {
   const out = clamp((h.t1 + 0.6 - t) / 0.3);
   const words = h.words.length ? h.words : h.text.split(/\s+/).map((w, i) => ({ w, start: h.t0 + i * 0.3, end: h.t0 + i * 0.3 + 0.3 }));
   const len = h.text.length;
-  const fs = len > 34 ? 84 : len > 24 ? 96 : 110;
+  const fs = len > 40 ? 74 : len > 34 ? 84 : len > 24 ? 96 : 110;
   return (
     <div style={{ position: "absolute", left: 70, right: 70, top: Z.titleTop - 10, display: "flex", flexWrap: "wrap", justifyContent: "center",
       columnGap: 24, rowGap: 0, opacity: out }}>
