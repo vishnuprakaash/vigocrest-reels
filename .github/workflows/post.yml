@@ -1,11 +1,11 @@
 name: Post reel
 
-# Posts today's reel to Instagram at 7:15 PM IST unless "skip" was sent to the Telegram bot today.
-# Normally started at ~6:50 PM IST by a scheduled Claude task (GitHub's own cron is often late); it uploads,
+# Posts today's reel to Instagram at 7:30 PM IST unless "skip" was sent to the Telegram bot today.
+# Normally started at ~7:05 PM IST by a scheduled Claude task (GitHub's own cron is often late); it uploads,
 # waits, and publishes on the minute. The cron below is only a backup and posts nothing if the reel is already up.
 on:
   schedule:
-    - cron: "25 13 * * *"   # 6:55 PM IST backup
+    - cron: "40 13 * * *"   # 7:10 PM IST backup
   workflow_dispatch:
     inputs:
       date:
@@ -13,9 +13,9 @@ on:
         required: false
         default: ""
       at:
-        description: "Publish at this IST time, e.g. 19:15 (blank = as soon as ready)"
+        description: "Publish at this IST time, e.g. 19:30 (blank = as soon as ready)"
         required: false
-        default: "19:15"
+        default: "19:30"
       force:
         description: "Post even if you replied skip"
         type: boolean
@@ -97,7 +97,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           META_API_VERSION: ${{ vars.META_API_VERSION || 'v25.0' }}
           FORCE_POST: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
-          POST_AT: ${{ github.event_name == 'schedule' && '19:15' || github.event.inputs.at }}
+          POST_AT: ${{ github.event_name == 'schedule' && '19:30' || github.event.inputs.at }}
           TEST_UPLOAD: ${{ github.event.inputs.test_upload == 'true' && '1' || '0' }}
         run: python pipeline/post_instagram.py "out/${{ steps.find.outputs.date }}"
 

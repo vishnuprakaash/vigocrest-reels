@@ -35,7 +35,7 @@ def main(work):
     notes = spec.get("_fact_check_notes", "")
     tg.call("sendMessage", {"chat_id": cid, "text": f"🔎 Sources:\n{links}\n\nFact-check notes:\n{notes}"[:3900], "disable_web_page_preview": True})
     if os.environ.get("IG_AUTOPOST") == "1":
-        tg.say("⏰ This reel posts to Instagram automatically at 7:15 PM IST. Reply \"skip\" here before then to hold it.")
+        tg.say("⏰ This reel posts to Instagram automatically at 7:30 PM IST. Reply \"skip\" here before then to hold it.")
     else:
         tg.say("ℹ️ Instagram auto-posting is not connected yet, so post this one by hand if you like.")
     print("sent to Telegram chat", cid)

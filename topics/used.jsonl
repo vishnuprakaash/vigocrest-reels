@@ -1,0 +1,2 @@
+{"date": "2026-12-13", "id": "nirma-3-rupees", "pillar": "story", "segment": "shops", "segments": ["makers", "shops"], "language": "en", "title": "Nirma: ₹3 beat the giants (posted by hand)", "spec": "tests/sample-en.json", "post_url": ""}
+{"date": "2026-12-14", "id": "cash-269st-ramesh", "pillar": "money", "segment": "fnb", "segments": ["fnb", "services"], "language": "hinglish", "title": "Cash order, full penalty (posted by hand)", "spec": "tests/sample-hinglish.json", "post_url": ""}

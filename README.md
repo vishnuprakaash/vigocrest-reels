@@ -7,11 +7,11 @@ posted to Instagram automatically. Same architecture as curiouslydesi-reels. Cos
 |---|---|
 | ~5:30 AM | **Scheduled Claude task** follows [pipeline/DAILY_TASK.md](pipeline/DAILY_TASK.md): reads today's pillar and language, picks the business segment that has waited longest, scouts fresh topics (keeps the queue at 15+), fact-checks with 2 sources, writes `specs/<date>.json`, updates the topic logs, pushes. |
 | ~6:00 AM | **GitHub Action** ([reel.yml](.github/workflows/reel.yml)): Gemini TTS voice (one request; free local voice if that fails) → word-timed captions → animated scenes in the Vigocrest palette (Remotion) → music under the voice → watermark + end card → cover image. Sends the reel, cover, caption, hashtags, sources and fact-check notes to Telegram. Then the **dry-run** uploads to Instagram without publishing and reports pass/fail to Telegram. |
-| 6:50 PM | **Scheduled Claude task** starts [post.yml](.github/workflows/post.yml): uploads, waits, publishes at **7:15 PM**. Reply **skip** to the bot (or in the channel) any time before then to hold that day's reel. A GitHub cron at 6:55 PM is a backup and never double-posts. |
+| 7:05 PM | **Scheduled Claude task** starts [post.yml](.github/workflows/post.yml): uploads, waits, publishes at **7:30 PM**. Reply **skip** to the bot (or in the channel) any time before then to hold that day's reel. A GitHub cron at 7:10 PM is a backup and never double-posts. |
 | Sunday 9:30 AM | Weekly summary to Telegram: topics scouted, queue size, segments covered, any segment falling behind. |
 
 ## Day to day
-- **Hold today's reel:** reply `skip` (or `hold`, `stop`) to the bot before 7:15 PM.
+- **Hold today's reel:** reply `skip` (or `hold`, `stop`) to the bot before 7:30 PM.
 - **Post anyway after a skip:** Actions → *Post reel* → Run workflow, tick *force*.
 - **Change what's coming:** edit `topics/queue.json`, or tell Claude. **See what's been covered:** [topics/coverage.md](topics/coverage.md).
 - **Re-render:** Actions → *Make reel* → Run workflow, give the spec path. Every reel stays downloadable on its run for 3 days.

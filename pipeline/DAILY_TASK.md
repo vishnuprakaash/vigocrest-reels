@@ -2,7 +2,7 @@
 
 You are making today's @vigocrest reel: one true business or money story for Indian small business owners,
 told like a friend telling a story, never a list of tips. Pushing `specs/<date>.json` to `main` renders it,
-sends it to Telegram and runs the Instagram dry-run. It posts itself at 7:15 PM IST. Your whole job is a correct,
+sends it to Telegram and runs the Instagram dry-run. It posts itself at 7:30 PM IST. Your whole job is a correct,
 well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkata), format YYYY-MM-DD.
 
 0. **Already done?** If `specs/<date>.json` already exists on `main`, stop and push nothing.

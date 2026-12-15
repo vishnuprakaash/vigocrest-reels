@@ -1,27 +1,5 @@
 [
  {
-  "id": "nirma-3-rupees",
-  "pillar": "story",
-  "segments": [
-   "makers",
-   "shops"
-  ],
-  "hook": "He sold detergent at one-third the price",
-  "story": "Karsanbhai Patel made detergent in his Ahmedabad backyard in 1969 and sold it door to door from his cycle at about ₹3/kg, far below big brands. Lesson: price low only if your costs are lower too.",
-  "sources": [
-   {
-    "title": "Business Standard: Inventor of low-cost detergents",
-    "url": "https://www.business-standard.com/article/economy-policy/inventor-of-low-cost-detergents-110080400121_1.html",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "haldiram-thin-bhujia",
   "pillar": "story",
   "segments": [
@@ -209,28 +187,6 @@
    {
     "title": "Business Today: Falguni Nayar and Nykaa",
     "url": "https://www.businesstoday.in/amp/magazine/business-today-leaders/story/mpw-2023-why-falguni-nayar-turned-entrepreneur-with-nykaa-at-49-408931-2023-12-11",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
-  "id": "cash-269st-ramesh",
-  "pillar": "money",
-  "segments": [
-   "fnb",
-   "services"
-  ],
-  "hook": "₹2 lakh cash can cost ₹2 lakh",
-  "story": "Ramesh the caterer takes ₹2.5 lakh cash for one wedding order. Section 269ST bars ₹2 lakh+ cash from one person per day/transaction/event; penalty under 271DA equals the amount.",
-  "sources": [
-   {
-    "title": "Income Tax Department: Mode of receipts and payments",
-    "url": "https://www.incometaxindia.gov.in/w/mode-of-receipts-and-payments",
     "checked": "2026-12-13"
    }
   ],
