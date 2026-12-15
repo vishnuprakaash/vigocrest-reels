@@ -220,30 +220,6 @@
   "origin": "concept doc"
  },
  {
-  "id": "udyam-is-free",
-  "pillar": "money",
-  "segments": [
-   "home",
-   "services",
-   "makers",
-   "freelancers"
-  ],
-  "hook": "Never pay an agent for this",
-  "story": "Udyam (MSME) registration on the government portal is free, yet agents and look-alike sites charge for it. Lesson: register yourself on the official site.",
-  "sources": [
-   {
-    "title": "Udyam Registration portal",
-    "url": "https://udyamregistration.gov.in/",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "pmsby-20-rupees",
   "pillar": "money",
   "segments": [
