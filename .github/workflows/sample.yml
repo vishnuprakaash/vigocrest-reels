@@ -1,0 +1,75 @@
+name: Render samples
+
+# Renders tests/sample-*.json on a pull request labelled "render-samples" (or by hand), so changes to the
+# renderer can be checked before they reach main. Sends to Telegram only if the bot secret exists.
+on:
+  pull_request:
+    types: [labeled, synchronize]
+  workflow_dispatch:
+    inputs:
+      specs:
+        description: 'JSON list of specs to render (default: both samples)'
+        required: false
+        default: ''
+      reuse_voice:
+        description: 'Reuse the voice.wav on the samples branch instead of a new TTS request'
+        type: boolean
+        default: false
+
+jobs:
+  sample:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'render-samples')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        spec: ${{ fromJSON(inputs.specs || '["tests/sample-en.json", "tests/sample-hinglish.json"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+          cd studio && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Cache models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: models-whisper-indic-v1
+      - name: Render
+        id: r
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REEL_VOICE: ${{ vars.REEL_VOICE || 'Charon' }}
+        run: |
+          name=$(basename '${{ matrix.spec }}' .json)
+          if [ "${{ inputs.reuse_voice }}" = "true" ]; then
+            git fetch -q origin samples
+            f=$(git ls-tree -r --name-only origin/samples | grep "/$name/voice.wav$" | head -1)
+            if [ -n "$f" ]; then git show "origin/samples:$f" > "$RUNNER_TEMP/voice.wav"; export REEL_VOICE_FILE="$RUNNER_TEMP/voice.wav"; fi
+          fi
+          python pipeline/make_reel.py "${{ matrix.spec }}"
+          echo "name=$(basename '${{ matrix.spec }}' .json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ steps.r.outputs.name || 'sample' }}-${{ strategy.job-index }}
+          path: |
+            out/*/reel.mp4
+            out/*/cover.png
+            out/*/timing.json
+            out/*/voice.wav
+            out/*/qa/sheet.jpg
+          retention-days: 5

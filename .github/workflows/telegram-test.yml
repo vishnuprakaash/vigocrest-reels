@@ -1,0 +1,29 @@
+name: Telegram test
+
+# Run by hand once the bot secrets are added: sends a hello message and saves the chat id.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Say hello
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -c "import sys; sys.path.insert(0,'pipeline'); import telegram as t; t.say('👋 Vigocrest reel bot is connected. Daily reels will arrive here.'); print('chat', t.chat_id())"
+      - name: Save the chat id
+        run: |
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add topics/telegram_chat.txt 2>/dev/null || true
+          git commit -m "Remember Telegram chat" || true
+          git push -q || true

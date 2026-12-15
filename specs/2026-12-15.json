@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-15",
+ "title": "Udyam registration is free: never pay an agent",
+ "topic_id": "udyam-is-free",
+ "pillar": "money",
+ "segment": "home",
+ "segments": [
+  "home",
+  "freelancers",
+  "services",
+  "makers"
+ ],
+ "language": "hinglish",
+ "lines": [
+  {
+   "voice": "MSME certificate के लिए पैसे दिए?",
+   "caption": "MSME certificate ke liye paise diye?"
+  },
+  {
+   "voice": "अगर आप घर से कोई भी business चलाते हैं, तो ये ज़रूर सुनिए।",
+   "caption": "Agar aap ghar se koi bhi business chalate hain, toh ye zaroor suniye."
+  },
+  {
+   "voice": "ये हैं प्रिया। घर से cakes बनाती हैं, और orders बढ़ रहे हैं।",
+   "caption": "Ye hain Priya. Ghar se cakes banati hain, aur orders badh rahe hain."
+  },
+  {
+   "voice": "एक बड़ी company से order आया, पर उन्होंने पूछा, आपका उद्यम registration है?",
+   "caption": "Ek badi company se order aaya, par unhone poocha, aapka Udyam registration hai?"
+  },
+  {
+   "voice": "प्रिया ने online search किया। पहली ही website पर लिखा था, registration fees लगेगी।",
+   "caption": "Priya ne online search kiya. Pehli hi website par likha tha, registration fees lagegi."
+  },
+  {
+   "voice": "एक agent ने phone पर कहा, पैसे भेजो, दो दिन में certificate मिल जाएगा।",
+   "caption": "Ek agent ne phone par kaha, paise bhejo, do din mein certificate mil jayega."
+  },
+  {
+   "voice": "प्रिया पैसे भेजने ही वाली थीं, तभी उनकी CA दोस्त ने रोका।",
+   "caption": "Priya paise bhejne hi wali thi, tabhi unki CA dost ne roka."
+  },
+  {
+   "voice": "उसने कहा, उद्यम registration बिल्कुल free है। एक भी रुपया नहीं।",
+   "caption": "Usne kaha, Udyam registration bilkul free hai. Ek bhi rupaya nahi."
+  },
+  {
+   "voice": "सरकार की अपनी website है, udyam registration dot gov dot in. बाकी कोई site official नहीं।",
+   "caption": "Sarkar ki apni website hai, udyamregistration.gov.in. Baaki koi site official nahi."
+  },
+  {
+   "voice": "MSME Ministry ने खुद warning दी है, कि नकली sites registration के नाम पर पैसे लेती हैं।",
+   "caption": "MSME Ministry ne khud warning di hai, ki nakli sites registration ke naam par paise leti hain."
+  },
+  {
+   "voice": "तो प्रिया ने खुद किया। आधार number डाला, phone पर OTP आया।",
+   "caption": "Toh Priya ne khud kiya. Aadhaar number daala, phone par OTP aaya."
+  },
+  {
+   "voice": "फिर PAN डाला, और turnover जैसी details सरकारी records से अपने आप आ गईं।",
+   "caption": "Phir PAN daala, aur turnover jaisi details sarkari records se apne aap aa gayi."
+  },
+  {
+   "voice": "कोई document upload नहीं करना पड़ा। और उद्यम registration हो गया।",
+   "caption": "Koi document upload nahi karna pada. Aur Udyam registration ho gaya."
+  },
+  {
+   "voice": "Agent के पैसे बचे, और company का order भी मिल गया।",
+   "caption": "Agent ke paise bache, aur company ka order bhi mil gaya."
+  },
+  {
+   "voice": "तो याद रखिए। उद्यम registration free है, और सिर्फ़ gov dot in वाली site पर होता है।",
+   "caption": "Toh yaad rakhiye. Udyam registration free hai, aur sirf gov.in wali site par hota hai."
+  },
+  {
+   "voice": "कोई fees माँगे, तो वहीं रुक जाइए। और ये बात हर घर वाले business तक पहुँचाइए।",
+   "caption": "Koi fees maange, toh wahin ruk jaiye. Aur ye baat har ghar wale business tak pahunchaiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "doc",
+   "label": "MSME",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "price_tag",
+     "label": "₹???",
+     "at": "paise"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "home",
+   "characters": [
+    {
+     "who": "priya",
+     "x": 40,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "Priya"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 72,
+     "label": "CAKE",
+     "at": "cakes"
+    },
+    {
+     "type": "phone",
+     "x": 85,
+     "label": "ORDERS",
+     "at": "orders"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "character",
+   "who": "priya",
+   "expression": "happy",
+   "gesture": "none",
+   "props": [
+    {
+     "type": "phone",
+     "label": "BIG ORDER",
+     "at": "order"
+    }
+   ],
+   "change": [
+    {
+     "at": "poocha",
+     "expression": "thinking",
+     "gesture": "chin"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "laptop",
+   "label": "FEES ₹₹₹",
+   "action": "zoom"
+  },
+  {
+   "from_line": 5,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Priya",
+     "icon": "person"
+    },
+    {
+     "label": "Agent",
+     "icon": "oldphone",
+     "value": "Pay first",
+     "value_at": "paise",
+     "tone": "loss"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "bhejo",
+     "item": "note",
+     "count": 5,
+     "tone": "loss"
+    }
+   ],
+   "stamp": "STOP",
+   "stamp_at": "roka"
+  },
+  {
+   "from_line": 7,
+   "kind": "object",
+   "item": "rupee",
+   "label": "₹0",
+   "action": "slam",
+   "stamp": "FREE",
+   "stamp_at": "free",
+   "bg": "cream"
+  },
+  {
+   "from_line": 8,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "gov.in",
+    "icon": "check",
+    "value": "Official"
+   },
+   "right": {
+    "label": "Other sites",
+    "icon": "cross",
+    "value": "Not official"
+   }
+  },
+  {
+   "from_line": 9,
+   "kind": "headline",
+   "paper": "THE MARKET DAILY",
+   "date": "MSME MINISTRY ALERT",
+   "text": "Udyam registration is free. Beware of fake sites",
+   "icon": "warning",
+   "tone": "loss"
+  },
+  {
+   "from_line": 10,
+   "kind": "character",
+   "who": "priya",
+   "expression": "confident",
+   "gesture": "none",
+   "props": [
+    {
+     "type": "phone",
+     "label": "OTP",
+     "at": "OTP"
+    },
+    {
+     "type": "doc",
+     "label": "PAN",
+     "at": "PAN"
+    }
+   ]
+  },
+  {
+   "from_line": 12,
+   "kind": "diorama",
+   "setting": "home",
+   "characters": [
+    {
+     "who": "priya",
+     "x": 40,
+     "expression": "happy",
+     "gesture": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "doc",
+     "x": 70,
+     "label": "UDYAM",
+     "at": "Udyam"
+    },
+    {
+     "type": "box",
+     "x": 86,
+     "label": "ORDER",
+     "at": "order"
+    }
+   ]
+  },
+  {
+   "from_line": 14,
+   "kind": "character",
+   "who": "priya",
+   "expression": "confident",
+   "gesture": "point",
+   "bubble": "It's free!",
+   "bubble_at": "free",
+   "change": [
+    {
+     "at": "fees",
+     "expression": "angry",
+     "gesture": "shrug"
+    },
+    {
+     "at": "baat",
+     "expression": "happy",
+     "gesture": "point"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Paid for a free certificate?",
+  "key": "free",
+  "key_color": "leaf",
+  "item": "doc",
+  "item_label": "UDYAM",
+  "who": null,
+  "stamp": "FREE",
+  "bg": "cream",
+  "tag": "MONEY MISTAKE"
+ },
+ "caption": "Udyam (MSME) registration is free, and it's done only on udyamregistration.gov.in. You don't need an agent, you don't pay a fee and you don't upload any documents: just Aadhaar, OTP and PAN. Ghar se business chalate ho? Save this, and send it to someone who's about to pay an agent.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#msme",
+  "#udyamregistration",
+  "#homebusiness",
+  "#homebaker",
+  "#moneymistakes"
+ ],
+ "sources": [
+  {
+   "title": "Udyam Registration portal (Ministry of MSME)",
+   "url": "https://udyamregistration.gov.in/",
+   "claims": "Registration is free of cost and paperless; no documents to upload; Aadhaar number is enough; PAN and GST-linked investment/turnover details are taken automatically from government databases; no other website or agency is authorised; beware of fake sites."
+  },
+  {
+   "title": "StudyCafe: MSME Ministry alerts MSMEs to beware of fake websites charging money in the name of registration (4 Sep 2020)",
+   "url": "https://studycafe.in/msme-ministry-alerts-msmes-to-beware-of-fake-websites-charging-money-in-the-name-of-registration-91048.html",
+   "claims": "MSME Ministry statement: fake sites charge money for registration; register only on the government Udyam portal; it is online, free, paperless and self-declared."
+  },
+  {
+   "title": "Zee Business: Udyam portal registration is FREE, don't fall prey to fake websites",
+   "url": "https://zeebiz.com/india/news-msme-alert-udyam-portal-registration-is-free-dont-fall-prey-to-fake-websites-133990",
+   "claims": "MSME Secretary said registration on the Udyam portal is absolutely free and warned against fake websites."
+  }
+ ],
+ "_fact_check_notes": "Free, paperless, no documents, Aadhaar + PAN, auto-filled investment/turnover, and 'no other site is official' are confirmed on udyamregistration.gov.in (opened 2026-12-15). The ministry's fake-site warning is confirmed by StudyCafe (ministry statement, Sep 2020) and Zee Business (Secretary's remarks). Priya is the recurring illustrative character; her story is an example, not a reported case, so no agent fee amount is quoted. Didn't claim the certificate arrives within a set number of minutes or name loan benefits. Scores: usefulness 5, story pull 4, segment fit 5, visuals 4, verifiability 5."
+}

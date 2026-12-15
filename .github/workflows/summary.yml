@@ -1,0 +1,24 @@
+name: Weekly summary
+
+# Sunday 9:30 AM IST: topics scouted, queue size, segments covered this week and any segment falling behind.
+on:
+  schedule:
+    - cron: "0 4 * * 0"
+  workflow_dispatch:
+
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send summary
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python pipeline/topics.py summary > summary.txt
+          cat summary.txt
+          python -c "import sys; sys.path.insert(0,'pipeline'); import telegram as t; t.say(open('summary.txt').read())"

@@ -1,0 +1,111 @@
+name: Post reel
+
+# Posts today's reel to Instagram at 7:30 PM IST unless "skip" was sent to the Telegram bot today.
+# Normally started at ~7:05 PM IST by a scheduled Claude task (GitHub's own cron is often late); it uploads,
+# waits, and publishes on the minute. The cron below is only a backup and posts nothing if the reel is already up.
+on:
+  schedule:
+    - cron: "40 13 * * *"   # 7:10 PM IST backup
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Reel date YYYY-MM-DD (blank = today in IST)"
+        required: false
+        default: ""
+      at:
+        description: "Publish at this IST time, e.g. 19:30 (blank = as soon as ready)"
+        required: false
+        default: "19:30"
+      force:
+        description: "Post even if you replied skip"
+        type: boolean
+        default: false
+      test_upload:
+        description: "Upload and process but do NOT publish (test)"
+        type: boolean
+        default: false
+      check_only:
+        description: "Only test the Instagram connection (posts nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test the Instagram connection (posts nothing)
+        if: github.event.inputs.check_only == 'true'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_API_VERSION: ${{ vars.META_API_VERSION || 'v25.0' }}
+        run: python pipeline/post_instagram.py --check
+
+      - name: Find today's reel
+        if: github.event.inputs.check_only != 'true'
+        id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IG_READY: ${{ secrets.IG_ACCESS_TOKEN != '' }}
+        run: |
+          D="${{ github.event.inputs.date }}"
+          [ -z "$D" ] && D=$(TZ=Asia/Kolkata date +%F)
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            NOW=$(TZ=Asia/Kolkata date +%H%M)
+            if [ "$NOW" -lt 1830 ] || [ "$NOW" -gt 2030 ]; then echo "Backup run started at $NOW IST, outside 18:30-20:30; not posting"; echo "go=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          fi
+          if [ "$IG_READY" != "true" ]; then echo "Instagram not connected"; echo "go=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if grep -q "^- $D " topics/posted.md 2>/dev/null; then echo "Already posted $D"; echo "go=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          RUN=$(gh api "repos/${{ github.repository }}/actions/artifacts?name=reel-$D&per_page=20" \
+                --jq '[.artifacts[] | select(.expired == false)] | sort_by(.created_at) | last | .workflow_run.id // empty')
+          if [ -z "$RUN" ]; then echo "No reel rendered for $D"; echo "go=no" >> "$GITHUB_OUTPUT"; echo "missing=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+          mkdir -p "out/$D"
+          gh run download "$RUN" -n "reel-$D" -D "out/$D"
+          cp "specs/$D.json" "out/$D/spec.json"
+          ls -la "out/$D"
+          echo "go=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Tell Telegram if there is no reel
+        if: steps.find.outputs.missing == 'yes'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -c "import sys; sys.path.insert(0,'pipeline'); import telegram as t; t.say('⚠️ No reel was rendered for ${{ steps.find.outputs.date }}, so nothing was posted.')" || true
+
+      - name: Post to Instagram
+        if: steps.find.outputs.go == 'yes'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          META_API_VERSION: ${{ vars.META_API_VERSION || 'v25.0' }}
+          FORCE_POST: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
+          POST_AT: ${{ github.event_name == 'schedule' && '19:30' || github.event.inputs.at }}
+          TEST_UPLOAD: ${{ github.event.inputs.test_upload == 'true' && '1' || '0' }}
+        run: python pipeline/post_instagram.py "out/${{ steps.find.outputs.date }}"
+
+      - name: Record it
+        if: always() && steps.find.outputs.go == 'yes'
+        run: |
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add topics/posted.md topics/used.jsonl topics/coverage.md || true
+          git commit -m "Posted ${{ steps.find.outputs.date }}" || true
+          git pull --rebase -q && git push -q || true
