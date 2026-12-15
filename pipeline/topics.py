@@ -21,7 +21,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T = os.path.join(ROOT, "topics")
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
-EPOCH = dt.date(2026, 12, 14)  # Monday, English. Language alternates every day from here.
+EPOCH = dt.date(2026, 12, 14)  # Monday (week anchor)
+# Vishnu, 2026-12-15: about 5 Hinglish and 2 English reels a week. English on Wednesday and Saturday.
+ENGLISH_DAYS = {2, 5}  # Monday = 0
 PILLARS = {"story": "Real business story", "money": "Money mistake or success habit", "math": "The ₹10 business math",
            "tips": "Business tips and tricks", "wwyd": "What would you do?", "giants": "How giants fell"}
 WEEK = ["story", "money", "math", "tips", "wwyd", "giants", "story"]  # Monday .. Sunday
@@ -57,7 +59,7 @@ def append_jsonl(name, row):
 
 
 def plan_for(d):
-    lang = "en" if (d - EPOCH).days % 2 == 0 else "hinglish"
+    lang = "en" if d.weekday() in ENGLISH_DAYS else "hinglish"
     return WEEK[d.weekday()], lang
 
 
