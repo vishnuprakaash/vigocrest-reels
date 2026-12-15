@@ -8,7 +8,7 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
 0. **Already done?** If `specs/<date>.json` already exists on `main`, stop and push nothing.
 
 1. **Today's plan.** Run `python pipeline/topics.py today`. It gives the pillar (fixed by weekday), the language
-   (alternates daily), segments ordered by how long they've waited, the queue state and candidate topics.
+   (Hinglish 5 days a week; English on Wednesday and Saturday), segments ordered by how long they've waited, the queue state and candidate topics.
    Weekly rotation: Mon story, Tue money mistake/habit, Wed ₹10 math, Thu tips, Fri What would you do?,
    Sat How giants fell, Sun story. Segments: shops, fnb (restaurants, cafes, cloud kitchens, street food, caterers),
    home, services, professionals (doctors, CAs, lawyers, architects, consultants), freelancers (and solo businesses),
