@@ -1,4 +1,7 @@
-# Daily task (run by the scheduled Claude task every morning, ~5:30 AM IST)
+# Daily task: the rules for making one reel
+
+Since 2026-12-16 reels are written in batches on Sunday and Wednesday: see `pipeline/BATCH_TASK.md`, which uses
+the steps below for each date. Use this file alone only for a single manual reel.
 
 You are making today's @vigocrest reel: one true business or money story for Indian small business owners,
 told like a friend telling a story, never a list of tips. Pushing `specs/<date>.json` to `main` renders it,

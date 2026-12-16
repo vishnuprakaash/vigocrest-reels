@@ -1,12 +1,17 @@
 name: Make reel
 
-# The morning Claude task pushes specs/<date>.json -> render the reel + cover, send them to Telegram,
-# then run the Instagram dry-run (upload + process, never publish) and report it to Telegram.
-# Run by hand from the Actions tab for any spec.
+# Specs are written in batches (Sunday and Wednesday, see pipeline/BATCH_TASK.md), days ahead of posting.
+# Each reel is rendered on its own posting day, because rendered copies are deleted after 3 days:
+# the morning schedule below renders today's spec (if not already rendered), sends reel + cover to Telegram,
+# then runs the Instagram dry-run (upload + process, never publish) and reports it to Telegram.
+# A push renders only if it adds today's spec. Run by hand from the Actions tab for any spec.
 on:
   push:
     branches: [main]
     paths: ["specs/*.json"]
+  schedule:
+    - cron: "45 0 * * *"   # 6:15 AM IST
+    - cron: "45 5 * * *"   # 11:15 AM IST backup (GitHub's timer can run late); skips if already rendered
   workflow_dispatch:
     inputs:
       spec:
@@ -45,10 +50,25 @@ jobs:
 
       - name: Pick spec
         id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          TODAY=$(TZ=Asia/Kolkata date +%F)
           SPEC="${{ github.event.inputs.spec }}"
-          if [ -z "$SPEC" ] && [ "${{ github.event_name }}" = "push" ]; then
-            SPEC=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'specs/*.json' | tail -n 1)
+          skip() { echo "$1"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0; }
+          if [ "${{ github.event_name }}" = "push" ]; then
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'specs/*.json' | grep -qx "specs/$TODAY.json" \
+              || skip "This push has no spec for today ($TODAY); each spec renders on its own day."
+            SPEC="specs/$TODAY.json"
+          fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            [ -f "specs/$TODAY.json" ] || skip "No spec for today ($TODAY)."
+            for r in $(gh api "repos/${{ github.repository }}/actions/artifacts?name=reel-$TODAY&per_page=20" \
+                       --jq '.artifacts[] | select(.expired == false) | .workflow_run.id'); do
+              [ "$(gh api "repos/${{ github.repository }}/actions/runs/$r" --jq .conclusion)" = "success" ] \
+                && skip "Today's reel ($TODAY) is already rendered."
+            done
+            SPEC="specs/$TODAY.json"
           fi
           if [ -z "$SPEC" ]; then SPEC=$(ls specs/*.json | sort | tail -n 1); fi
           echo "spec=$SPEC" >> "$GITHUB_OUTPUT"
@@ -56,29 +76,34 @@ jobs:
           echo "Rendering $SPEC"
 
       - uses: actions/setup-python@v5
+        if: steps.pick.outputs.skip != 'yes'
         with:
           python-version: "3.12"
           cache: pip
 
       - uses: actions/setup-node@v4
+        if: steps.pick.outputs.skip != 'yes'
         with:
           node-version: "20"
           cache: npm
           cache-dependency-path: studio/package-lock.json
 
       - name: Install tools
+        if: steps.pick.outputs.skip != 'yes'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q -r requirements.txt
           cd studio && npm ci --no-audit --no-fund && npx remotion browser ensure
 
       - name: Cache Whisper models
+        if: steps.pick.outputs.skip != 'yes'
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: whisper-base-en-small-v1
 
       - name: Make the reel
+        if: steps.pick.outputs.skip != 'yes'
         env:
           TELEGRAM_BOT_TOKEN: ${{ (github.event.inputs.deliver != 'false') && secrets.TELEGRAM_BOT_TOKEN || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -89,7 +114,7 @@ jobs:
         run: python pipeline/make_reel.py "${{ steps.pick.outputs.spec }}"
 
       - name: Keep a copy (downloadable for 3 days)
-        if: always()
+        if: always() && steps.pick.outputs.skip != 'yes'
         uses: actions/upload-artifact@v4
         with:
           name: reel-${{ steps.pick.outputs.name }}
@@ -103,7 +128,7 @@ jobs:
           retention-days: 3
 
       - name: Morning dry-run (Instagram upload test, publishes nothing)
-        if: success() && github.event.inputs.dry_run != 'false'
+        if: success() && steps.pick.outputs.skip != 'yes' && github.event.inputs.dry_run != 'false'
         continue-on-error: true
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
