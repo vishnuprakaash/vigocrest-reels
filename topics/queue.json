@@ -614,5 +614,70 @@
   "status": "needs_check",
   "timely": false,
   "origin": "concept doc"
+ },
+ {
+  "id": "upi-mdr-above-2000",
+  "pillar": "money",
+  "segments": [
+   "shops",
+   "professionals",
+   "services",
+   "makers"
+  ],
+  "hook": "UPI above ₹2,000 may cost merchants soon",
+  "story": "NPCI announced 0.4% MDR on P2M UPI payments above ₹2,000 (cap ₹300; small P2PM merchants up to ₹1 lakh a month exempt; no surcharge to customers), first for 15 Oct 2026, then deferred; reports in Dec 2026 say a phased, possibly lower-rate rollout from next financial year. Use only once the final rate and date are notified.",
+  "sources": [
+   {
+    "title": "SCC Online: NPCI UPI MDR FAQs explained (16 Sep 2026)",
+    "url": "https://www.scconline.com/blog/post/2026/09/16/npci-released-upi-mdr-faqs-explained/",
+    "checked": "2026-12-16"
+   },
+   {
+    "title": "Organiser: UPI MDR rollout deferred until after Diwali (14 Oct 2026)",
+    "url": "https://organiser.org/2026/10/14/386311/bharat/mdr-on-upi-transactions-till-rs-2000-postponed-govts-digital-payments-push-remains-focused-on-accessibility/",
+    "checked": "2026-12-16"
+   },
+   {
+    "title": "Upstox: reports of lower initial UPI MDR, phased rollout (4 Dec 2026)",
+    "url": "https://upstox.com/news/market-news/stocks/paytm-shares-fall-4-as-reports-suggest-lower-initial-upi-mdr-rates-phased-rollout/article-204483/",
+    "checked": "2026-12-16"
+   }
+  ],
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "status": "needs_check",
+  "timely": true,
+  "origin": "https://inc42.com/features/upi-mdr-regime-explained-heres-what-will-be-charged-after-oct-15/"
+ },
+ {
+  "id": "advance-tax-march-professionals",
+  "pillar": "money",
+  "segments": [
+   "professionals",
+   "freelancers"
+  ],
+  "hook": "One date in March saves professionals interest",
+  "story": "Professionals on the presumptive scheme can pay their whole advance tax in one instalment by 15 March; missing it adds interest. Recheck the rule and section under the Income-tax Act 2025 before use (make it in early March).",
+  "sources": [],
+  "added": "2026-12-16",
+  "checked": "",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "https://www.incometaxindia.gov.in/"
+ },
+ {
+  "id": "clinic-consult-500-math",
+  "pillar": "math",
+  "segments": [
+   "professionals"
+  ],
+  "hook": "A ₹500 consultation: what does the doctor keep?",
+  "story": "Worked example for a small clinic: rent, assistant salary, electricity, consumables and card/UPI costs per patient out of a ₹500 fee. Needs real, checked input prices (city rent, minimum wage, power tariff) on the day it is made.",
+  "sources": [],
+  "added": "2026-12-16",
+  "checked": "",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "own idea (needs checked inputs)"
  }
 ]

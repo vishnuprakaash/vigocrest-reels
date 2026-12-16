@@ -1,28 +1,28 @@
 # Coverage
 
-Generated 2026-12-15 from used.jsonl and queue.json. Do not edit by hand.
+Generated 2026-12-16 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **3**. Queue: **29** topics (0 fully checked).
+Reels made: **4**. Queue: **32** topics (0 fully checked).
 
 ## Segments
 
 | Segment | Reels | Days since last | Queued |
 |---|---|---|---|
-| Shops and retail | 1 | 3 | 11 |
-| Food and beverage | 1 | 2 | 11 |
-| Home businesses | 1 | 1 | 4 |
-| Local services | 0 | 1 | 10 |
-| Professionals | 0 | never ⚠️ overdue | 2 |
-| Freelancers and solo | 0 | 1 | 7 |
-| Small manufacturers and traders | 0 | 1 | 9 |
+| Shops and retail | 1 | 4 | 12 |
+| Food and beverage | 1 | 3 | 11 |
+| Home businesses | 1 | 2 | 4 |
+| Local services | 0 | 2 | 11 |
+| Professionals | 1 | 1 | 5 |
+| Freelancers and solo | 0 | 1 | 8 |
+| Small manufacturers and traders | 0 | 2 | 10 |
 
 ## Pillars
 
 | Pillar | Reels | Queued |
 |---|---|---|
 | Real business story | 1 | 3 |
-| Money mistake or success habit | 2 | 5 |
-| The ₹10 business math | 0 | 5 |
+| Money mistake or success habit | 2 | 7 |
+| The ₹10 business math | 1 | 6 |
 | Business tips and tricks | 0 | 5 |
 | What would you do? | 0 | 5 |
 | How giants fell | 0 | 6 |
@@ -31,6 +31,7 @@ Reels made: **3**. Queue: **29** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-16 | math | professionals | en | Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees |  |
 | 2026-12-15 | money | home | hinglish | Udyam registration is free: never pay an agent |  |
 | 2026-12-14 | money | fnb | hinglish | Cash order, full penalty (posted by hand) |  |
 | 2026-12-13 | story | shops | en | Nirma: ₹3 beat the giants (posted by hand) |  |

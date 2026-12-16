@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-16",
+ "title": "Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees",
+ "topic_id": "tds-10-percent-professionals",
+ "pillar": "math",
+ "segment": "professionals",
+ "segments": [
+  "professionals",
+  "freelancers"
+ ],
+ "language": "en",
+ "music": "docu-pluck",
+ "lines": [
+  "Billed {₹1 lakh|one lakh rupees}. Got {₹90,000|ninety thousand}. Why?",
+  "If you're a CA, doctor, architect or consultant billing companies, this math is about your money.",
+  "Meet {Neha|नेहा}, an architect. She designed a builder's office and sent a bill for {₹1 lakh|one lakh rupees}.",
+  "The payment came in. {₹90,000|Ninety thousand}. {₹10,000|Ten thousand} missing.",
+  "She was ready to fight. Then her CA asked, is this client a business?",
+  "Yes. And most business clients must cut tax from professional fees before paying. It's called TDS.",
+  "The rate is {10%|ten percent}, once one client pays you over {₹50,000|fifty thousand rupees} in a year.",
+  "So of every {₹100|hundred rupees} she bills, {₹90|ninety} reach her bank, and {₹10|ten} go to the government.",
+  "But that ten rupees isn't lost. It's tax already paid, against her PAN.",
+  "It shows up on the income tax portal, in Form {168|one sixty eight}.",
+  "Neha bills about {₹12 lakh|twelve lakh rupees} a year. That's {₹1.2 lakh|one point two lakh rupees} of tax, already paid.",
+  "At return time, it counts against her tax. Paid too much? The extra comes back as a refund.",
+  "The catch? Credit appears only when the client deposits it and files their TDS return.",
+  "If a client cuts the money but never files, nothing shows under her name.",
+  "So every quarter, open Form {168|one sixty eight} and match it with your bills.",
+  "Credit missing? Call that client the same week. That {₹10|ten rupees} of every {₹100|hundred} is yours."
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "receipt",
+   "label": "₹1,00,000",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "note",
+     "label": "₹90,000",
+     "at": "Got"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "office",
+   "time": "day",
+   "sign": "CA • ARCHITECT • CLINIC",
+   "characters": [
+    {
+     "who": {
+      "name": "Doctor",
+      "look": "man",
+      "skin": "medium",
+      "coat": true,
+      "glasses": true
+     },
+     "x": 25,
+     "expression": "neutral",
+     "gesture": "none",
+     "at": "doctor"
+    },
+    {
+     "who": {
+      "name": "CA",
+      "look": "woman",
+      "skin": "wheat",
+      "outfit": "purple"
+     },
+     "x": 55,
+     "expression": "thinking",
+     "gesture": "chin",
+     "at": "CA"
+    },
+    {
+     "who": {
+      "name": "Consultant",
+      "look": "young_man",
+      "skin": "dark",
+      "outfit": "orange"
+     },
+     "x": 82,
+     "expression": "neutral",
+     "gesture": "point",
+     "at": "consultant"
+    }
+   ],
+   "props": [
+    {
+     "type": "laptop",
+     "x": 70,
+     "label": "INVOICE",
+     "at": "billing"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "character",
+   "who": {
+    "name": "Neha",
+    "look": "young_woman",
+    "skin": "medium",
+    "outfit": "blue",
+    "glasses": true
+   },
+   "expression": "confident",
+   "gesture": "none",
+   "props": [
+    {
+     "type": "laptop",
+     "label": "OFFICE PLAN",
+     "at": "designed"
+    },
+    {
+     "type": "receipt",
+     "label": "₹1,00,000",
+     "at": "bill"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Builder",
+     "icon": "office"
+    },
+    {
+     "label": "Neha",
+     "icon": "person",
+     "value": "₹90,000",
+     "value_at": "₹90,000",
+     "tone": "loss"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "payment",
+     "item": "note",
+     "count": 6,
+     "label": "PAID",
+     "tone": "loss"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "character",
+   "who": {
+    "name": "Neha",
+    "look": "young_woman",
+    "skin": "medium",
+    "outfit": "blue",
+    "glasses": true
+   },
+   "expression": "angry",
+   "gesture": "point",
+   "change": [
+    {
+     "at": "asked",
+     "expression": "thinking",
+     "gesture": "chin"
+    },
+    {
+     "at": "TDS",
+     "expression": "shocked",
+     "gesture": "none"
+    }
+   ],
+   "props": [
+    {
+     "type": "doc",
+     "label": "TDS",
+     "at": "TDS"
+    }
+   ]
+  },
+  {
+   "from_line": 6,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Up to ₹50,000 a year",
+    "icon": "check",
+    "value": "No TDS"
+   },
+   "right": {
+    "label": "Above ₹50,000",
+    "icon": "doc",
+    "value": "10% TDS"
+   }
+  },
+  {
+   "from_line": 7,
+   "kind": "chart",
+   "type": "stack",
+   "prefix": "₹",
+   "total": 100,
+   "total_label": "₹100 billed",
+   "items": [
+    {
+     "label": "Reaches bank",
+     "value": 90,
+     "display": "₹90",
+     "at": "₹90"
+    },
+    {
+     "label": "Tax paid for her",
+     "value": 10,
+     "display": "₹10",
+     "at": "₹10"
+    }
+   ]
+  },
+  {
+   "from_line": 8,
+   "kind": "object",
+   "item": "shield",
+   "label": "PAN",
+   "sub": "TAX PAID",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "doc",
+     "label": "FORM 168",
+     "at": "Form"
+    }
+   ]
+  },
+  {
+   "from_line": 10,
+   "kind": "counter",
+   "from": 0,
+   "to": 120000,
+   "prefix": "₹",
+   "label": "tax already paid",
+   "at": "That's",
+   "duration": 1.6,
+   "tone": "gain",
+   "icon": "doc",
+   "icon_label": "TDS"
+  },
+  {
+   "from_line": 11,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Income tax",
+     "icon": "bank"
+    },
+    {
+     "label": "Neha",
+     "icon": "person",
+     "value": "Refund",
+     "value_at": "refund",
+     "tone": "gain"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "extra",
+     "item": "coin",
+     "count": 5,
+     "label": "REFUND",
+     "tone": "gain"
+    }
+   ]
+  },
+  {
+   "from_line": 12,
+   "kind": "diorama",
+   "setting": "office",
+   "time": "day",
+   "sign": "CLIENT",
+   "characters": [
+    {
+     "who": {
+      "name": "Client",
+      "look": "elder_man",
+      "skin": "wheat",
+      "outfit": "brown",
+      "mustache": true
+     },
+     "x": 30,
+     "expression": "neutral",
+     "gesture": "shrug",
+     "at": "client"
+    },
+    {
+     "who": {
+      "name": "Neha",
+      "look": "young_woman",
+      "skin": "medium",
+      "outfit": "blue",
+      "glasses": true
+     },
+     "x": 72,
+     "expression": "worried",
+     "gesture": "none",
+     "at": "catch",
+     "change": [
+      {
+       "at": "nothing",
+       "expression": "angry",
+       "gesture": "point"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "doc",
+     "x": 50,
+     "label": "TDS RETURN?",
+     "at": "files"
+    }
+   ]
+  },
+  {
+   "from_line": 14,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "Q1",
+     "label": "Match bills",
+     "icon": "check",
+     "at": "quarter",
+     "tone": "up"
+    },
+    {
+     "year": "Q2",
+     "label": "Match bills",
+     "icon": "check",
+     "at": "open",
+     "tone": "up"
+    },
+    {
+     "year": "Q3",
+     "label": "Chase missing",
+     "icon": "phone",
+     "at": "Call",
+     "tone": "up"
+    },
+    {
+     "year": "Q4",
+     "label": "Claim it",
+     "icon": "rupee",
+     "at": "yours",
+     "tone": "up"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Where did my ₹10,000 go?",
+  "key": "₹10,000",
+  "key_color": "red",
+  "item": "receipt",
+  "item_label": "₹90,000",
+  "who": null,
+  "stamp": null,
+  "bg": "forest",
+  "tag": "₹10 MATH"
+ },
+ "caption": "Billed a company ₹1 lakh and got ₹90,000? Business clients cut 10% TDS on professional fees once they pay you over ₹50,000 in a year. That ₹10 out of every ₹100 is tax already paid in your name: check it in Form 168 on the income tax portal every quarter, and chase any client whose credit is missing. Save this, and send it to a CA, doctor or consultant friend.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#tds",
+  "#incometax",
+  "#professionals",
+  "#freelancerindia",
+  "#charteredaccountant",
+  "#businessmath"
+ ],
+ "sources": [
+  {
+   "title": "Income Tax Department: Section 393, Table Sl. No. 6",
+   "url": "https://www.incometaxindia.gov.in/w/section-393-6",
+   "claims": "TDS on professional fees 10%; threshold ₹50,000 a year per payer; individuals/HUFs paying for personal purposes don't deduct."
+  },
+  {
+   "title": "Busy: Section 393 TDS on professional and technical fees, tax year 2026-27",
+   "url": "https://busy.in/tds/section-393-tds-on-professional-and-technical-fees-rates-threshold-due-dates-and-compliance-guide-for-tax-year-2026-27/",
+   "claims": "10% rate for professional services; ₹50,000 threshold tracked cumulatively per vendor; worked examples."
+  },
+  {
+   "title": "Business Today: TDS, TCS shake-up explainer (16 Apr 2026)",
+   "url": "https://www.businesstoday.in/personal-finance/tax/story/bt-explainer-tds-tcs-shake-up-decoding-new-tax-rates-codes-and-compliance-rules-525983-2026-04-16",
+   "claims": "10% TDS on professional fees under the Income-tax Act 2025."
+  },
+  {
+   "title": "Income Tax Department: Annual tax statement, Form 26AS / Form 168",
+   "url": "https://www.incometaxindia.gov.in/tax-services/process-annual-tax-statement-e-filing-form-26as-form-168",
+   "claims": "Form 168 is the TDS/TCS annual tax statement from tax year 2026-27 (Form 26AS up to 2025-26), viewed on the e-filing portal."
+  },
+  {
+   "title": "Business Standard: Form 26AS replaced by Form 168",
+   "url": "https://www.business-standard.com/finance/personal-finance/form-26as-replaced-by-form-168-here-s-step-by-step-process-to-download-it-126051100445_1.html",
+   "claims": "Form 168 replaces 26AS; lists TDS reported against your PAN."
+  },
+  {
+   "title": "Income Tax Department: Refund of excess tax paid",
+   "url": "https://www.incometaxindia.gov.in/w/refund-of-excess-tax-paid-160-by-the-taxpayer",
+   "claims": "Tax paid, including TDS, above tax payable is refunded; claimed through the return of income."
+  },
+  {
+   "title": "Business Today: TDS refund explained (10 Jun 2026)",
+   "url": "https://www.businesstoday.in/personal-finance/tax/story/tds-refund-explained-who-can-claim-it-how-to-get-it-through-itr-and-check-status-535890-2026-06-10",
+   "claims": "Excess TDS is claimed back as a refund through the ITR."
+  },
+  {
+   "title": "Income Tax Department: FAQs on TDS",
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-tax-deducted-source",
+   "claims": "Credit is given as per Form 168; it can be missing if the payer doesn't file the TDS statement; contact the payer."
+  },
+  {
+   "title": "ClearTax: Form 26AS guide",
+   "url": "https://cleartax.in/guide/taxcredit",
+   "claims": "Verify TDS in the statement before filing; if tax wasn't deposited, contact the deductor to fix it."
+  }
+ ],
+ "_fact_check_notes": "Picked for professionals (must-pick segment, never covered) on a ₹10 math Wednesday. The first candidate, the new 0.4% UPI MDR above ₹2,000, was dropped for today because NPCI deferred it and the final rate/date isn't notified (queued as needs_check). TDS 10% on professional fees and the ₹50,000 yearly threshold: incometaxindia.gov.in Section 393 table + Busy + Business Today (all opened 2026-12-16). Form 168 replacing 26AS: official e-filing help page + Business Standard. Excess TDS refunded only through the return: official refund page + Business Today. Missing credit when the payer doesn't file/deposit, contact the payer: official TDS FAQ + ClearTax. Softened: 'most business clients' (individuals paying for personal purposes don't deduct); no section numbers or due dates spoken. Neha is an illustrative worked example (₹1 lakh bill; ₹12 lakh × 10% = ₹1.2 lakh). Scores: usefulness 5, story pull 4, segment fit 5, visuals 4, verifiability 5."
+}
