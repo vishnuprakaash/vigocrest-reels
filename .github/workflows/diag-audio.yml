@@ -18,7 +18,7 @@ jobs:
           mkdir art && cd art
           gh api repos/${{ github.repository }}/actions/artifacts/16947560545/zip > a.zip && unzip -q a.zip && ls -la . qa
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
-          pip -q install faster-whisper soundfile numpy 'av<15' || true
+          pip -q install faster-whisper soundfile numpy
       - name: Inspect
         working-directory: art
         run: |
