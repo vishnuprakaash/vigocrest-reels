@@ -21,12 +21,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from plan import TOKEN  # noqa: E402
 
 SR = 24000
-STYLE_EN = ("Read this like a warm, confident Indian storyteller telling a friend a true business story. Clear Indian English, "
-            "medium pace, a natural pause at every full stop, light emphasis on numbers and the twist. Words in Devanagari are names "
-            "or Hindi words: say them the way a native Hindi speaker would.")
-STYLE_HI = ("Read this in natural spoken Hinglish, like a friendly Indian storyteller from Delhi or Mumbai telling a true business story. "
-            "Devanagari words are Hindi, Latin words are English, mixed the way people really talk. Medium pace, a natural pause at "
-            "every full stop, light emphasis on numbers and the twist.")
+# Kept short and phrased as a director's note ending in a colon: on 2026-12-16 a long instruction block
+# ("Read this like ... Read aloud exactly this script, nothing else:") was spoken aloud as the first 18 s of the reel.
+STYLE_EN = "In a warm, confident Indian English storyteller voice, at a medium pace, say"
+STYLE_HI = "In a friendly Hinglish storyteller voice from Delhi, mixing Hindi and English naturally, at a medium pace, say"
 TTS_MODELS = [m for m in [os.environ.get("TTS_MODEL", "")] if m] + [
     "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 
@@ -115,7 +113,7 @@ def gemini_take(text, style, voice):
         for attempt in range(3):
             try:
                 r = c.models.generate_content(
-                    model=model, contents=f"{style}\n\nRead aloud exactly this script, nothing else:\n\n{text}",
+                    model=model, contents=f"{style}:\n\n{text}" if style else text,
                     config=types.GenerateContentConfig(response_modalities=["AUDIO"], speech_config=types.SpeechConfig(
                         voice_config=types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice)))))
                 print(f"Gemini TTS: {model}, voice {voice}")
@@ -372,6 +370,61 @@ def build_timing(lines, hinglish, audio, ww):
     return out
 
 
+# ------------------------------------------------------------------------- take check
+_PROMPT_ONLY = ("read this like warm confident indian storyteller telling friend true business story clear english medium "
+                "pace natural pause every full stop light emphasis numbers twist words devanagari names hindi say them way "
+                "native speaker would aloud exactly script nothing else spoken hinglish mixed people really talk delhi mumbai "
+                "mixing naturally voice")
+
+
+def _ph(ws):
+    return [phon(norm(w)) for w in ws]
+
+
+def check_take(audio, lines, hinglish, style):
+    """Listen to a TTS take before it is used. Cuts anything spoken before the hook (e.g. the style note read aloud),
+    then checks that no prompt words remain, the hook is there and enough of the script is heard.
+    -> (audio, report dict with ok + reason)."""
+    ww = whisper_words(audio, hinglish)
+    script = [norm(w) for t in (tokens(l, hinglish)[1] for l in lines) for w in t.split()]
+    sph = set(_ph(script))
+    prompt_words = set(_ph((_PROMPT_ONLY + " " + (style or "")).split())) - sph - {"_"}
+    prompt_words = {w for w in prompt_words if len(w) >= 3}
+    hook = [norm(w) for w in tokens(lines[0], hinglish)[1].split()][:6]
+    early = [x for x in ww if x[1] < 30.0]  # the hook is near the start; don't match its words later in the script
+    a, b = _ph(hook), _ph([w for w, _, _ in early])
+    blocks = [m for m in difflib.SequenceMatcher(a=a, b=b, autojunk=False).get_matching_blocks() if m.size]
+    # the hook counts as heard where its own first words are heard in a row (one word for a one-word hook);
+    # a later match of its words (e.g. "one lakh rupees" again in line 3) is never taken for the start
+    first = [m for m in blocks if m.a == 0 and m.size >= min(2, len(a))]
+    start = first[0].b if first else None
+    cut = 0.0
+    lead_leak = [w for w, _, _ in ww[:start or 0] if phon(norm(w)) in prompt_words]
+    if start is not None and start > 0 and ww[start][1] > 1.0 and len(lead_leak) >= 2:
+        lead = " ".join(w for w, _, _ in ww[:start])
+        cut = max(0.0, ww[start][1] - 0.15)
+        print(f"voice check: {cut:.1f}s spoken before the hook, cutting it: {lead[:200]}")
+        audio = audio[int(cut * SR):]
+        ww = [(w, s - cut, e - cut) for w, s, e in ww[start:]]
+    leaked = [w for w, _, _ in ww if phon(norm(w)) in prompt_words]
+    keys = [k for k in script if k]
+    _, matched = align(keys, ww, len(audio) / SR)
+    cover = matched / max(1, len(keys))
+    need = 0.55 if hinglish else 0.8
+    rep = {"cut_lead_s": round(cut, 2), "hook_found": start is not None, "heard": round(cover, 2),
+           "prompt_words": leaked[:12], "heard_start": " ".join(w for w, _, _ in ww[:12])}
+    why = []
+    if start is None and not hinglish:  # Hinglish whisper spells too loosely to insist on this
+        why.append("hook not heard at the start")
+    if len(leaked) >= 3:
+        why.append(f"instruction words spoken: {' '.join(leaked[:8])}")
+    if cover < need:
+        why.append(f"only {cover:.0%} of the script heard (need {need:.0%})")
+    rep["ok"], rep["reason"] = not why, "; ".join(why)
+    print(f"voice check: {'OK' if not why else 'FAILED: ' + rep['reason']} (heard {cover:.0%}; starts '{rep['heard_start']}')")
+    return audio, rep
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("work")
@@ -382,7 +435,7 @@ def main():
     hinglish = spec.get("language", "en").lower().startswith("hi")
     lines = spec["lines"]
     voice_texts = [tokens(l, hinglish)[1] for l in lines]
-    audio, engine = None, a.engine
+    audio, engine, check = None, a.engine, {}
     reuse = os.environ.get("REEL_VOICE_FILE", "").strip()
     if reuse and os.path.exists(reuse):  # re-time or re-render an earlier take without spending a TTS request
         audio, sr = sf.read(reuse, dtype="float32")
@@ -391,10 +444,19 @@ def main():
         engine = "reused"
         print(f"reusing voice from {reuse}")
     elif engine == "gemini" and os.environ.get("GEMINI_API_KEY", "").strip():
-        try:
-            audio = trim(gemini_take("\n".join(voice_texts), STYLE_HI if hinglish else STYLE_EN, os.environ.get("REEL_VOICE", "Charon")))
-        except Exception as e:
-            print(f"Gemini TTS unavailable ({str(e)[:200]}); using the free local voice instead")
+        style = STYLE_HI if hinglish else STYLE_EN
+        # one normal try, and only if that take fails the check, one more with no style note at all (no quota spent otherwise)
+        for attempt, st in enumerate((style, None)):
+            try:
+                take = trim(gemini_take("\n".join(voice_texts), st, os.environ.get("REEL_VOICE", "Charon")))
+            except Exception as e:
+                print(f"Gemini TTS unavailable ({str(e)[:200]}); using the free local voice instead")
+                break
+            take, check = check_take(take, lines, hinglish, st)
+            if check["ok"]:
+                audio = take
+                break
+            print(f"Gemini take {attempt + 1} failed the voice check; " + ("retrying without a style note" if st else "using the free local voice"))
     if audio is None:
         engine = "indic"
         tts = Indic(hinglish)
@@ -403,6 +465,7 @@ def main():
             parts += [trim(tts.say(t, i)), np.zeros(int(0.35 * SR), np.float32)]
             print(f"voiced line {i}: {t}", flush=True)
         audio = np.concatenate(parts)
+        check = dict(check_take(audio, lines, hinglish, None)[1], engine="indic")
     f = 1.0
     if engine != "reused":
         audio = np.concatenate([np.zeros(int(0.2 * SR), np.float32), audio])
@@ -416,7 +479,7 @@ def main():
     print("whisper:", " ".join(w for w, _, _ in ww))
     tl = build_timing(lines, hinglish, audio, ww)
     dur = len(audio) / SR
-    json.dump({"duration": round(dur, 3), "engine": engine, "tempo": round(f, 3), "lines": tl},
+    json.dump({"duration": round(dur, 3), "engine": engine, "tempo": round(f, 3), "voice_check": check, "lines": tl},
               open(os.path.join(a.work, "timing.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"voice {dur:.1f}s via {engine}")
     if dur < 60:
