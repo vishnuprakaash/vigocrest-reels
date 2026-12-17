@@ -14,8 +14,11 @@ Let T = today's date in India (Asia/Kolkata).
 - Sunday run: T+1, T+2, T+3 (Mon, Tue, Wed).
 - Wednesday run: T+1 .. T+4 (Thu, Fri, Sat, Sun).
 - Any other day (a manual or catch-up run): every date from T+1 up to and including the next Wednesday or Sunday.
-- Also include T itself if `specs/<T>.json` is missing and it is before 2 PM IST (a catch-up: it then renders on push).
+- Also include T itself if `specs/<T>.json` is missing and it is before 5 PM IST (a catch-up: it renders on push
+  in about 20 minutes and posts at 7:30 PM). Write T first in that case, before anything else.
 - Skip any date whose `specs/<date>.json` already exists on `main`. If every date is done, stop and push nothing.
+- Check: `ls specs/` after the run must show a spec for every date from T+1 (or T) to the end of the batch.
+  `reel.yml` warns on Telegram each morning if today or the next 2 days have no spec.
 
 Work through the dates in order, oldest first.
 
