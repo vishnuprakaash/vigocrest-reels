@@ -87,28 +87,6 @@
   "origin": "concept doc"
  },
  {
-  "id": "chik-1-rupee-sachet",
-  "pillar": "tips",
-  "segments": [
-   "shops",
-   "makers"
-  ],
-  "hook": "Shampoo for ₹1 changed rural India",
-  "story": "Chik made shampoo affordable in ₹1 sachets and is credited with the sachet revolution. Lesson: price the first try, not the bottle.",
-  "sources": [
-   {
-    "title": "Business Standard: Chik shampoo in new avatar",
-    "url": "https://www.business-standard.com/article/press-releases/chik-shampoo-in-new-avatar-111091400108_1.html",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "dabbawala-reliability",
   "pillar": "tips",
   "segments": [
