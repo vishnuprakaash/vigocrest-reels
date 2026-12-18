@@ -48,7 +48,7 @@ def main(work):
         ms = max(0, int(t * 1000))
         flt.append(f"[{k + 2}:a]aresample=48000,volume={vol},adelay={ms}|{ms}[s{k}]")
         mixin.append(f"[s{k}]")
-    flt.append("".join(mixin) + f"amix=inputs={len(mixin)}:normalize=0:duration=first,alimiter=limit=0.95,atrim=0:{T}[out]")
+    flt.append("".join(mixin) + f"amix=inputs={len(mixin)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.95,atrim=0:{T}[out]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(flt), "-map", "[out]", "-ac", "2", "-ar", "48000",
                     os.path.join(work, "mix.wav")], check=True)
     print(f"mix.wav ({name}, {len(cues)} effects)")

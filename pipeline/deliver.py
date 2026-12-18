@@ -22,6 +22,11 @@ def main(work):
     cid = tg.chat_id()
     title = spec.get("title", "Today's reel")
     head = f"🎬 {spec.get('date', '')} · {PILLAR.get(spec.get('pillar'), spec.get('pillar', ''))} · {spec.get('segment', '')} · {'Hinglish' if str(spec.get('language')).startswith('hi') else 'English'}\n{title}"
+    tpath = os.path.join(work, "timing.json")
+    vc = json.load(open(tpath, encoding="utf-8")).get("voice_check") if os.path.exists(tpath) else None
+    if vc:
+        head += ("\n🔊 Voice check OK: starts \"" + vc.get("heard_start", "")[:80] + "…\"" if vc.get("ok") else
+                 "\n⚠️ VOICE CHECK FAILED: " + vc.get("reason", "") + ". Auto-post is held; listen before posting.")
     with open(os.path.join(work, "reel.mp4"), "rb") as fh:
         tg.call("sendVideo", {"chat_id": cid, "caption": head[:1000], "supports_streaming": "true", "width": "1080", "height": "1920"},
                 {"video": ("vigocrest-reel.mp4", fh.read(), "video/mp4")})
