@@ -375,28 +375,6 @@
   "origin": "concept doc"
  },
  {
-  "id": "maggi-320-crore",
-  "pillar": "wwyd",
-  "segments": [
-   "fnb",
-   "makers"
-  ],
-  "hook": "Burn ₹320 crore of your own product?",
-  "story": "In 2015 Nestlé India withdrew Maggi and destroyed stock worth about ₹320 crore, then relaunched. What would you do?",
-  "sources": [
-   {
-    "title": "FoodNavigator: Nestlé India to destroy Maggi stock",
-    "url": "https://www.foodnavigator.com/Article/2015/06/16/Nestle-estimates-cost-of-withdrawn-Maggi-stock/",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "infosys-1-million",
   "pillar": "wwyd",
   "segments": [
