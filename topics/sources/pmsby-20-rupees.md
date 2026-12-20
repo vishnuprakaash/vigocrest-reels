@@ -1,14 +1,14 @@
-# ₹20 a year that protects your shop
+# ₹20 a year that protects your shop (told for services: electrician)
 
-Pillar: money · Segments: shops, services, home
-
-PMSBY gives ₹2 lakh accidental death/disability cover for ₹20 a year, ages 18 to 70, via your bank. One accident without cover can close a small business.
+Pillar: money · Segments: services, shops, home · Checked 2026-12-20
 
 ## Sources
 
-1. [ICICI Bank: PMSBY](https://www.icici.bank.in/personal-banking/insurance/government-schemes/pmsby) (opened 2026-12-13, concept doc)
-2. _Second independent source: added by the morning task before this topic is used._
+1. [Dept of Financial Services: PMSBY](https://financialservices.gov.in/index.php/pradhan-mantri-suraksha-bima-yojana-pmsby)
+2. [ICICI Bank: PMSBY, ₹20/year accident cover](https://www.icici.bank.in/personal-banking/insurance/government-schemes/pmsby)
 
 ## Claims checked
 
-- _Filled in when the topic is used._
+- ₹20/year; ₹2 lakh death/total disability, ₹1 lakh partial; age 18-70; bank auto-debit; cover 1 June-31 May: both sources.
+- Debit in late May (25-31), account must hold balance, nominee at enrolment: source 2 (ICICI).
+- Suresh is an illustrative example, said to be one in the reel. Not claimed: what counts as partial disability, claim timelines.

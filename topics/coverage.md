@@ -2,16 +2,16 @@
 
 Generated 2026-12-20 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **5**. Queue: **35** topics (0 fully checked).
+Reels made: **6**. Queue: **34** topics (0 fully checked).
 
 ## Segments
 
 | Segment | Reels | Days since last | Queued |
 |---|---|---|---|
-| Shops and retail | 2 | 8 | 14 |
+| Shops and retail | 2 | 8 | 13 |
 | Food and beverage | 1 | 7 | 10 |
-| Home businesses | 1 | 6 | 4 |
-| Local services | 0 | 6 | 14 |
+| Home businesses | 1 | 6 | 3 |
+| Local services | 1 | 6 | 13 |
 | Professionals | 1 | 5 | 5 |
 | Freelancers and solo | 0 | 5 | 10 |
 | Small manufacturers and traders | 0 | 6 | 13 |
@@ -21,7 +21,7 @@ Reels made: **5**. Queue: **35** topics (0 fully checked).
 | Pillar | Reels | Queued |
 |---|---|---|
 | Real business story | 2 | 2 |
-| Money mistake or success habit | 2 | 11 |
+| Money mistake or success habit | 3 | 10 |
 | The ₹10 business math | 1 | 6 |
 | Business tips and tricks | 0 | 5 |
 | What would you do? | 0 | 5 |
@@ -31,6 +31,7 @@ Reels made: **5**. Queue: **35** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-22 | money | services | hinglish | ₹20 a year for a ₹2 lakh accident cover: PMSBY |  |
 | 2026-12-21 | story | shops | hinglish | One dal changed everything: the Haldiram story |  |
 | 2026-12-16 | math | professionals | en | Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees |  |
 | 2026-12-15 | money | home | hinglish | Udyam registration is free: never pay an agent |  |
