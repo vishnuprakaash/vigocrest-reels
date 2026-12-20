@@ -176,29 +176,6 @@
   "origin": "concept doc"
  },
  {
-  "id": "pmsby-20-rupees",
-  "pillar": "money",
-  "segments": [
-   "shops",
-   "services",
-   "home"
-  ],
-  "hook": "₹20 a year that protects your shop",
-  "story": "PMSBY gives ₹2 lakh accidental death/disability cover for ₹20 a year, ages 18 to 70, via your bank. One accident without cover can close a small business.",
-  "sources": [
-   {
-    "title": "ICICI Bank: PMSBY",
-    "url": "https://www.icici.bank.in/personal-banking/insurance/government-schemes/pmsby",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "upi-no-mdr",
   "pillar": "money",
   "segments": [
