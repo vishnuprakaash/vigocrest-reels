@@ -12,8 +12,9 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
 
 1. **Today's plan.** Run `python pipeline/topics.py today`. It gives the pillar (fixed by weekday), the language
    (Hinglish 5 days a week; English on Wednesday and Saturday), segments ordered by how long they've waited, the queue state and candidate topics.
-   Weekly rotation: Mon story, Tue money mistake/habit, Wed ₹10 math, Thu tips, Fri What would you do?,
-   Sat How giants fell, Sun story. Segments: shops, fnb (restaurants, cafes, cloud kitchens, street food, caterers),
+   Weekly rotation (since 2026-12-24): Mon story, Tue tips, Wed ₹10 math and How giants fell on alternate weeks,
+   Thu tips, Fri What would you do?, Sat tips, Sun money mistake/habit. Tips reels (dream-selling, pricing, customer
+   psychology, small growth tricks) are still told through one real example, never a bare list. Segments: shops, fnb (restaurants, cafes, cloud kitchens, street food, caterers),
    home, services, professionals (doctors, CAs, lawyers, architects, consultants), freelancers (and solo businesses),
    makers (small manufacturers, traders, D2C).
    **Segment rule:** tell today's story for the segment that has waited longest. If `must_pick_segment` is set, you must
