@@ -2,7 +2,7 @@
 
 Generated 2026-12-20 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **8**. Queue: **32** topics (0 fully checked).
+Reels made: **9**. Queue: **32** topics (0 fully checked).
 
 ## Segments
 
@@ -14,7 +14,7 @@ Reels made: **8**. Queue: **32** topics (0 fully checked).
 | Local services | 1 | 6 | 13 |
 | Professionals | 1 | 5 | 5 |
 | Freelancers and solo | 0 | 5 | 10 |
-| Small manufacturers and traders | 0 | 3 | 11 |
+| Small manufacturers and traders | 1 | 3 | 11 |
 
 ## Pillars
 
@@ -22,7 +22,7 @@ Reels made: **8**. Queue: **32** topics (0 fully checked).
 |---|---|---|
 | Real business story | 2 | 2 |
 | Money mistake or success habit | 3 | 10 |
-| The ₹10 business math | 1 | 6 |
+| The ₹10 business math | 2 | 6 |
 | Business tips and tricks | 1 | 4 |
 | What would you do? | 1 | 4 |
 | How giants fell | 0 | 6 |
@@ -31,6 +31,7 @@ Reels made: **8**. Queue: **32** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-23 | math | makers | en | A ₹10 packet and the ₹1.50 gas bill |  |
 | 2026-12-22 | money | services | hinglish | ₹20 a year for a ₹2 lakh accident cover: PMSBY |  |
 | 2026-12-21 | story | shops | hinglish | One dal changed everything: the Haldiram story |  |
 | 2026-12-18 | wwyd | fnb | hinglish | Burn ₹320 crore of your own stock? The Maggi recall |  |
