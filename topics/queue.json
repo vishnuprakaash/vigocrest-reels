@@ -43,28 +43,6 @@
   "origin": "concept doc"
  },
  {
-  "id": "dabbawala-reliability",
-  "pillar": "tips",
-  "segments": [
-   "services",
-   "fnb"
-  ],
-  "hook": "Lakhs of lunches a day, almost no mistakes",
-  "story": "Mumbai's dabbawalas sell one thing: reliability, using a simple colour and number code that Harvard studied. Lesson: a simple system beats talent.",
-  "sources": [
-   {
-    "title": "The World: What Harvard learned from the dabbawalas",
-    "url": "https://theworld.org/stories/2014/04/16/what-harvard-learned-studying-indias-lunch-box-delivery-system-0",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "flipkart-cod",
   "pillar": "tips",
   "segments": [

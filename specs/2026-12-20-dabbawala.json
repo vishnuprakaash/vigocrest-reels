@@ -1,0 +1,443 @@
+{
+ "date": "2026-12-20",
+ "title": "2 lakh lunches a day, no app: the dabbawala system",
+ "topic_id": "dabbawala-reliability",
+ "pillar": "story",
+ "segment": "services",
+ "segments": [
+  "services",
+  "fnb"
+ ],
+ "language": "hinglish",
+ "music": "docu-pluck",
+ "lines": [
+  {
+   "voice": "पाँच हज़ार लोग, दो लाख डब्बे, ग़लती लगभग ज़ीरो।",
+   "caption": "5,000 log, 2 lakh dabbe, galti lagbhag zero."
+  },
+  {
+   "voice": "अगर आप laundry, repair या salon जैसी कोई service देते हैं, तो ये कहानी आपकी है।",
+   "caption": "Agar aap laundry, repair ya salon jaisi koi service dete hain, toh ye kahaani aapki hai."
+  },
+  {
+   "voice": "बात है अठारह सौ नब्बे की, Bombay की।",
+   "caption": "Baat hai 1890 ki, Bombay ki."
+  },
+  {
+   "voice": "महादेव हावजी बच्चे ने करीब सौ लोगों के साथ एक काम शुरू किया।",
+   "caption": "Mahadeo Havaji Bachche ne kareeb 100 logon ke saath ek kaam shuru kiya."
+  },
+  {
+   "voice": "घर से tiffin उठाओ, office तक पहुँचाओ, और खाली डब्बा वापस घर।",
+   "caption": "Ghar se tiffin uthao, office tak pahunchao, aur khaali dabba wapas ghar."
+  },
+  {
+   "voice": "आज करीब पाँच हज़ार डब्बेवाले हर दिन लगभग दो लाख डब्बे पहुँचाते हैं।",
+   "caption": "Aaj kareeb 5,000 dabbawale har din lagbhag 2 lakh dabbe pahunchate hain."
+  },
+  {
+   "voice": "कई ने बहुत कम पढ़ाई की है। न computer, न app।",
+   "caption": "Kai ne bahut kam padhaai ki hai. Na computer, na app."
+  },
+  {
+   "voice": "तो फिर इतने डब्बे गलत office क्यों नहीं पहुँचते?",
+   "caption": "Toh phir itne dabbe galat office kyun nahi pahunchte?"
+  },
+  {
+   "voice": "जवाब है एक छोटा सा code, जो हर डब्बे के ढक्कन पर लिखा होता है।",
+   "caption": "Jawaab hai ek chhota sa code, jo har dabbe ke dhakkan par likha hota hai."
+  },
+  {
+   "voice": "रंग और numbers में: किस station से उठा, कहाँ उतरेगा, कौन सी building, कौन सी मंज़िल।",
+   "caption": "Rang aur numbers mein: kis station se utha, kahaan utrega, kaun si building, kaun si manzil."
+  },
+  {
+   "voice": "हर station पर डब्बे इसी code से छँटते हैं, और Mumbai local की timing पर पूरा system चलता है।",
+   "caption": "Har station par dabbe isi code se chhantte hain, aur Mumbai local ki timing par poora system chalta hai."
+  },
+  {
+   "voice": "ये इतना भरोसेमंद है कि Harvard Business School ने इस पर case study लिखी।",
+   "caption": "Ye itna bharosemand hai ki Harvard Business School ne is par case study likhi."
+  },
+  {
+   "voice": "असली राज़: इन्होंने याददाश्त पर भरोसा नहीं किया। इन्होंने system बनाया।",
+   "caption": "Asli raaz: inhone yaaddaasht par bharosa nahi kiya. Inhone system banaya."
+  },
+  {
+   "voice": "आपकी दुकान में भी गलतियाँ अक्सर भूलने से होती हैं, मेहनत की कमी से नहीं।",
+   "caption": "Aapki dukaan mein bhi galtiyaan aksar bhoolne se hoti hain, mehnat ki kami se nahi."
+  },
+  {
+   "voice": "तो आज से हर कपड़े, हर phone, हर order पर एक tag लगाइए: नाम और तारीख़।",
+   "caption": "Toh aaj se har kapde, har phone, har order par ek tag lagaiye: naam aur taareekh."
+  },
+  {
+   "voice": "Customer मेहनत नहीं देखता। वो देखता है, काम समय पर सही हाथ में पहुँचा या नहीं।",
+   "caption": "Customer mehnat nahi dekhta. Wo dekhta hai, kaam samay par sahi haath mein pahuncha ya nahi."
+  },
+  {
+   "voice": "छोटा सा system, हर दिन। यही भरोसा बनाता है।",
+   "caption": "Chhota sa system, har din. Yahi bharosa banata hai."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "tiffin",
+   "label": "DABBA",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "check",
+     "label": "",
+     "at": "zero"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "SURESH LAUNDRY & REPAIR",
+   "characters": [
+    {
+     "who": {
+      "name": "Suresh",
+      "look": "man",
+      "skin": "medium",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 36,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "Agar",
+     "change": [
+      {
+       "at": "kahaani",
+       "expression": "thinking",
+       "gesture": "chin"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 66,
+     "label": "LAUNDRY",
+     "at": "laundry"
+    },
+    {
+     "type": "phone",
+     "x": 82,
+     "label": "REPAIR",
+     "at": "repair"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Mumbai",
+     "label": "Bombay, 1890",
+     "at": "Bombay"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "character",
+   "who": {
+    "name": "Dabbawala",
+    "look": "elder_man",
+    "skin": "wheat",
+    "outfit": "white",
+    "cap": true,
+    "mustache": true
+   },
+   "expression": "neutral",
+   "gesture": "none",
+   "bubble": "Ghar ka khaana!",
+   "bubble_at": "kaam",
+   "change": [
+    {
+     "at": "100",
+     "expression": "confident",
+     "gesture": "point"
+    },
+    {
+     "at": "kaam",
+     "expression": "happy",
+     "gesture": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "label": "",
+     "at": "kaam"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "HOME",
+     "label": "Pick up tiffin",
+     "icon": "tiffin",
+     "at": "Ghar",
+     "tone": "up"
+    },
+    {
+     "year": "OFFICE",
+     "label": "Deliver lunch",
+     "icon": "office",
+     "at": "office",
+     "tone": "up"
+    },
+    {
+     "year": "HOME",
+     "label": "Empty dabba back",
+     "icon": "house",
+     "at": "khaali",
+     "tone": "up"
+    }
+   ]
+  },
+  {
+   "from_line": 5,
+   "kind": "counter",
+   "from": 0,
+   "to": 200000,
+   "prefix": "",
+   "suffix": "",
+   "label": "dabbas a day",
+   "at": "2",
+   "duration": 1.6,
+   "tone": "gain",
+   "icon": "tiffin",
+   "icon_label": "5,000 men"
+  },
+  {
+   "from_line": 6,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "No computer",
+    "icon": "laptop"
+   },
+   "right": {
+    "label": "No app",
+    "icon": "phone"
+   },
+   "stamp": "NO TECH",
+   "stamp_at": "app"
+  },
+  {
+   "from_line": 8,
+   "kind": "object",
+   "item": "tiffin",
+   "label": "DABBA",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "price_tag",
+     "label": "VLP-3-MT-12",
+     "at": "code"
+    },
+    {
+     "item": "signboard",
+     "label": "STATION 3",
+     "at": "station"
+    },
+    {
+     "item": "doc",
+     "label": "FLOOR 12",
+     "at": "manzil"
+    }
+   ]
+  },
+  {
+   "from_line": 10,
+   "kind": "diorama",
+   "setting": "street",
+   "time": "day",
+   "sign": "LOCAL STATION",
+   "crowd": 4,
+   "characters": [
+    {
+     "who": {
+      "name": "Dabbawala",
+      "look": "elder_man",
+      "skin": "wheat",
+      "outfit": "white",
+      "cap": true,
+      "mustache": true
+     },
+     "x": 30,
+     "expression": "confident",
+     "gesture": "point",
+     "at": "station"
+    },
+    {
+     "who": {
+      "name": "Dabbawala 2",
+      "look": "young_man",
+      "skin": "medium",
+      "outfit": "white",
+      "cap": true
+     },
+     "x": 62,
+     "expression": "happy",
+     "gesture": "none",
+     "at": "chhantte"
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "x": 46,
+     "label": "3",
+     "at": "code"
+    },
+    {
+     "type": "clock",
+     "x": 80,
+     "label": "",
+     "at": "timing"
+    }
+   ]
+  },
+  {
+   "from_line": 11,
+   "kind": "headline",
+   "paper": "THE BUSINESS DAILY",
+   "date": "2010",
+   "text": "Harvard writes a case on Mumbai's dabbawalas",
+   "icon": "tiffin"
+  },
+  {
+   "from_line": 12,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Memory",
+    "icon": "question"
+   },
+   "right": {
+    "label": "System",
+    "icon": "check"
+   }
+  },
+  {
+   "from_line": 13,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "SURESH LAUNDRY & REPAIR",
+   "characters": [
+    {
+     "who": {
+      "name": "Suresh",
+      "look": "man",
+      "skin": "medium",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 36,
+     "expression": "worried",
+     "gesture": "shrug",
+     "at": "Aapki",
+     "change": [
+      {
+       "at": "tag",
+       "expression": "confident",
+       "gesture": "point"
+      },
+      {
+       "at": "Customer",
+       "expression": "thinking",
+       "gesture": "chin"
+      },
+      {
+       "at": "bharosa",
+       "expression": "happy",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "price_tag",
+     "x": 66,
+     "label": "NAME · DATE",
+     "at": "tag"
+    },
+    {
+     "type": "check",
+     "x": 84,
+     "label": "",
+     "at": "samay"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "2 lakh lunches, no app",
+  "key": "no app",
+  "key_color": "leaf",
+  "item": "tiffin",
+  "item_label": "DABBA",
+  "who": null,
+  "expression": "happy",
+  "stamp": null,
+  "bg": "forest",
+  "tag": "STORY"
+ },
+ "caption": "Since 1890, Mumbai's dabbawalas have carried home-cooked lunch to offices. Today about 5,000 of them move nearly 2 lakh tiffins a day with a simple code painted on the lid, no app, no computer. Harvard wrote a case study on it. What's the one tag or system that would stop mistakes in your service business?",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#mumbaidabbawala",
+  "#servicebusiness",
+  "#businessstory",
+  "#customerservice",
+  "#businesslessons"
+ ],
+ "sources": [
+  {
+   "title": "Governance Now: Dabbawallahs, carriers that feed a hungry Mumbai every day",
+   "url": "https://www.governancenow.com/news/regular-story/dabbawallahs-carriers-feed-hungry-mumbai-every-day",
+   "claims": "1890 start by Mahadeo Havaji Bachche with about 100 men; close to 5,000 dabbawalas; over 2,00,000 boxes a day; code on each dabba gives station, area, building and floor; colour-coded"
+  },
+  {
+   "title": "The Week: This Indian meal service is so efficient it's the envy of FedEx",
+   "url": "https://theweek.com/articles/445172/indian-meal-service-efficient-envy-fedex",
+   "claims": "some 5,000 men; over 200,000 meals a day; majority semi-literate or illiterate; alphanumeric code, no computers; Harvard Business School case study; empty tins returned home after lunch"
+  },
+  {
+   "title": "Wikipedia: Dabbawala (cites HBS case 610-059, Thomke & Sinha, 2010)",
+   "url": "https://en.wikipedia.org/wiki/Dabbawala",
+   "claims": "1890, Bachche, ~100 men; 4,500-5,000 dabbawalas; 1.75-2 lakh boxes; colour code for station, number for destination, building and floor markings; HBS case 2010"
+  },
+  {
+   "title": "The World (PRI): What Harvard learned studying India's lunch box delivery system",
+   "url": "https://theworld.org/stories/2014/04/16/what-harvard-learned-studying-indias-lunch-box-delivery-system-0",
+   "claims": "Harvard's Stefan Thomke studied it; credits the system and Mumbai's rail rhythm; rarely make mistakes"
+  },
+  {
+   "title": "MIT Sloan Management Review: India's dabbawalas, low-tech role models for business",
+   "url": "https://sloanreview.mit.edu/article/indias-dabbawalas-low-tech-role-models-for-business/",
+   "claims": "very low error rate; colour-coded logistics; time management; suburban rail; HBS case"
+  }
+ ],
+ "_fact_check_notes": "Picked for services (most overdue segment after home, which Lijjat covered this morning); story pillar (Sunday). 1890 + Bachche + ~100 men: Governance Now and Wikipedia. ~5,000 dabbawalas and ~2 lakh dabbas a day: Governance Now, The Week, The Better India, Wikipedia (MIT Sloan says 170,000+, so 'lagbhag 2 lakh'). Little schooling: The Week (majority semi-literate) + Wikipedia (avg 8th grade), softened to 'kai ne bahut kam padhaai'. Code on lid with station/building/floor and colours: Governance Now + Wikipedia. Harvard Business School case: Wikipedia (Thomke & Sinha 2010) + The World + The Week. Error-rate numbers (1 in 6/8/15 million, 'Six Sigma') are disputed (Forbes writer said he never used the term), so the reel only says 'galti lagbhag zero' and 'itna bharosemand'. Founding year wording: 1890 (two sources); not using the Parsi banker origin. Scores: usefulness 4, story pull 5, segment relevance 4, visual 5, verifiability 5."
+}
