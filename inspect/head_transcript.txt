@@ -1,3 +1,0 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-en [(0.0, 3.4, ' In a friendly English storyteller voice from Delhi,'), (3.4, 7.6, ' mixing Hindi and English naturally, at a medium pace, say,'), (7.6, 10.4, ' 7 women, 80 rupees and a man.'), (10.4, 12.6, ' If you are a good person from home,')]
-hi [(0.0, 3.6, ' जिद च्लेंना सब और साद आँद लिएज़।'), (3.6, 5.2, ' आप विक्षिन रविक्षें कर अग्टीएं और साद आँँच्टाई'), (5.2, 10.3, ' अग्टीट वाउग्टीट गब आप शाथ अर्थे आस्वी रूपई और इक सिद'), (10.6, 12.3, ' अगर आप गर से पापभड अचल प्रे शिद')]
