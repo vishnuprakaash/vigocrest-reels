@@ -2,7 +2,7 @@
 
 Generated 2026-12-20 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **6**. Queue: **34** topics (0 fully checked).
+Reels made: **7**. Queue: **34** topics (0 fully checked).
 
 ## Segments
 
@@ -14,7 +14,7 @@ Reels made: **6**. Queue: **34** topics (0 fully checked).
 | Local services | 1 | 6 | 13 |
 | Professionals | 1 | 5 | 5 |
 | Freelancers and solo | 0 | 5 | 10 |
-| Small manufacturers and traders | 0 | 6 | 13 |
+| Small manufacturers and traders | 1 | 6 | 13 |
 
 ## Pillars
 
@@ -22,7 +22,7 @@ Reels made: **6**. Queue: **34** topics (0 fully checked).
 |---|---|---|
 | Real business story | 2 | 2 |
 | Money mistake or success habit | 3 | 10 |
-| The ₹10 business math | 1 | 6 |
+| The ₹10 business math | 2 | 6 |
 | Business tips and tricks | 0 | 5 |
 | What would you do? | 0 | 5 |
 | How giants fell | 0 | 6 |
@@ -31,6 +31,7 @@ Reels made: **6**. Queue: **34** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-23 | math | makers | en | A ₹10 packet and the ₹1.50 gas bill |  |
 | 2026-12-22 | money | services | hinglish | ₹20 a year for a ₹2 lakh accident cover: PMSBY |  |
 | 2026-12-21 | story | shops | hinglish | One dal changed everything: the Haldiram story |  |
 | 2026-12-16 | math | professionals | en | Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees |  |
