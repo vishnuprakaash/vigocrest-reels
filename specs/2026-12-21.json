@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-21",
+ "title": "One dal changed everything: the Haldiram story",
+ "topic_id": "haldiram-thin-bhujia",
+ "pillar": "story",
+ "segment": "shops",
+ "segments": [
+  "shops",
+  "fnb"
+ ],
+ "language": "hinglish",
+ "music": "docu-pluck",
+ "lines": [
+  {
+   "voice": "एक दाल बदली। बन गया हल्दीराम।",
+   "caption": "Ek daal badli. Ban gaya Haldiram."
+  },
+  {
+   "voice": "अगर आपकी दुकान पर वही माल बिकता है जो बगल वाली पर, तो ये कहानी आपके लिए है।",
+   "caption": "Agar aapki dukaan par wahi maal bikta hai jo bagal wali par, toh ye kahani aapke liye hai."
+  },
+  {
+   "voice": "बीकानेर में एक लड़का था, गंगा बिशन अग्रवाल। सब उन्हें हल्दीराम जी कहते थे।",
+   "caption": "Bikaner mein ek ladka tha, Ganga Bishan Agarwal. Sab unhe Haldiram Ji kehte the."
+  },
+  {
+   "voice": "वो छोटी उम्र से अपने परिवार की भुजिया की दुकान में काम करते थे।",
+   "caption": "Wo chhoti umar se apne parivar ki bhujia ki dukaan mein kaam karte the."
+  },
+  {
+   "voice": "तब भुजिया बेसन से बनती थी।",
+   "caption": "Tab bhujia besan se banti thi."
+  },
+  {
+   "voice": "हल्दीराम जी ने बस एक चीज़ बदली। बेसन की जगह मोठ की दाल।",
+   "caption": "Haldiram Ji ne bas ek cheez badli. Besan ki jagah moth ki daal."
+  },
+  {
+   "voice": "मोठ राजस्थान की सूखी ज़मीन में उगती है, और वहाँ आसानी से मिल जाती थी।",
+   "caption": "Moth Rajasthan ki sookhi zameen mein ugti hai, aur wahan aasani se mil jaati thi."
+  },
+  {
+   "voice": "लोगों को वो भुजिया बहुत पसंद आई, और उसकी अलग पहचान बन गई।",
+   "caption": "Logon ko wo bhujia bahut pasand aayi, aur uski alag pehchaan ban gayi."
+  },
+  {
+   "voice": "फिर उन्होंने बीकानेर में अपनी छोटी सी दुकान खोली, मिठाई और namkeen की।",
+   "caption": "Phir unhone Bikaner mein apni chhoti si dukaan kholi, mithai aur namkeen ki."
+  },
+  {
+   "voice": "बाद में ये काम Delhi, Nagpur और Kolkata तक पहुँचा।",
+   "caption": "Baad mein ye kaam Delhi, Nagpur aur Kolkata tak pahuncha."
+  },
+  {
+   "voice": "आज हल्दीराम के products अस्सी से ज़्यादा देशों में बिकते हैं।",
+   "caption": "Aaj Haldiram ke products 80 se zyada deshon mein bikte hain."
+  },
+  {
+   "voice": "ध्यान दीजिए, उन्होंने कोई नया snack नहीं बनाया। पुराने snack में एक चीज़ बदली।",
+   "caption": "Dhyan dijiye, unhone koi naya snack nahi banaya. Purane snack mein ek cheez badli."
+  },
+  {
+   "voice": "आपकी दुकान में वो एक चीज़ क्या हो सकती है? कोई ingredient, कोई size, कोई तरीका।",
+   "caption": "Aapki dukaan mein wo ek cheez kya ho sakti hai? Koi ingredient, koi size, koi tareeka."
+  },
+  {
+   "voice": "आज ही एक ऐसी चीज़ चुनिए, जो आपके पास है और बगल वाली दुकान पर नहीं।",
+   "caption": "Aaj hi ek aisi cheez chuniye, jo aapke paas hai aur bagal wali dukaan par nahi."
+  },
+  {
+   "voice": "फिर ग्राहक को वही बार-बार बताइए। एक साफ़ फ़र्क़ ही आपकी पहचान बनता है।",
+   "caption": "Phir grahak ko wahi baar-baar bataiye. Ek saaf farq hi aapki pehchaan banta hai."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "packet",
+   "label": "BHUJIA",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "sack",
+     "label": "MOTH DAL",
+     "at": "daal"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "BIKANER",
+   "characters": [
+    {
+     "who": {
+      "name": "Haldiram Ji",
+      "look": "young_man",
+      "skin": "wheat",
+      "cap": true
+     },
+     "x": 38,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "Haldiram"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 72,
+     "label": "BHUJIA",
+     "at": "bhujia"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "sack",
+   "label": "BESAN",
+   "action": "float"
+  },
+  {
+   "from_line": 5,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Besan",
+    "icon": "sack",
+    "value": "Before"
+   },
+   "right": {
+    "label": "Moth dal",
+    "icon": "jar",
+    "value": "Haldiram Ji"
+   }
+  },
+  {
+   "from_line": 6,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Bikaner",
+     "label": "Moth grows here",
+     "at": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "from_line": 7,
+   "kind": "diorama",
+   "setting": "stall",
+   "time": "day",
+   "sign": "BHUJIA",
+   "crowd": 4,
+   "characters": [
+    {
+     "who": {
+      "name": "Haldiram Ji",
+      "look": "young_man",
+      "skin": "wheat",
+      "cap": true
+     },
+     "x": 40,
+     "expression": "happy",
+     "gesture": "cheer",
+     "at": "pasand"
+    }
+   ],
+   "props": [
+    {
+     "type": "packet",
+     "x": 75,
+     "label": "BHUJIA",
+     "at": "pehchaan"
+    }
+   ]
+  },
+  {
+   "from_line": 8,
+   "kind": "object",
+   "item": "signboard",
+   "label": "HALDIRAM",
+   "sub": "Bikaner",
+   "action": "zoom"
+  },
+  {
+   "from_line": 9,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Bikaner",
+     "label": "Start",
+     "at": "Bikaner"
+    },
+    {
+     "name": "Delhi",
+     "at": "Delhi"
+    },
+    {
+     "name": "Nagpur",
+     "at": "Nagpur"
+    },
+    {
+     "name": "Kolkata",
+     "at": "Kolkata"
+    }
+   ],
+   "route": true
+  },
+  {
+   "from_line": 10,
+   "kind": "counter",
+   "from": 0,
+   "to": 80,
+   "prefix": "",
+   "suffix": "+",
+   "label": "countries",
+   "at": "80",
+   "duration": 1.6,
+   "tone": "gain",
+   "icon": "packet",
+   "icon_label": "HALDIRAM"
+  },
+  {
+   "from_line": 11,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "New snack",
+    "icon": "cross",
+    "value": "No"
+   },
+   "right": {
+    "label": "One change",
+    "icon": "check",
+    "value": "Yes"
+   }
+  },
+  {
+   "from_line": 12,
+   "kind": "character",
+   "who": {
+    "name": "Shopkeeper",
+    "look": "man",
+    "skin": "wheat",
+    "mustache": true,
+    "apron": false
+   },
+   "expression": "thinking",
+   "gesture": "chin",
+   "bubble": "My one thing?",
+   "bubble_at": "cheez"
+  },
+  {
+   "from_line": 14,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "YOUR SHOP",
+   "characters": [
+    {
+     "who": {
+      "name": "Shopkeeper",
+      "look": "man",
+      "skin": "wheat",
+      "mustache": true,
+      "apron": false
+     },
+     "x": 40,
+     "expression": "confident",
+     "gesture": "point",
+     "at": "saaf"
+    }
+   ],
+   "props": [
+    {
+     "type": "price_tag",
+     "x": 75,
+     "label": "ONE FARQ",
+     "at": "farq"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "One dal changed everything",
+  "key": "dal",
+  "key_color": "leaf",
+  "item": "packet",
+  "item_label": "BHUJIA",
+  "who": null,
+  "stamp": null,
+  "bg": "cream",
+  "tag": "STORY"
+ },
+ "caption": "Haldiram Ji didn't invent a new snack. In Bikaner he changed one thing in the old one: moth dal instead of besan. People noticed, and the rest grew from there. What's the ONE thing your shop has that the shop next door doesn't? Tell us in the comments, and save this for the day you need an idea.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#haldiram",
+  "#businessstory",
+  "#shopowner",
+  "#namkeen",
+  "#indianbusiness"
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ganga Bhishen Agarwal (quoting Forbes India, 2019)",
+   "url": "https://en.wikipedia.org/wiki/Ganga_Bhishen_Agarwal",
+   "claims": "Worked in his father's bhujia shop in Bikaner from a young age; most important change was making bhujia from moth ki dal rather than besan; moth is popular and easily available in Rajasthan; products quickly became popular; opened his own small shop in Bikaner (1937); later outlets in Delhi, Nagpur, Kolkata; sold in 80+ countries."
+  },
+  {
+   "title": "Storyboard18: Brand Origins, Haldiram's: from a small Bikaner shop to a global snack empire",
+   "url": "https://www.storyboard18.com/amp/brand-marketing/brand-origins-haldirams-from-a-small-bikaner-shop-to-a-global-snack-empire-60304.htm",
+   "claims": "Ganga Bishan Agarwal, called Haldiram Ji, small shop in Bikaner (1937); bhujia made with moth beans instead of gram flour; family expanded to Nagpur, Kolkata and Delhi; sold in 80+ countries."
+  },
+  {
+   "title": "The National: How India's Haldiram bhujia put Bikaner snacks on the world map",
+   "url": "https://thenationalnews.com/lifestyle/food/2023/07/26/how-indias-haldiram-bhujia-put-bikaner-snacks-on-the-world-map",
+   "claims": "Bikaneri bhujia uses moth beans, a drought-resistant legume grown in Rajasthan's arid regions; Ganga Bishan Agarwal aka Haldiram; family later expanded to Delhi and Nagpur."
+  }
+ ],
+ "_fact_check_notes": "Confirmed by 2+ independent sources (Wikipedia citing Forbes India; Storyboard18): moth dal instead of besan, Bikaner, worked in family shop early, own small shop, expansion to Delhi/Nagpur/Kolkata, 80+ countries. The National confirms moth grown in Rajasthan's arid regions. Softened/dropped: 'thinner' bhujia (only one source; afaqs says moong, so the dal type is contested in some outlets: we follow the two sources that agree); founding year (1918 vs 1937 differ by source, so no year is spoken); revenue/valuation figures (single source). 'People liked it' is a softened version of 'quickly popular'. The 'one thing for your shop' is the lesson, not a reported fact. Scores: usefulness 4, story pull 4, segment fit 4, visuals 4, verifiability 3."
+}

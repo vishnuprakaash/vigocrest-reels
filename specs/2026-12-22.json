@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-22",
+ "title": "₹20 a year for a ₹2 lakh accident cover: PMSBY",
+ "topic_id": "pmsby-20-rupees",
+ "pillar": "money",
+ "segment": "services",
+ "segments": [
+  "services",
+  "shops",
+  "home"
+ ],
+ "language": "hinglish",
+ "music": "docu-pluck",
+ "lines": [
+  {
+   "voice": "बीस रुपये में दो लाख का cover?",
+   "caption": "₹20 mein ₹2 lakh ka cover?"
+  },
+  {
+   "voice": "अगर आप electrician, plumber या salon जैसा काम खुद करते हैं, तो आपकी कमाई आपके हाथों पर चलती है।",
+   "caption": "Agar aap electrician, plumber ya salon jaisa kaam khud karte hain, toh aapki kamai aapke haathon par chalti hai."
+  },
+  {
+   "voice": "मान लीजिए, ये सुरेश हैं, एक electrician। रोज़ सीढ़ी पर चढ़कर काम करते हैं।",
+   "caption": "Maan lijiye, ye Suresh hain, ek electrician. Roz seedhi par chadhkar kaam karte hain."
+  },
+  {
+   "voice": "एक दिन सीढ़ी से गिरे, और हाथ टूट गया। दो महीने काम बंद।",
+   "caption": "Ek din seedhi se gire, aur haath toot gaya. Do mahine kaam band."
+  },
+  {
+   "voice": "Treatment का खर्चा अलग, और कमाई बिल्कुल बंद।",
+   "caption": "Treatment ka kharcha alag, aur kamai bilkul band."
+  },
+  {
+   "voice": "उनके पास कोई accident cover नहीं था, क्योंकि सोचा था, मुझे क्या होगा।",
+   "caption": "Unke paas koi accident cover nahi tha, kyunki socha tha, mujhe kya hoga."
+  },
+  {
+   "voice": "पर सरकार की एक scheme है, PMSBY, यानी प्रधानमंत्री सुरक्षा बीमा योजना।",
+   "caption": "Par sarkar ki ek scheme hai, PMSBY, yaani Pradhan Mantri Suraksha Bima Yojana."
+  },
+  {
+   "voice": "साल का premium सिर्फ़ बीस रुपये। यानी रोज़ के छह पैसे से भी कम।",
+   "caption": "Saal ka premium sirf ₹20. Yaani roz ke 6 paise se bhi kam."
+  },
+  {
+   "voice": "Accident से मौत हो या पूरी तरह disability, तो दो लाख रुपये मिलते हैं।",
+   "caption": "Accident se maut ho ya poori tarah disability, toh ₹2 lakh milte hain."
+  },
+  {
+   "voice": "और आंशिक disability हो, तो एक लाख रुपये।",
+   "caption": "Aur aanshik disability ho, toh ₹1 lakh."
+  },
+  {
+   "voice": "उम्र अठारह से सत्तर साल के बीच हो, और bank account हो, तो आप जुड़ सकते हैं।",
+   "caption": "Umar 18 se 70 saal ke beech ho, aur bank account ho, toh aap jud sakte hain."
+  },
+  {
+   "voice": "Cover एक जून से इकतीस मई तक चलता है, और premium मई के आख़िर में account से अपने आप कटता है।",
+   "caption": "Cover 1 June se 31 May tak chalta hai, aur premium May ke aakhir mein account se apne aap katta hai."
+  },
+  {
+   "voice": "तो account में बीस रुपये ज़रूर रखिए, वरना cover रुक सकता है।",
+   "caption": "Toh account mein ₹20 zaroor rakhiye, warna cover ruk sakta hai."
+  },
+  {
+   "voice": "ध्यान रहे, ये सिर्फ़ accident के लिए है, बीमारी के लिए नहीं।",
+   "caption": "Dhyan rahe, ye sirf accident ke liye hai, bimari ke liye nahi."
+  },
+  {
+   "voice": "अपने bank की app में PMSBY खोलिए, और आज ही nominee का नाम डालिए।",
+   "caption": "Apne bank ki app mein PMSBY kholiye, aur aaj hi nominee ka naam daaliye."
+  },
+  {
+   "voice": "और ये बात हर electrician, plumber और salon वाले तक पहुँचाइए।",
+   "caption": "Aur ye baat har electrician, plumber aur salon wale tak pahunchaiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "shield",
+   "label": "₹20/yr",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "note",
+     "label": "₹2,00,000",
+     "at": "lakh"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "street",
+   "time": "day",
+   "sign": "ELECTRICIAN",
+   "characters": [
+    {
+     "who": {
+      "name": "Suresh",
+      "look": "man",
+      "skin": "medium",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 40,
+     "expression": "confident",
+     "gesture": "wave",
+     "at": "haathon"
+    }
+   ],
+   "props": [
+    {
+     "type": "scooter",
+     "x": 78
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "character",
+   "who": {
+    "name": "Suresh",
+    "look": "man",
+    "skin": "medium",
+    "outfit": "blue",
+    "mustache": true
+   },
+   "expression": "shocked",
+   "gesture": "shrug",
+   "bubble": "Haath toot gaya!",
+   "bubble_at": "haath"
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "cashbox",
+   "label": "₹0",
+   "sub": "income",
+   "action": "slam",
+   "stamp": "NO COVER",
+   "stamp_at": "koi"
+  },
+  {
+   "from_line": 6,
+   "kind": "character",
+   "who": {
+    "name": "Suresh",
+    "look": "man",
+    "skin": "medium",
+    "outfit": "blue",
+    "mustache": true
+   },
+   "expression": "thinking",
+   "gesture": "point",
+   "props": [
+    {
+     "type": "doc",
+     "label": "PMSBY",
+     "at": "PMSBY"
+    }
+   ],
+   "change": [
+    {
+     "at": "Pradhan",
+     "expression": "confident",
+     "gesture": "point"
+    }
+   ]
+  },
+  {
+   "from_line": 7,
+   "kind": "counter",
+   "from": 0,
+   "to": 20,
+   "prefix": "₹",
+   "suffix": "/year",
+   "label": "premium",
+   "at": "premium",
+   "duration": 1.4,
+   "tone": "neutral",
+   "icon": "shield",
+   "icon_label": "PMSBY"
+  },
+  {
+   "from_line": 8,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "PMSBY",
+     "icon": "bank"
+    },
+    {
+     "label": "Suresh",
+     "icon": "person",
+     "value": "₹2 lakh",
+     "value_at": "lakh",
+     "tone": "gain"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "milte",
+     "item": "note",
+     "count": 6,
+     "label": "₹2 LAKH",
+     "tone": "gain"
+    }
+   ]
+  },
+  {
+   "from_line": 10,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Age 18-70",
+    "icon": "person",
+    "value": "Eligible"
+   },
+   "right": {
+    "label": "Bank account",
+    "icon": "bank",
+    "value": "Needed"
+   }
+  },
+  {
+   "from_line": 11,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "1 Jun",
+     "label": "Cover starts",
+     "icon": "shield",
+     "at": "1",
+     "tone": "up"
+    },
+    {
+     "year": "May end",
+     "label": "₹20 auto-debit",
+     "icon": "rupee",
+     "at": "premium",
+     "tone": "down"
+    },
+    {
+     "year": "31 May",
+     "label": "Cover ends",
+     "icon": "calendar",
+     "at": "31",
+     "tone": "down"
+    }
+   ]
+  },
+  {
+   "from_line": 12,
+   "kind": "character",
+   "who": {
+    "name": "Suresh",
+    "look": "man",
+    "skin": "medium",
+    "outfit": "blue",
+    "mustache": true
+   },
+   "expression": "worried",
+   "gesture": "point",
+   "props": [
+    {
+     "type": "phone",
+     "label": "₹20",
+     "at": "₹20"
+    }
+   ]
+  },
+  {
+   "from_line": 13,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Accident",
+    "icon": "check",
+    "value": "Covered"
+   },
+   "right": {
+    "label": "Illness",
+    "icon": "cross",
+    "value": "Not covered"
+   }
+  },
+  {
+   "from_line": 14,
+   "kind": "diorama",
+   "setting": "home",
+   "time": "day",
+   "sign": "SURESH ELECTRIC",
+   "characters": [
+    {
+     "who": {
+      "name": "Suresh",
+      "look": "man",
+      "skin": "medium",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 40,
+     "expression": "happy",
+     "gesture": "cheer",
+     "at": "nominee"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "x": 75,
+     "label": "PMSBY",
+     "at": "PMSBY"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "₹20 buys ₹2 lakh cover",
+  "key": "lakh",
+  "key_color": "leaf",
+  "item": "shield",
+  "item_label": "₹20/yr",
+  "who": null,
+  "stamp": null,
+  "bg": "forest",
+  "tag": "MONEY MISTAKE"
+ },
+ "caption": "PMSBY is a government accident cover: ₹20 a year, ₹2 lakh for accidental death or total disability, ₹1 lakh for partial disability. Age 18 to 70, premium auto-debited from your bank account. Suresh is an example, not a real case. Electrician, plumber, salon: do you have any accident cover? Save this and send it to someone who works with their hands.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#pmsby",
+  "#insurance",
+  "#electrician",
+  "#localservices",
+  "#moneymistakes"
+ ],
+ "sources": [
+  {
+   "title": "Dept of Financial Services, Govt of India: Pradhan Mantri Suraksha Bima Yojana",
+   "url": "https://financialservices.gov.in/index.php/pradhan-mantri-suraksha-bima-yojana-pmsby",
+   "claims": "Premium Rs 20 a year; Rs 2 lakh on death or total disability, Rs 1 lakh partial; age 18-70; bank account with auto-debit; cover 1 June to 31 May, renewable yearly."
+  },
+  {
+   "title": "ICICI Bank: PMSBY, Affordable Accident Cover, Just ₹20/Year",
+   "url": "https://www.icici.bank.in/personal-banking/insurance/government-schemes/pmsby",
+   "claims": "Rs 20 a year auto-debited (between 25 and 31 May); Rs 2 lakh accidental death/total permanent disability, Rs 1 lakh partial; age 18-70; June 1 to May 31; account must stay active with enough balance; nominee details at enrolment."
+  }
+ ],
+ "_fact_check_notes": "Both the DFS page and ICICI's page (opened 2026-12-20 via fetch) confirm: Rs 20/year, Rs 2 lakh / Rs 1 lakh, age 18-70, auto-debit, 1 June-31 May cover year. ICICI adds the late-May debit window and the need for balance. Suresh is a made-up example and is said to be one ('maan lijiye'). 'Under 6 paise a day' is arithmetic (20/365 = 5.5 paise). 'Accident only, not illness' follows from it being an accident cover (both pages call it that). Not claimed: what counts as partial disability, claim timelines, that every bank offers it identically. Scores: usefulness 5, story pull 3, segment fit 4, visuals 4, verifiability 5."
+}

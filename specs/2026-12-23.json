@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-23",
+ "title": "A ₹10 packet and the ₹1.50 gas bill",
+ "topic_id": "lpg-gas-per-packet-math",
+ "pillar": "math",
+ "segment": "makers",
+ "segments": [
+  "makers",
+  "fnb"
+ ],
+ "language": "en",
+ "music": "docu-pluck",
+ "lines": [
+  "Gas eats {₹1.50|one fifty} of every {₹10|ten rupees}.",
+  "If you make snacks, pickles or papad in a small unit, this is a bill that's easy to forget.",
+  "Meet {Meena|मीना}. She runs a small namkeen unit and sells packets at {₹10|ten rupees}.",
+  "A note first: her numbers are a worked example. The gas price is real, checked this week.",
+  "Her unit runs on a commercial cylinder of {19 kg|nineteen kilos}. In Delhi it costs {₹2,840|two thousand eight hundred forty rupees} since the first of December.",
+  "Divide {₹2,840|two thousand eight hundred forty} by {19|nineteen} kilos. That's about {₹150|one hundred fifty rupees} for every kilo of gas.",
+  "Now say her unit makes {100|a hundred} packets with one kilo of gas.",
+  "So gas costs {₹1.50|one rupee fifty} a packet.",
+  "On a {₹10|ten rupee} packet, that's {15%|fifteen percent} gone before she buys a single gram of flour.",
+  "And last month, the same cylinder cost {₹2,820|two thousand eight hundred twenty}. A {₹20|twenty rupee} rise, about one paisa a packet.",
+  "Small, yes. But it's easy to price a packet by ingredients and forget the gas.",
+  "Tempted by the household cylinder? It's {₹942|nine hundred forty two} for {14.2 kg|fourteen point two kilos}, about {₹66|sixty six} a kilo in Delhi.",
+  "But that one is for home cooking only. Businesses using it risk seizure of cylinders and legal action.",
+  "So work out your gas per packet, in your city's price. Check it at the start of every month, and add it to your cost."
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "packet",
+   "label": "NAMKEEN",
+   "sub": "₹10",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "lpg",
+     "label": "₹1.50",
+     "at": "₹1.50"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "time": "day",
+   "sign": "MEENA NAMKEEN",
+   "characters": [
+    {
+     "who": {
+      "name": "Meena",
+      "look": "woman",
+      "skin": "wheat",
+      "apron": true
+     },
+     "x": 40,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "Meena"
+    }
+   ],
+   "props": [
+    {
+     "type": "packet",
+     "x": 75,
+     "label": "₹10",
+     "at": "packets"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "character",
+   "who": {
+    "name": "Meena",
+    "look": "woman",
+    "skin": "wheat",
+    "apron": true
+   },
+   "expression": "neutral",
+   "gesture": "none",
+   "bubble": "Worked example",
+   "bubble_at": "worked"
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "lpg",
+   "label": "19 KG",
+   "sub": "₹2,840",
+   "action": "slam"
+  },
+  {
+   "from_line": 5,
+   "kind": "counter",
+   "from": 0,
+   "to": 150,
+   "prefix": "₹",
+   "suffix": "/kg",
+   "label": "gas",
+   "at": "about",
+   "duration": 1.5,
+   "tone": "loss",
+   "icon": "lpg",
+   "icon_label": "19KG"
+  },
+  {
+   "from_line": 6,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "1 kg gas",
+    "icon": "lpg",
+    "value": "Say"
+   },
+   "right": {
+    "label": "Packets",
+    "icon": "packet",
+    "value": "100"
+   }
+  },
+  {
+   "from_line": 7,
+   "kind": "chart",
+   "type": "stack",
+   "prefix": "₹",
+   "total": 10,
+   "total_label": "₹10 a packet",
+   "items": [
+    {
+     "label": "Gas",
+     "value": 1.5,
+     "display": "₹1.50",
+     "at": "₹1.50"
+    },
+    {
+     "label": "Everything else",
+     "value": 8.5,
+     "display": "₹8.50",
+     "at": "flour"
+    }
+   ]
+  },
+  {
+   "from_line": 9,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "Nov",
+     "label": "₹2,820",
+     "icon": "lpg",
+     "at": "last",
+     "tone": "up"
+    },
+    {
+     "year": "1 Dec",
+     "label": "₹2,840",
+     "icon": "lpg",
+     "at": "₹20",
+     "tone": "up"
+    }
+   ]
+  },
+  {
+   "from_line": 10,
+   "kind": "object",
+   "item": "ledger",
+   "label": "COST",
+   "sub": "+ GAS?",
+   "action": "zoom"
+  },
+  {
+   "from_line": 11,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Household",
+    "icon": "lpg",
+    "value": "₹942"
+   },
+   "right": {
+    "label": "Commercial",
+    "icon": "lpg",
+    "value": "₹2,840"
+   }
+  },
+  {
+   "from_line": 12,
+   "kind": "character",
+   "who": {
+    "name": "Meena",
+    "look": "woman",
+    "skin": "wheat",
+    "apron": true
+   },
+   "expression": "worried",
+   "gesture": "shrug",
+   "bubble": "Home use only!",
+   "bubble_at": "home"
+  },
+  {
+   "from_line": 13,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "time": "day",
+   "sign": "MEENA NAMKEEN",
+   "characters": [
+    {
+     "who": {
+      "name": "Meena",
+      "look": "woman",
+      "skin": "wheat",
+      "apron": true
+     },
+     "x": 40,
+     "expression": "confident",
+     "gesture": "point",
+     "at": "add"
+    }
+   ],
+   "props": [
+    {
+     "type": "ledger",
+     "x": 75,
+     "label": "GAS ₹1.50",
+     "at": "cost"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Gas eats ₹1.50 of ₹10",
+  "key": "₹1.50",
+  "key_color": "red",
+  "item": "lpg",
+  "item_label": "19 KG",
+  "who": null,
+  "expression": "worried",
+  "stamp": null,
+  "bg": "cream",
+  "tag": "₹10 MATH"
+ },
+ "caption": "Worked example: a commercial LPG cylinder (19 kg) costs ₹2,840 in Delhi since 1 Dec 2026, about ₹150 a kilo. If one kilo of gas makes 100 packets, gas is ₹1.50 of every ₹10 packet. Meena is an example, not a real unit, and your packets-per-kilo will differ. Do you know your gas cost per packet? Save this and work it out this week.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#lpg",
+  "#businessmath",
+  "#msme",
+  "#namkeen",
+  "#costing",
+  "#makers"
+ ],
+ "sources": [
+  {
+   "title": "Business Today: Commercial LPG price hike December 2026",
+   "url": "https://www.businesstoday.in/latest/economy/story/commercial-lpg-price-hike-december-2026-19-kg-cylinder-rates-570392-2026-12-01",
+   "claims": "19 kg commercial cylinder Delhi Rs 2,840 from 1 Dec 2026, up Rs 20 from Rs 2,820; domestic 14.2 kg Delhi Rs 942 unchanged."
+  },
+  {
+   "title": "Goodreturns: LPG prices hike from December 1",
+   "url": "https://www.goodreturns.in/news/lpg-prices-hike-from-december-1-commercial-lpg-hike-rs-20-domestic-lpg-prices-city-wise-lpg-rates-1550619.html",
+   "claims": "Indian Oil reference Rs 2,840, up Rs 20 from Rs 2,820 in November; domestic 14.2 kg Delhi Rs 942 unchanged."
+  },
+  {
+   "title": "Morung Express: Zunheboto cracks down on commercial misuse of domestic LPG cylinders",
+   "url": "https://morungexpress.com/zunheboto-cracks-down-on-commercial-misuse-of-domestic-lpg-cylinders",
+   "claims": "Commercial use of domestic cylinders violates the LPG (Regulation of Supply and Distribution) Order 2000; confiscation of cylinders and other action (25 June 2026)."
+  },
+  {
+   "title": "OneIndia: TN govt warns hotels, caterers against using domestic LPG cylinders commercially",
+   "url": "https://www.oneindia.com/chennai/tn-govt-warns-hotels-caterers-against-using-domestic-lpg-cylinders-for-commercial-purpose-8024611.html",
+   "claims": "Domestic cylinders are for household cooking only; violators face seizure and legal action (12 March 2026)."
+  }
+ ],
+ "_fact_check_notes": "Real, 2-source-checked inputs (opened 2026-12-20): Delhi commercial 19 kg Rs 2,840 from 1 Dec 2026 (Rs 2,820 before); Delhi domestic 14.2 kg Rs 942; domestic cylinders may not be used commercially (two state-level reports). Arithmetic: 2840/19 = 149.47 (about Rs 150/kg); 942/14.2 = 66.3; 1.5/10 = 15%; 20/1900 packets = 1.05 paise. ASSUMED and said to be a worked example: one kilo of gas per 100 packets, Meena's unit, her Rs 10 price. No other cost (flour, oil, packing) is quoted, so no profit figure is claimed; the reel does not say gas is the biggest cost. Delhi prices only; says to use your city's. The 'say' wording and the worked-example note are in the script. Scores: usefulness 4, story pull 3, segment fit 4, visuals 4, verifiability 4."
+}
