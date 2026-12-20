@@ -1,27 +1,27 @@
 # Coverage
 
-Generated 2026-12-18 from used.jsonl and queue.json. Do not edit by hand.
+Generated 2026-12-20 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **6**. Queue: **30** topics (0 fully checked).
+Reels made: **7**. Queue: **33** topics (0 fully checked).
 
 ## Segments
 
 | Segment | Reels | Days since last | Queued |
 |---|---|---|---|
-| Shops and retail | 2 | 2 | 11 |
-| Food and beverage | 2 | 1 | 10 |
-| Home businesses | 1 | 4 | 4 |
-| Local services | 0 | 4 | 11 |
-| Professionals | 1 | 3 | 5 |
-| Freelancers and solo | 0 | 3 | 8 |
-| Small manufacturers and traders | 0 | 1 | 8 |
+| Shops and retail | 3 | 4 | 13 |
+| Food and beverage | 2 | 3 | 9 |
+| Home businesses | 1 | 6 | 4 |
+| Local services | 0 | 6 | 14 |
+| Professionals | 1 | 5 | 5 |
+| Freelancers and solo | 0 | 5 | 10 |
+| Small manufacturers and traders | 0 | 3 | 11 |
 
 ## Pillars
 
 | Pillar | Reels | Queued |
 |---|---|---|
-| Real business story | 1 | 3 |
-| Money mistake or success habit | 2 | 7 |
+| Real business story | 2 | 2 |
+| Money mistake or success habit | 2 | 11 |
 | The ₹10 business math | 1 | 6 |
 | Business tips and tricks | 1 | 4 |
 | What would you do? | 1 | 4 |
@@ -31,6 +31,7 @@ Reels made: **6**. Queue: **30** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-21 | story | shops | hinglish | One dal changed everything: the Haldiram story |  |
 | 2026-12-18 | wwyd | fnb | hinglish | Burn ₹320 crore of your own stock? The Maggi recall |  |
 | 2026-12-17 | tips | shops | hinglish | 5 empty sachets, 1 free: the Chik shampoo trick |  |
 | 2026-12-16 | math | professionals | en | Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees |  |
