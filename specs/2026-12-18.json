@@ -1,0 +1,418 @@
+{
+ "date": "2026-12-18",
+ "title": "Burn ₹320 crore of your own stock? The Maggi recall",
+ "topic_id": "maggi-320-crore",
+ "pillar": "wwyd",
+ "segment": "fnb",
+ "segments": [
+  "fnb",
+  "makers"
+ ],
+ "language": "hinglish",
+ "music": "cinematic-min",
+ "lines": [
+  {
+   "voice": "तीन सौ बीस करोड़ का माल, खुद जला दोगे?",
+   "caption": "₹320 crore ka maal, khud jala doge?"
+  },
+  {
+   "voice": "अगर आपका restaurant या cloud kitchen है, तो ये सवाल कभी आपके सामने आ सकता है।",
+   "caption": "Agar aapka restaurant ya cloud kitchen hai, toh ye sawaal kabhi aapke saamne aa sakta hai."
+  },
+  {
+   "voice": "बात है June दो हज़ार पंद्रह की। India का सबसे बड़ा noodles brand था मैगी।",
+   "caption": "Baat hai June 2015 ki. India ka sabse bada noodles brand tha Maggi."
+  },
+  {
+   "voice": "FSSAI ने कहा, कुछ samples में lead, यानी सीसा, limit से ज़्यादा है।",
+   "caption": "FSSAI ne kaha, kuch samples mein lead, yaani seesa, limit se zyada hai."
+  },
+  {
+   "voice": "और पूरे देश में मैगी बेचना बंद करने का order दे दिया।",
+   "caption": "Aur poore desh mein Maggi bechna band karne ka order de diya."
+  },
+  {
+   "voice": "नेस्ले का कहना था, हमारा product safe है, हमारे अपने tests pass हैं।",
+   "caption": "Nestle ka kehna tha, hamara product safe hai, hamare apne tests pass hain."
+  },
+  {
+   "voice": "पर लाखों दुकानों में करोड़ों packet पड़े थे।",
+   "caption": "Par lakhon dukaanon mein croron packet pade the."
+  },
+  {
+   "voice": "अब आप नेस्ले की जगह होते, तो क्या करते? Court में लड़ते, या माल वापस लेते?",
+   "caption": "Ab aap Nestle ki jagah hote, toh kya karte? Court mein ladte, ya maal waapas lete?"
+  },
+  {
+   "voice": "नेस्ले ने दोनों किए। Court में case किया, पर पहले सारा माल shelf से उतार लिया।",
+   "caption": "Nestle ne dono kiye. Court mein case kiya, par pehle saara maal shelf se utaar liya."
+  },
+  {
+   "voice": "करीब तीन सौ बीस करोड़ का stock, cement factories की भट्टियों में जला दिया गया।",
+   "caption": "Kareeb ₹320 crore ka stock, cement factories ki bhattiyon mein jala diya gaya."
+  },
+  {
+   "voice": "August में Bombay High Court ने ban हटाया, और तीन labs में नए test करवाए।",
+   "caption": "August mein Bombay High Court ne ban hataya, aur teen labs mein naye test karwaye."
+  },
+  {
+   "voice": "October में खबर आई, सारे samples pass हो गए।",
+   "caption": "October mein khabar aayi, saare samples pass ho gaye."
+  },
+  {
+   "voice": "November दो हज़ार पंद्रह में मैगी वापस दुकानों पर आई।",
+   "caption": "November 2015 mein Maggi waapas dukaanon par aayi."
+  },
+  {
+   "voice": "और June दो हज़ार सोलह तक, noodles market का सत्तावन percent फिर से मैगी का था।",
+   "caption": "Aur June 2016 tak, noodles market ka 57 percent phir se Maggi ka tha."
+  },
+  {
+   "voice": "Customers लौटे, क्योंकि company ने उनकी थाली पर risk नहीं लिया।",
+   "caption": "Customers laute, kyunki company ne unki thaali par risk nahi liya."
+  },
+  {
+   "voice": "आपके kitchen में भी कभी complaint आए, कि खाने में कुछ गड़बड़ है,",
+   "caption": "Aapke kitchen mein bhi kabhi complaint aaye, ki khaane mein kuch gadbad hai,"
+  },
+  {
+   "voice": "तो बहस बाद में। पहले वो batch हटाओ, फिर check करो, फिर customer को सच बताओ।",
+   "caption": "Toh behas baad mein. Pehle wo batch hatao, phir check karo, phir customer ko sach batao."
+  },
+  {
+   "voice": "थोड़ा माल जाएगा, पर भरोसा बच जाएगा।",
+   "caption": "Thoda maal jaayega, par bharosa bach jaayega."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "packet",
+   "label": "NOODLES",
+   "sub": " ",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "fire",
+     "label": "",
+     "at": "jala"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "time": "night",
+   "sign": "TANDOOR CLOUD KITCHEN",
+   "characters": [
+    {
+     "who": {
+      "name": "Arjun",
+      "look": "young_man",
+      "skin": "medium",
+      "outfit": "maroon",
+      "apron": true
+     },
+     "x": 40,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "restaurant",
+     "change": [
+      {
+       "at": "sawaal",
+       "expression": "thinking"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "tiffin",
+     "x": 72,
+     "label": "",
+     "at": "cloud"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "object",
+   "item": "packet",
+   "label": "NOODLES",
+   "sub": " ",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "trophy",
+     "label": "No. 1",
+     "at": "sabse"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "headline",
+   "paper": "THE MARKET DAILY",
+   "date": "JUNE 2015",
+   "text": "Noodle samples fail lead test",
+   "icon": "warning",
+   "tone": "loss",
+   "stamp": "BANNED",
+   "stamp_at": "band"
+  },
+  {
+   "from_line": 5,
+   "kind": "character",
+   "who": {
+    "name": "Company head",
+    "look": "man",
+    "skin": "wheat",
+    "outfit": "navy",
+    "glasses": true
+   },
+   "expression": "confident",
+   "gesture": "point",
+   "bubble": "It's safe!",
+   "bubble_at": "safe"
+  },
+  {
+   "from_line": 6,
+   "kind": "diorama",
+   "setting": "market",
+   "time": "day",
+   "sign": "GENERAL STORE",
+   "crowd": 2,
+   "characters": [
+    {
+     "who": {
+      "name": "Gupta",
+      "look": "elder_man",
+      "skin": "wheat",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 35,
+     "expression": "worried",
+     "gesture": "shrug",
+     "at": "dukaanon"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 68,
+     "label": "NOODLES",
+     "at": "packet"
+    },
+    {
+     "type": "box",
+     "x": 82,
+     "label": "NOODLES",
+     "at": "packet"
+    }
+   ]
+  },
+  {
+   "from_line": 7,
+   "kind": "split",
+   "mode": "choice",
+   "question": "What would you do?",
+   "question_at": "kya",
+   "left": {
+    "label": "Fight in court",
+    "icon": "doc"
+   },
+   "right": {
+    "label": "Pull all stock",
+    "icon": "truck"
+   },
+   "reveal": {
+    "side": "right",
+    "at": "utaar",
+    "text": "Pulled it first"
+   }
+  },
+  {
+   "from_line": 9,
+   "kind": "counter",
+   "from": 0,
+   "to": 320,
+   "prefix": "₹",
+   "suffix": " cr",
+   "label": "stock destroyed",
+   "at": "320",
+   "duration": 1.6,
+   "tone": "loss",
+   "icon": "fire"
+  },
+  {
+   "from_line": 10,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "AUG 2015",
+     "label": "Court lifts ban",
+     "icon": "doc",
+     "at": "August",
+     "tone": "up"
+    },
+    {
+     "year": "OCT 2015",
+     "label": "All samples pass",
+     "icon": "check",
+     "at": "October",
+     "tone": "up"
+    },
+    {
+     "year": "NOV 2015",
+     "label": "Back in shops",
+     "icon": "shop",
+     "at": "November",
+     "tone": "up"
+    }
+   ]
+  },
+  {
+   "from_line": 13,
+   "kind": "counter",
+   "from": 0,
+   "to": 57,
+   "prefix": "",
+   "suffix": "%",
+   "label": "noodles market, June 2016",
+   "at": "57",
+   "duration": 1.6,
+   "tone": "gain",
+   "icon": "chart_up"
+  },
+  {
+   "from_line": 14,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "GENERAL STORE",
+   "crowd": 4,
+   "characters": [
+    {
+     "who": {
+      "name": "Gupta",
+      "look": "elder_man",
+      "skin": "wheat",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 35,
+     "expression": "happy",
+     "gesture": "cheer",
+     "at": "laute"
+    }
+   ],
+   "props": [
+    {
+     "type": "plate",
+     "x": 70,
+     "label": "",
+     "at": "thaali"
+    }
+   ]
+  },
+  {
+   "from_line": 15,
+   "kind": "character",
+   "who": {
+    "name": "Arjun",
+    "look": "young_man",
+    "skin": "medium",
+    "outfit": "maroon",
+    "apron": true
+   },
+   "expression": "worried",
+   "gesture": "none",
+   "change": [
+    {
+     "at": "Pehle",
+     "expression": "confident",
+     "gesture": "point"
+    },
+    {
+     "at": "bharosa",
+     "expression": "happy",
+     "gesture": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "plate",
+     "label": "BATCH",
+     "at": "batch"
+    },
+    {
+     "type": "check",
+     "label": "",
+     "at": "check"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Would you burn ₹320 crore?",
+  "key": "burn",
+  "key_color": "red",
+  "item": "fire",
+  "item_label": "",
+  "who": null,
+  "stamp": null,
+  "bg": "forest",
+  "tag": "WHAT WOULD YOU DO?"
+ },
+ "caption": "In June 2015, Maggi was banned over lead in some samples. Nestle said it was safe, but still pulled every packet and destroyed about ₹320 crore of stock. All re-tests passed and Maggi was back on top within a year. If a customer complained about your food tomorrow, what would you do first?",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#restaurantbusiness",
+  "#cloudkitchen",
+  "#foodsafety",
+  "#businessstory",
+  "#whatwouldyoudo"
+ ],
+ "sources": [
+  {
+   "title": "Business Standard (16 Jun 2015): Recalled Maggi noodles to feed cement plants' furnaces",
+   "url": "https://www.business-standard.com/article/companies/maggi-heads-to-cement-plants-115061600034_1.html",
+   "claims": "Withdrawn 5 June 2015 after FSSAI found lead and MSG above limits; Rs 320 crore of stock (210 cr in market + 110 cr at factories) to be destroyed by burning in cement plants; about 400 million packets from 3.5 million outlets."
+  },
+  {
+   "title": "Deccan Herald / PTI (16 Jun 2015): Nestle to destroy Maggi worth Rs 320 cr",
+   "url": "https://www.deccanherald.com/india/maggi-worth-rs-320-cr-2134158",
+   "claims": "FSSAI ordered withdrawal and recall on 5 June 2015 over lead and MSG; stock of about Rs 320 crore being withdrawn and destroyed."
+  },
+  {
+   "title": "FoodNavigator (16 Jun 2015): Nestle India to destroy Maggi noodles worth $50m",
+   "url": "https://www.foodnavigator.com/Article/2015/06/16/Nestle-estimates-cost-of-withdrawn-Maggi-stock/",
+   "claims": "Rs 320 crore estimate; Nestle insisted the noodles were safe; lead above 2.5 ppm limit; challenged the ban in Bombay High Court the week after withdrawal."
+  },
+  {
+   "title": "Al Jazeera (13 Aug 2015): India court lifts government ban on Maggi noodles",
+   "url": "https://www.aljazeera.com/economy/2015/08/13/india-court-lifts-government-ban-on-maggi-noodles/",
+   "claims": "Bombay High Court lifted the ban on 13 Aug 2015 and ordered tests at three labs; Nestle always maintained the product was safe."
+  },
+  {
+   "title": "Business Standard (17 Oct 2015): Maggi passes safety test",
+   "url": "https://www.business-standard.com/article/companies/maggi-passes-safety-test-115101600581_1.html",
+   "claims": "All 90 samples tested at three court-nominated NABL labs (Mohali, Hyderabad, Jaipur) had lead below limits; announced 16 Oct 2015."
+  },
+  {
+   "title": "Scroll.in (2016): Maggi gained 57% market share in June",
+   "url": "https://scroll.in/latest/814690/scroll_in",
+   "claims": "Relaunched November 2015; 57.1% of the noodles market in June 2016."
+  },
+  {
+   "title": "Business Standard / PTI (20 Oct 2016): Maggi wins back market share",
+   "url": "https://www.business-standard.com/article/pti-stories/maggi-wins-back-market-share-on-sustained-recovery-116102000387_1.html",
+   "claims": "Relaunched November 2015 after a five-month ban; 57% market share."
+  }
+ ],
+ "_fact_check_notes": "June 2015 ban over lead (FSSAI): BS + Deccan Herald + FoodNavigator. Nestle said safe: FoodNavigator + Al Jazeera. Withdrew first, then went to court: BS (withdrawn 5 June) + FoodNavigator (court challenge the following week). About Rs 320 crore destroyed: BS + Deccan Herald + FoodNavigator; burned in cement kilns: BS (only source opened for the method; widely reported). Court lifted ban in August, 3 labs: Al Jazeera + BS Oct 2015. All samples passed in October: BS Oct 2015 (said 'saare', not the number 90). Relaunch Nov 2015: Scroll + BS 2016. 57% by June 2016: Scroll (57.1%) + BS 2016. Softened: 'lakhon dukaanon, croron packet' instead of 35 lakh outlets / 40 crore packets (one source). Not used: pre-ban share (75% per BS only), MSG detail, Supreme Court case. Line 14 'customers laute kyunki...' is framed as the lesson, not a sourced claim. Scores: usefulness 4, story pull 5, segment fit 4, visuals 4, verifiability 5."
+}

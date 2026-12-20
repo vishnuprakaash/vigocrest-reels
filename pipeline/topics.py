@@ -26,7 +26,9 @@ EPOCH = dt.date(2026, 12, 14)  # Monday (week anchor)
 ENGLISH_DAYS = {2, 5}  # Monday = 0
 PILLARS = {"story": "Real business story", "money": "Money mistake or success habit", "math": "The ₹10 business math",
            "tips": "Business tips and tricks", "wwyd": "What would you do?", "giants": "How giants fell"}
-WEEK = ["story", "money", "math", "tips", "wwyd", "giants", "story"]  # Monday .. Sunday
+# Vishnu, 2026-12-20: business tips three times a week (Tue, Thu, Sat). ₹10 math and How giants fell share Wednesday,
+# alternating weekly (math in odd weeks from EPOCH, so 23 Dec is math, 30 Dec giants). Money moves to Sunday.
+WEEK = ["story", "tips", ("math", "giants"), "tips", "wwyd", "tips", "money"]  # Monday .. Sunday
 SEGMENTS = {"shops": "Shops and retail", "fnb": "Food and beverage", "home": "Home businesses", "services": "Local services",
             "professionals": "Professionals", "freelancers": "Freelancers and solo", "makers": "Small manufacturers and traders"}
 MIN_READY, MAX_GAP_DAYS, STALE_DAYS = 15, 10, 30
@@ -60,7 +62,10 @@ def append_jsonl(name, row):
 
 def plan_for(d):
     lang = "en" if d.weekday() in ENGLISH_DAYS else "hinglish"
-    return WEEK[d.weekday()], lang
+    p = WEEK[d.weekday()]
+    if isinstance(p, tuple):
+        p = p[((d - EPOCH).days // 7) % 2 == 0]  # odd weeks -> p[0] (math), even weeks -> p[1] (giants)
+    return p, lang
 
 
 def segment_gaps(d, used):

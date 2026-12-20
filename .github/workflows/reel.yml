@@ -62,6 +62,13 @@ jobs:
             SPEC="specs/$TODAY.json"
           fi
           if [ "${{ github.event_name }}" = "schedule" ]; then
+            # Look 3 days ahead so a gap in the batch is reported days before it costs a post.
+            MISSING=""
+            for n in 0 1 2; do
+              D=$(TZ=Asia/Kolkata date -d "+$n day" +%F)
+              [ -f "specs/$D.json" ] || MISSING="$MISSING $D"
+            done
+            echo "missing=${MISSING# }" >> "$GITHUB_OUTPUT"
             [ -f "specs/$TODAY.json" ] || skip "No spec for today ($TODAY)."
             for r in $(gh api "repos/${{ github.repository }}/actions/artifacts?name=reel-$TODAY&per_page=20" \
                        --jq '.artifacts[] | select(.expired == false) | .workflow_run.id'); do
@@ -74,6 +81,25 @@ jobs:
           echo "spec=$SPEC" >> "$GITHUB_OUTPUT"
           echo "name=$(basename "$SPEC" .json)" >> "$GITHUB_OUTPUT"
           echo "Rendering $SPEC"
+
+      - name: Warn on Telegram about missing specs
+        # Once a morning (first schedule only, so the 11:15 backup doesn't repeat it).
+        if: github.event_name == 'schedule' && github.event.schedule == '45 0 * * *' && steps.pick.outputs.missing != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MISSING: ${{ steps.pick.outputs.missing }}
+        run: |
+          python - <<'PY' || true
+          import os, sys, datetime
+          sys.path.insert(0, "pipeline"); import telegram as t
+          today = (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date().isoformat()
+          missing = os.environ["MISSING"].split()
+          head = "⚠️ No reel spec for TODAY (" + today + "): nothing will post tonight unless one is pushed before ~5 PM IST." \
+              if today in missing else "⚠️ Reel specs are missing for upcoming days."
+          t.say(head + "\nMissing: " + ", ".join(missing) +
+                "\nFix: run the batch task (pipeline/BATCH_TASK.md) as a catch-up today.")
+          PY
 
       - uses: actions/setup-python@v5
         if: steps.pick.outputs.skip != 'yes'

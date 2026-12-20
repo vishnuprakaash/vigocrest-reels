@@ -1,27 +1,5 @@
 [
  {
-  "id": "lijjat-80-rupees",
-  "pillar": "story",
-  "segments": [
-   "home",
-   "makers"
-  ],
-  "hook": "Seven women, ₹80, and one rule",
-  "story": "Lijjat began in 1959 with ₹80 borrowed by seven women in Mumbai, refused charity and threw out any papad not good enough to sell. Lesson: quality rules from day one.",
-  "sources": [
-   {
-    "title": "WIPO: Lijjat, Pappadums and the path to empowerment",
-    "url": "https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "byjus-insolvency",
   "pillar": "giants",
   "segments": [
@@ -55,50 +33,6 @@
    {
     "title": "ThePrint: Tata, Ford and Jaguar Land Rover",
     "url": "https://theprint.in/economy/humiliated-by-ford-ratan-tata-got-revenge-by-buying-jaguar-and-land-rover/2305753",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
-  "id": "chik-1-rupee-sachet",
-  "pillar": "tips",
-  "segments": [
-   "shops",
-   "makers"
-  ],
-  "hook": "Shampoo for ₹1 changed rural India",
-  "story": "Chik made shampoo affordable in ₹1 sachets and is credited with the sachet revolution. Lesson: price the first try, not the bottle.",
-  "sources": [
-   {
-    "title": "Business Standard: Chik shampoo in new avatar",
-    "url": "https://www.business-standard.com/article/press-releases/chik-shampoo-in-new-avatar-111091400108_1.html",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
-  "id": "dabbawala-reliability",
-  "pillar": "tips",
-  "segments": [
-   "services",
-   "fnb"
-  ],
-  "hook": "Lakhs of lunches a day, almost no mistakes",
-  "story": "Mumbai's dabbawalas sell one thing: reliability, using a simple colour and number code that Harvard studied. Lesson: a simple system beats talent.",
-  "sources": [
-   {
-    "title": "The World: What Harvard learned from the dabbawalas",
-    "url": "https://theworld.org/stories/2014/04/16/what-harvard-learned-studying-indias-lunch-box-delivery-system-0",
     "checked": "2026-12-13"
    }
   ],
@@ -347,28 +281,6 @@
   "sources": [],
   "added": "2026-12-13",
   "checked": "",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
-  "id": "maggi-320-crore",
-  "pillar": "wwyd",
-  "segments": [
-   "fnb",
-   "makers"
-  ],
-  "hook": "Burn ₹320 crore of your own product?",
-  "story": "In 2015 Nestlé India withdrew Maggi and destroyed stock worth about ₹320 crore, then relaunched. What would you do?",
-  "sources": [
-   {
-    "title": "FoodNavigator: Nestlé India to destroy Maggi stock",
-    "url": "https://www.foodnavigator.com/Article/2015/06/16/Nestle-estimates-cost-of-withdrawn-Maggi-stock/",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
   "origin": "concept doc"

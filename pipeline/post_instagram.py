@@ -89,6 +89,13 @@ def main(work):
         tell("⏸️ Not posted: you said skip. Run the 'Post reel' workflow by hand if you change your mind.")
         return
 
+    tpath = os.path.join(work, "timing.json")
+    vc = (json.load(open(tpath, encoding="utf-8")).get("voice_check") or {}) if os.path.exists(tpath) else {}
+    if vc.get("ok") is False and os.environ.get("FORCE_POST") != "1" and os.environ.get("TEST_UPLOAD") != "1":
+        tell(f"⏸️ Not posted: the voice check failed ({vc.get('reason', '')}). Listen to the reel; "
+             "run 'Post reel' by hand with force to post it anyway.")
+        return
+
     caption = deliver.ig_caption(spec)[:2150]
     plan = json.load(open(os.path.join(work, "plan.json"), encoding="utf-8")) if os.path.exists(os.path.join(work, "plan.json")) else {}
     thumb = str(int((plan.get("T", 0) - 0.15) * 1000)) if plan.get("cover_t0") else "0"  # the cover frame at the very end

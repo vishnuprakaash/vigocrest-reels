@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-17",
+ "title": "5 empty sachets, 1 free: the Chik shampoo trick",
+ "topic_id": "chik-1-rupee-sachet",
+ "pillar": "tips",
+ "segment": "shops",
+ "segments": [
+  "shops",
+  "makers"
+ ],
+ "language": "hinglish",
+ "music": "lofi-warm",
+ "lines": [
+  {
+   "voice": "खाली packet लाओ, shampoo free ले जाओ।",
+   "caption": "Khaali packet laao, shampoo free le jao."
+  },
+  {
+   "voice": "अगर आपकी दुकान है, तो ये trick आज भी उतनी ही काम की है।",
+   "caption": "Agar aapki dukaan hai, toh ye trick aaj bhi utni hi kaam ki hai."
+  },
+  {
+   "voice": "बात है तमिलनाडु के कडलूर की, सत्तर के दशक की।",
+   "caption": "Baat hai Tamil Nadu ke Cuddalore ki, 1970s ki."
+  },
+  {
+   "voice": "वहाँ चिन्नी कृष्णन ने एक idea दिया। चीज़ें बड़ी bottle में नहीं, छोटे sachet में बेचो।",
+   "caption": "Wahan Chinni Krishnan ne ek idea diya. Cheezein badi bottle mein nahi, chhote sachet mein becho."
+  },
+  {
+   "voice": "उनके बेटे सी के रंगनाथन ने इसी idea पर चिक shampoo शुरू किया।",
+   "caption": "Unke bete C.K. Ranganathan ne isi idea par Chik shampoo shuru kiya."
+  },
+  {
+   "voice": "क्योंकि छोटे शहरों और गाँवों में, shampoo की पूरी bottle हर कोई नहीं खरीद पाता था।",
+   "caption": "Kyunki chhote shehron aur gaon mein, shampoo ki poori bottle har koi nahi khareed paata tha."
+  },
+  {
+   "voice": "तो चिक आया सिर्फ़ पचास पैसे के sachet में।",
+   "caption": "Toh Chik aaya sirf 50 paise ke sachet mein."
+  },
+  {
+   "voice": "पर सस्ता होना काफ़ी नहीं था। शुरू में sales बहुत धीमी थी।",
+   "caption": "Par sasta hona kaafi nahi tha. Shuru mein sales bahut dheemi thi."
+  },
+  {
+   "voice": "फिर आई असली trick। पाँच खाली sachet लाओ, एक नया sachet free।",
+   "caption": "Phir aayi asli trick. Paanch khaali sachet laao, ek naya sachet free."
+  },
+  {
+   "voice": "अब हर खाली packet कूड़ा नहीं था, वो एक coupon बन गया। Customer बार बार उसी दुकान पर लौटने लगा।",
+   "caption": "Ab har khaali packet kooda nahi tha, wo ek coupon ban gaya. Customer baar baar usi dukaan par lautne laga."
+  },
+  {
+   "voice": "और जो दुकानदार ये sachets इकट्ठा करते, उन्हें भी free sachet का इनाम मिलता था।",
+   "caption": "Aur jo dukaandaar ye sachets ikattha karte, unhe bhi free sachet ka inaam milta tha."
+  },
+  {
+   "voice": "दो हज़ार तीन तक, भारत के shampoo market में चिक का हिस्सा लगभग तेईस percent था।",
+   "caption": "2003 tak, Bharat ke shampoo market mein Chik ka hissa lagbhag 23 percent tha."
+  },
+  {
+   "voice": "Trick दो हिस्सों की थी। पहली बार try करना सस्ता करो, और वापस आने की वजह दो।",
+   "caption": "Trick do hisson ki thi. Pehli baar try karna sasta karo, aur waapas aane ki wajah do."
+  },
+  {
+   "voice": "आपकी दुकान में भी यही हो सकता है।",
+   "caption": "Aapki dukaan mein bhi yahi ho sakta hai."
+  },
+  {
+   "voice": "कोई चीज़ बड़े pack में नहीं बिक रही? उसका छोटा trial pack रखिए।",
+   "caption": "Koi cheez bade pack mein nahi bik rahi? Uska chhota trial pack rakhiye."
+  },
+  {
+   "voice": "और एक simple card दीजिए। पाँच बार खरीदो, छठी बार कुछ free।",
+   "caption": "Aur ek simple card dijiye. Paanch baar khareedo, chhathi baar kuch free."
+  },
+  {
+   "voice": "आज ही एक product चुनिए, और ये दोनों चीज़ें try कीजिए।",
+   "caption": "Aaj hi ek product chuniye, aur ye dono cheezein try kijiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "sachet",
+   "label": "SHAMPOO",
+   "action": "slam",
+   "stamp": "FREE",
+   "stamp_at": "free",
+   "sub": " "
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "SHARMA STORES",
+   "characters": [
+    {
+     "who": {
+      "name": "Sharma",
+      "look": "man",
+      "skin": "wheat",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 40,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "dukaan"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 70,
+     "label": "",
+     "at": "trick"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Cuddalore",
+     "lon": 79.77,
+     "lat": 11.75,
+     "label": "1970s",
+     "at": "Cuddalore"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "character",
+   "who": {
+    "name": "Chinni Krishnan",
+    "look": "elder_man",
+    "skin": "dark",
+    "outfit": "cream",
+    "mustache": true
+   },
+   "expression": "thinking",
+   "gesture": "chin",
+   "props": [
+    {
+     "type": "sachet",
+     "label": "SMALL",
+     "at": "sachet",
+     "sub": " "
+    }
+   ],
+   "change": [
+    {
+     "at": "sachet",
+     "expression": "happy",
+     "gesture": "point"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "sachet",
+   "label": "CHIK",
+   "sub": " ",
+   "action": "spin",
+   "extra": [
+    {
+     "item": "price_tag",
+     "label": "BOTTLE ₹₹₹",
+     "at": "bottle"
+    },
+    {
+     "item": "coin",
+     "label": "50p",
+     "at": "50"
+    }
+   ]
+  },
+  {
+   "from_line": 7,
+   "kind": "character",
+   "who": {
+    "name": "Sharma",
+    "look": "man",
+    "skin": "wheat",
+    "outfit": "blue",
+    "mustache": true
+   },
+   "expression": "neutral",
+   "gesture": "none",
+   "change": [
+    {
+     "at": "dheemi",
+     "expression": "worried",
+     "gesture": "shrug"
+    }
+   ],
+   "props": [
+    {
+     "type": "sachet",
+     "label": "CHIK",
+     "at": "sasta",
+     "sub": " "
+    }
+   ]
+  },
+  {
+   "from_line": 8,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Customer",
+     "icon": "person"
+    },
+    {
+     "label": "Shop",
+     "icon": "shop"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "Paanch",
+     "item": "coin",
+     "count": 5,
+     "label": "5 EMPTY",
+     "tone": "gain"
+    },
+    {
+     "from": 1,
+     "to": 0,
+     "at": "ek",
+     "item": "coin",
+     "count": 1,
+     "label": "1 FREE",
+     "tone": "gain"
+    }
+   ]
+  },
+  {
+   "from_line": 10,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "SHARMA STORES",
+   "crowd": 4,
+   "characters": [
+    {
+     "who": {
+      "name": "Sharma",
+      "look": "man",
+      "skin": "wheat",
+      "outfit": "blue",
+      "mustache": true
+     },
+     "x": 35,
+     "expression": "happy",
+     "gesture": "cheer",
+     "at": "dukaandaar"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 72,
+     "label": "FREE",
+     "at": "inaam"
+    }
+   ]
+  },
+  {
+   "from_line": 11,
+   "kind": "counter",
+   "from": 0,
+   "to": 23,
+   "prefix": "",
+   "suffix": "%",
+   "label": "India shampoo market, 2003",
+   "at": "23",
+   "duration": 1.6,
+   "tone": "gain",
+   "icon": "chart_up"
+  },
+  {
+   "from_line": 12,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Cheap first try",
+    "icon": "sachet",
+    "icon_sub": "50p"
+   },
+   "right": {
+    "label": "Reason to come back",
+    "icon": "heart"
+   }
+  },
+  {
+   "from_line": 13,
+   "kind": "character",
+   "who": {
+    "name": "Sharma",
+    "look": "man",
+    "skin": "wheat",
+    "outfit": "blue",
+    "mustache": true
+   },
+   "expression": "confident",
+   "gesture": "point",
+   "props": [
+    {
+     "type": "price_tag",
+     "label": "TRIAL PACK",
+     "at": "trial"
+    },
+    {
+     "type": "receipt",
+     "label": "5 + 1 FREE",
+     "at": "card"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "5 empty packets = 1 free",
+  "key": "free",
+  "key_color": "leaf",
+  "item": "sachet",
+  "item_label": "FREE",
+  "who": null,
+  "stamp": null,
+  "bg": "cream",
+  "tag": "BUSINESS TIP",
+  "item_sub": " "
+ },
+ "caption": "In the 1970s and 80s, Chik sold shampoo in tiny sachets and gave one free for every five empty ones. It turned a cheap first try into a habit of coming back. Which product in your shop needs a trial pack? Save this for your next stock order.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#shopowner",
+  "#kiranastore",
+  "#retailtips",
+  "#businessstory",
+  "#customerloyalty"
+ ],
+ "sources": [
+  {
+   "title": "Business Standard (2003): Chik-mate",
+   "url": "https://www.business-standard.com/article/management/chik-mate-103060301078_1.html",
+   "claims": "Chik launched in 50-paise sachets; retailers gave one free sachet for five used ones; 22.49% of India's shampoo market in Q4 2002-03 (AC Nielsen ORG Marg)."
+  },
+  {
+   "title": "Business Standard (2011): Sachet king moves to shed regional tag",
+   "url": "https://www.business-standard.com/article/management/sachet-king-moves-to-shed-regional-tag-111050200022_1.html",
+   "claims": "Ranganathan best known for 50-paise shampoo sachets; five empty sachets got one free, retailers collecting from three customers got one free; turnover rose sharply after the scheme."
+  },
+  {
+   "title": "Syracuse University Whitman/Snyder: Learn from CavinKare",
+   "url": "https://snyder.syracuse.edu/?p=3118",
+   "claims": "Chik a 50-paise shampoo sold to poor rural consumers; market share about 23% in 2003."
+  },
+  {
+   "title": "ThePrint (book excerpt): CavinKare shampoo sachet",
+   "url": "https://theprint.in/pageturner/excerpt/cavinkare-shampoo-sachet-that-was-the-true-pioneer-of-middle-india-market/1209049",
+   "claims": "Chinni Krishnan of Cuddalore proposed small sachets in the 1970s; his son C.K. Ranganathan founded Chik and popularised shampoo sachets for small-town and village stores."
+  },
+  {
+   "title": "Madras Musings: The man behind the sachet revolution",
+   "url": "https://madrasmusings.com/vol-30-no-17/the-man-behind-the-sachet-revolution-in-india/",
+   "claims": "Chinni Krishnan pioneered sachets in Cuddalore; youngest son C.K. Ranganathan started Chik."
+  }
+ ],
+ "_fact_check_notes": "Sachet idea from Chinni Krishnan, Cuddalore, 1970s: ThePrint + Madras Musings + YourStory. Ranganathan founded Chik: ThePrint + Madras Musings + BS 2011. 50 paise price: BS 2003 + BS 2011 + Syracuse (Madras Musings says Re 1, so the reel says 50 paise only as the launch price). 5 empty = 1 free and the retailer reward: BS 2003 and BS 2011 (two different articles, 8 years apart; no non-BS source found, so kept simple and not given numbers beyond 5-for-1). Slow early sales: BS 2011 (turnover Rs 35,000 before the scheme). ~23% share in 2003: BS 2003 (22.49%, Nielsen) + Syracuse (23%). Not used: exact rupee sales figures (sources differ). Scores: usefulness 4, story pull 4, segment fit 5, visuals 4, verifiability 4."
+}
