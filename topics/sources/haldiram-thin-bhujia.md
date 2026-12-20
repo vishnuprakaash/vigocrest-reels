@@ -1,14 +1,15 @@
-# One small change built Haldiram's
+# One small change built Haldiram's (told as: one dal changed everything)
 
-Pillar: story · Segments: fnb, shops
-
-In Bikaner, Haldiram Ji made bhujia thinner, using moth flour; one product difference grew into a huge snack business. Lesson: one clear product difference beats copying.
+Pillar: story · Segments: shops, fnb · Checked 2026-12-20
 
 ## Sources
 
-1. [Business Standard: The Haldiram's story](https://business-standard.com/companies/news/from-bikaneri-bhujia-to-india-s-top-snack-empire-the-haldiram-s-story-123090700593_1.html) (opened 2026-12-13, concept doc)
-2. _Second independent source: added by the morning task before this topic is used._
+1. [Wikipedia: Ganga Bhishen Agarwal](https://en.wikipedia.org/wiki/Ganga_Bhishen_Agarwal) (quotes Forbes India, 2019)
+2. [Storyboard18: Brand Origins, Haldiram's](https://www.storyboard18.com/amp/brand-marketing/brand-origins-haldirams-from-a-small-bikaner-shop-to-a-global-snack-empire-60304.htm)
+3. [The National: How India's Haldiram bhujia put Bikaner snacks on the world map](https://thenationalnews.com/lifestyle/food/2023/07/26/how-indias-haldiram-bhujia-put-bikaner-snacks-on-the-world-map)
 
 ## Claims checked
 
-- _Filled in when the topic is used._
+- Moth dal instead of besan, Bikaner, worked in family shop young, own small shop, Delhi/Nagpur/Kolkata, 80+ countries: sources 1 and 2.
+- Moth is grown in Rajasthan's arid regions: sources 1 and 3.
+- Not used: "thinner" (one source only; afaqs says moong instead), any founding year (1918 vs 1937 differ), revenue figures.

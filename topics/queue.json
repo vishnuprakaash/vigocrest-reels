@@ -1,27 +1,5 @@
 [
  {
-  "id": "haldiram-thin-bhujia",
-  "pillar": "story",
-  "segments": [
-   "fnb",
-   "shops"
-  ],
-  "hook": "One small change built Haldiram's",
-  "story": "In Bikaner, Haldiram Ji made bhujia thinner, using moth flour; one product difference grew into a huge snack business. Lesson: one clear product difference beats copying.",
-  "sources": [
-   {
-    "title": "Business Standard: The Haldiram's story",
-    "url": "https://business-standard.com/companies/news/from-bikaneri-bhujia-to-india-s-top-snack-empire-the-haldiram-s-story-123090700593_1.html",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "lijjat-80-rupees",
   "pillar": "story",
   "segments": [
@@ -657,5 +635,96 @@
   "status": "needs_check",
   "timely": false,
   "origin": "own idea (needs checked inputs)"
+ },
+ {
+  "id": "gst-auto-cancellation-reg38",
+  "pillar": "money",
+  "segments": [
+   "shops",
+   "services",
+   "freelancers"
+  ],
+  "hook": "Closing your business? Cancel GST properly",
+  "story": "Closing your business? GST auto-cancellation from Dec 2026. one source seen; need GST portal/CBIC notification before use",
+  "sources": [
+   {
+    "title": "Closing your business? GST auto-cancellation from Dec 2026",
+    "url": "https://www.careerindia.com/news/gst-auto-cancellation-rule-2026-close-business-registration-form-gst-reg-38-011-69297.html",
+    "checked": "2026-12-20"
+   }
+  ],
+  "added": "2026-12-20",
+  "checked": "2026-12-20",
+  "status": "needs_check",
+  "timely": true,
+  "origin": "https://www.careerindia.com/news/gst-auto-cancellation-rule-2026-close-business-registration-form-gst-reg-38-011-69297.html"
+ },
+ {
+  "id": "gst-dec1-2026-changes",
+  "pillar": "money",
+  "segments": [
+   "shops",
+   "makers",
+   "services"
+  ],
+  "hook": "New GST rules from 1 December",
+  "story": "New GST rules from 1 Dec 2026: refunds, registration. timely; two outlets list it (BDO, News24) but exact rules not yet read, so needs_check",
+  "sources": [
+   {
+    "title": "New GST rules from 1 Dec 2026: refunds, registration",
+    "url": "https://www.bdo.in/en-gb/news/2026/new-gst-rules-from-dec-1-what-changes-for-refunds,-registration-and-businesses",
+    "checked": "2026-12-20"
+   }
+  ],
+  "added": "2026-12-20",
+  "checked": "2026-12-20",
+  "status": "needs_check",
+  "timely": true,
+  "origin": "https://www.bdo.in/en-gb/news/2026/new-gst-rules-from-dec-1-what-changes-for-refunds,-registration-and-businesses"
+ },
+ {
+  "id": "msme-payment-treds-2026",
+  "pillar": "money",
+  "segments": [
+   "makers",
+   "services"
+  ],
+  "hook": "MSME payment rules changed in 2026",
+  "story": "MSME payment rules and TReDS: 2026 amendments. one source seen; needs official MSME ministry confirmation",
+  "sources": [
+   {
+    "title": "MSME payment rules and TReDS: 2026 amendments",
+    "url": "https://themunim.com/blog/msme-new-rules-and-amendments/",
+    "checked": "2026-12-20"
+   }
+  ],
+  "added": "2026-12-20",
+  "checked": "2026-12-20",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "https://themunim.com/blog/msme-new-rules-and-amendments/"
+ },
+ {
+  "id": "gst-small-seller-nov-2026",
+  "pillar": "money",
+  "segments": [
+   "shops",
+   "freelancers",
+   "makers"
+  ],
+  "hook": "GST changed for small sellers",
+  "story": "GST changes for small and online sellers from 1 Nov 2026. one source seen; needs CBIC confirmation",
+  "sources": [
+   {
+    "title": "GST changes for small and online sellers from 1 Nov 2026",
+    "url": "https://busy.in/business-updates/new-gst-rules-2026-changes-for-small-and-online-sellers-from-1-november/",
+    "checked": "2026-12-20"
+   }
+  ],
+  "added": "2026-12-20",
+  "checked": "2026-12-20",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "https://busy.in/business-updates/new-gst-rules-2026-changes-for-small-and-online-sellers-from-1-november/"
  }
 ]
