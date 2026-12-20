@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-20",
+ "title": "₹80, 7 women and one rule: the Lijjat papad story",
+ "topic_id": "lijjat-80-rupees",
+ "pillar": "story",
+ "segment": "home",
+ "segments": [
+  "home",
+  "makers"
+ ],
+ "language": "hinglish",
+ "music": "soft-pad",
+ "lines": [
+  {
+   "voice": "सात औरतें, अस्सी रुपये, और एक ज़िद।",
+   "caption": "7 auratein, ₹80, aur ek zidd."
+  },
+  {
+   "voice": "अगर आप घर से papad, अचार या tiffin बेचते हैं, तो ये कहानी आपकी है।",
+   "caption": "Agar aap ghar se papad, achaar ya tiffin bechte hain, toh ye kahaani aapki hai."
+  },
+  {
+   "voice": "बात है उन्नीस सौ उनसठ की, Mumbai के गिरगाँव की।",
+   "caption": "Baat hai 1959 ki, Mumbai ke Girgaon ki."
+  },
+  {
+   "voice": "सात गृहिणियाँ। न पैसा था, न business का तजुर्बा। बस papad बेलना आता था।",
+   "caption": "Saat grihiniyaan. Na paisa tha, na business ka tajurba. Bas papad belna aata tha."
+  },
+  {
+   "voice": "तो उन्होंने अस्सी रुपये उधार लिए, और सामान खरीदा।",
+   "caption": "Toh unhone ₹80 udhaar liye, aur saamaan khareeda."
+  },
+  {
+   "voice": "पहले दिन बने सिर्फ़ चार packet papad, और वो बाज़ार में बिक गए।",
+   "caption": "Pehle din bane sirf 4 packet papad, aur wo bazaar mein bik gaye."
+  },
+  {
+   "voice": "पर शुरू में ही एक नियम बना। जो papad अच्छा नहीं बना, वो बिकेगा नहीं।",
+   "caption": "Par shuru mein hi ek niyam bana. Jo papad achha nahi bana, wo bikega nahi."
+  },
+  {
+   "voice": "उसे बेचने के बजाय मुफ़्त में बाँट दिया जाता था।",
+   "caption": "Use bechne ke bajaay muft mein baant diya jaata tha."
+  },
+  {
+   "voice": "और दूसरा नियम: किसी से दान नहीं लेंगे। ये charity नहीं, business है।",
+   "caption": "Aur doosra niyam: kisi se daan nahi lenge. Ye charity nahi, business hai."
+  },
+  {
+   "voice": "धीरे धीरे और औरतें जुड़ती गईं। हर एक बराबर की मालिक, सब एक दूसरे की बहन।",
+   "caption": "Dheere dheere aur auratein judti gayin. Har ek barabar ki maalik, sab ek doosre ki behen."
+  },
+  {
+   "voice": "आज भी हर दिन papad का test होता है। ज़रा सी कमी हो, तो पूरा batch नष्ट।",
+   "caption": "Aaj bhi har din papad ka test hota hai. Zara si kami ho, toh poora batch nasht."
+  },
+  {
+   "voice": "और वो अस्सी रुपये? आज करीब पैंतालीस हज़ार औरतें इसकी मालिक हैं,",
+   "caption": "Aur wo ₹80? Aaj kareeb 45,000 auratein iski maalik hain,"
+  },
+  {
+   "voice": "और कारोबार करीब सोलह सौ करोड़ रुपये का।",
+   "caption": "aur kaarobaar kareeb ₹1,600 crore ka."
+  },
+  {
+   "voice": "आप भी घर से शुरू कर रहे हैं, तो पहले दिन से अपना नियम बनाइए।",
+   "caption": "Aap bhi ghar se shuru kar rahe hain, toh pehle din se apna niyam banaiye."
+  },
+  {
+   "voice": "जो चीज़ आप खुद नहीं खाएँगे, वो customer को मत बेचिए।",
+   "caption": "Jo cheez aap khud nahi khaayenge, wo customer ko mat bechiye."
+  },
+  {
+   "voice": "छोटा order चलेगा, खराब quality नहीं। भरोसा ही आपकी असली पूँजी है।",
+   "caption": "Chhota order chalega, kharab quality nahi. Bharosa hi aapki asli poonji hai."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "packet",
+   "label": "PAPAD",
+   "sub": " ",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "coin",
+     "label": "₹80",
+     "at": "80"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "home",
+   "time": "day",
+   "sign": "MEENA'S HOME KITCHEN",
+   "characters": [
+    {
+     "who": {
+      "name": "Meena",
+      "look": "woman",
+      "skin": "wheat",
+      "outfit": "maroon"
+     },
+     "x": 38,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "Agar",
+     "change": [
+      {
+       "at": "kahaani",
+       "expression": "thinking"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 66,
+     "label": "ACHAAR",
+     "at": "achaar"
+    },
+    {
+     "type": "tiffin",
+     "x": 82,
+     "label": "",
+     "at": "tiffin"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Mumbai",
+     "label": "Girgaon, 1959",
+     "at": "Mumbai"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "No money",
+    "icon": "cross"
+   },
+   "right": {
+    "label": "Papad skill",
+    "icon": "plate"
+   }
+  },
+  {
+   "from_line": 4,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Loan",
+     "icon": "person"
+    },
+    {
+     "label": "7 women",
+     "icon": "house",
+     "value": "₹80",
+     "value_at": "80",
+     "tone": "gain"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "udhaar",
+     "item": "note",
+     "count": 4,
+     "label": "₹80",
+     "tone": "gain"
+    }
+   ]
+  },
+  {
+   "from_line": 5,
+   "kind": "counter",
+   "from": 0,
+   "to": 4,
+   "prefix": "",
+   "suffix": " packets",
+   "label": "day one",
+   "at": "4",
+   "duration": 1.2,
+   "tone": "gain",
+   "icon": "packet"
+  },
+  {
+   "from_line": 6,
+   "kind": "object",
+   "item": "plate",
+   "label": "PAPAD",
+   "action": "zoom",
+   "stamp": "NOT FOR SALE",
+   "stamp_at": "bikega"
+  },
+  {
+   "from_line": 8,
+   "kind": "character",
+   "who": {
+    "name": "Founder",
+    "look": "elder_woman",
+    "skin": "wheat",
+    "outfit": "green"
+   },
+   "expression": "neutral",
+   "gesture": "none",
+   "bubble": "No charity!",
+   "bubble_at": "daan",
+   "change": [
+    {
+     "at": "daan",
+     "expression": "confident",
+     "gesture": "point"
+    },
+    {
+     "at": "business",
+     "expression": "happy",
+     "gesture": "cheer"
+    }
+   ]
+  },
+  {
+   "from_line": 9,
+   "kind": "diorama",
+   "setting": "home",
+   "time": "day",
+   "sign": "SISTERS' CENTRE",
+   "crowd": 4,
+   "characters": [
+    {
+     "who": {
+      "name": "Founder",
+      "look": "elder_woman",
+      "skin": "wheat",
+      "outfit": "green"
+     },
+     "x": 30,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "auratein"
+    },
+    {
+     "who": {
+      "name": "Meena",
+      "look": "woman",
+      "skin": "wheat",
+      "outfit": "maroon"
+     },
+     "x": 62,
+     "expression": "happy",
+     "gesture": "cheer",
+     "at": "behen"
+    }
+   ],
+   "props": []
+  },
+  {
+   "from_line": 10,
+   "kind": "character",
+   "who": {
+    "name": "Checker",
+    "look": "young_woman",
+    "skin": "medium",
+    "outfit": "blue",
+    "apron": true
+   },
+   "expression": "thinking",
+   "gesture": "chin",
+   "props": [
+    {
+     "type": "plate",
+     "label": "BATCH",
+     "at": "test"
+    },
+    {
+     "type": "cross",
+     "label": "",
+     "at": "nasht"
+    }
+   ],
+   "change": [
+    {
+     "at": "kami",
+     "expression": "shocked",
+     "gesture": "shrug"
+    }
+   ]
+  },
+  {
+   "from_line": 11,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "1959",
+     "label": "7 women, ₹80",
+     "icon": "coin",
+     "at": "80",
+     "tone": "up"
+    },
+    {
+     "year": "TODAY",
+     "label": "~45,000 owners",
+     "icon": "person",
+     "at": "45,000",
+     "tone": "up"
+    },
+    {
+     "year": "TODAY",
+     "label": "~₹1,600 cr business",
+     "icon": "chart_up",
+     "at": "1,600",
+     "tone": "up"
+    }
+   ]
+  },
+  {
+   "from_line": 13,
+   "kind": "diorama",
+   "setting": "home",
+   "time": "day",
+   "sign": "MEENA'S HOME KITCHEN",
+   "characters": [
+    {
+     "who": {
+      "name": "Meena",
+      "look": "woman",
+      "skin": "wheat",
+      "outfit": "maroon"
+     },
+     "x": 38,
+     "expression": "thinking",
+     "gesture": "chin",
+     "at": "Aap",
+     "change": [
+      {
+       "at": "niyam",
+       "expression": "confident",
+       "gesture": "point"
+      },
+      {
+       "at": "Bharosa",
+       "expression": "happy",
+       "gesture": "cheer"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 68,
+     "label": "ACHAAR",
+     "at": "cheez"
+    },
+    {
+     "type": "check",
+     "x": 84,
+     "label": "",
+     "at": "quality"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "₹80 to ₹1,600 crore",
+  "key": "₹1,600",
+  "key_color": "leaf",
+  "item": "packet",
+  "item_label": "PAPAD",
+  "who": null,
+  "stamp": null,
+  "bg": "cream",
+  "tag": "STORY",
+  "item_sub": " "
+ },
+ "caption": "In 1959, seven housewives in Mumbai borrowed ₹80 and made 4 packets of papad. From day one they had rules: papad that wasn't good enough was never sold, and no charity, ever. Today about 45,000 women co-own Lijjat. If you sell from home, what's the one quality rule you'll never break?",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#homebusiness",
+  "#womenentrepreneurs",
+  "#lijjatpapad",
+  "#businessstory",
+  "#startupindia"
+ ],
+ "sources": [
+  {
+   "title": "WIPO IP Advantage: Pappadums and the Path to Empowerment",
+   "url": "https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment",
+   "claims": "1959, seven women in south Mumbai borrowed Rs 80; first output four packets; no charitable donations; early substandard papads given away free, failing batches destroyed today; members are 'sisters' and equal co-owners; daily sample tests."
+  },
+  {
+   "title": "Al Jazeera (1 Oct 2013): From $1 to $200m, an Indian success story",
+   "url": "https://www.aljazeera.com/features/2013/10/1/from-1-to-200m-an-indian-success-story",
+   "claims": "1959, seven housewives, Lohana Niwas in Girgaum, Mumbai; Rs 80 borrowed; does not accept donations ('a business enterprise'); daily tests, whole lot destroyed if quality is off."
+  },
+  {
+   "title": "The Better India: Rs 80 loan to Rs 1,600 crore icon",
+   "url": "https://thebetterindia.com/232694/make-in-india-manufacturing-favourite-brands-90s-lijjat-papad-women-empowerment-history-inspiring-gop94",
+   "claims": "1959, seven women, Rs 80 loan; four packets on day one sold at the local market; about 45,000 women; Rs 1,600 crore business (Femina)."
+  },
+  {
+   "title": "Zee News: From Rs 80 to Rs 1,600 crore, Lijjat Papad driven by 45,000 women",
+   "url": "https://zeenews.india.com/companies/business-success-story-from-rs-80-to-rs-1600-crore-story-of-lijjat-papad-driven-by-45000-women-2700641.html",
+   "claims": "Founded 1959 in Girgaum, seven women, Rs 80 borrowed, four packets on the first day; about 45,000 women co-own it (2021); Rs 1,600 crore turnover (2019)."
+  }
+ ],
+ "_fact_check_notes": "1959 Girgaum Mumbai: Al Jazeera + Zee (WIPO: south Mumbai). Seven women, Rs 80 borrowed: WIPO + Al Jazeera + Better India + Zee. Four packets day one: WIPO + Better India + Zee; sold at market: Better India only, said softly ('bik gaye'). Substandard papad not sold but given free: WIPO only for the 'free' detail; quality-first rule + destroying failing lots: WIPO + Al Jazeera. No charity/donations: WIPO + Al Jazeera. Equal co-owners called sisters: WIPO + Zee (co-own). Daily tests, batch destroyed: WIPO + Al Jazeera. About 45,000 women: Better India + Zee. About Rs 1,600 crore: Better India + Zee (2019 figure, said 'kareeb'). Lender (Chhaganlal Parekh) named by Zee only, so not named. Not used: first-year Rs 6,000 sales (one source). Scores: usefulness 4, story pull 5, segment fit 5 (home), visuals 4, verifiability 5. Written by hand on 20 Dec because the batch schedule left 19-20 Dec without specs."
+}

@@ -22,28 +22,6 @@
   "origin": "concept doc"
  },
  {
-  "id": "lijjat-80-rupees",
-  "pillar": "story",
-  "segments": [
-   "home",
-   "makers"
-  ],
-  "hook": "Seven women, ₹80, and one rule",
-  "story": "Lijjat began in 1959 with ₹80 borrowed by seven women in Mumbai, refused charity and threw out any papad not good enough to sell. Lesson: quality rules from day one.",
-  "sources": [
-   {
-    "title": "WIPO: Lijjat, Pappadums and the path to empowerment",
-    "url": "https://www.wipo.int/web/ip-advantage/w/stories/pappadums-and-the-path-to-empowerment",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc"
- },
- {
   "id": "byjus-insolvency",
   "pillar": "giants",
   "segments": [

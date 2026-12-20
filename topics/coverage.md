@@ -1,26 +1,26 @@
 # Coverage
 
-Generated 2026-12-18 from used.jsonl and queue.json. Do not edit by hand.
+Generated 2026-12-20 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **6**. Queue: **30** topics (0 fully checked).
+Reels made: **7**. Queue: **29** topics (0 fully checked).
 
 ## Segments
 
 | Segment | Reels | Days since last | Queued |
 |---|---|---|---|
-| Shops and retail | 2 | 2 | 11 |
-| Food and beverage | 2 | 1 | 10 |
-| Home businesses | 1 | 4 | 4 |
-| Local services | 0 | 4 | 11 |
-| Professionals | 1 | 3 | 5 |
-| Freelancers and solo | 0 | 3 | 8 |
-| Small manufacturers and traders | 0 | 1 | 8 |
+| Shops and retail | 2 | 4 | 11 |
+| Food and beverage | 2 | 3 | 10 |
+| Home businesses | 2 | 1 | 3 |
+| Local services | 0 | 6 | 11 |
+| Professionals | 1 | 5 | 5 |
+| Freelancers and solo | 0 | 5 | 8 |
+| Small manufacturers and traders | 0 | 1 | 7 |
 
 ## Pillars
 
 | Pillar | Reels | Queued |
 |---|---|---|
-| Real business story | 1 | 3 |
+| Real business story | 2 | 2 |
 | Money mistake or success habit | 2 | 7 |
 | The ₹10 business math | 1 | 6 |
 | Business tips and tricks | 1 | 4 |
@@ -31,6 +31,7 @@ Reels made: **6**. Queue: **30** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-20 | story | home | hinglish | ₹80, 7 women and one rule: the Lijjat papad story |  |
 | 2026-12-18 | wwyd | fnb | hinglish | Burn ₹320 crore of your own stock? The Maggi recall |  |
 | 2026-12-17 | tips | shops | hinglish | 5 empty sachets, 1 free: the Chik shampoo trick |  |
 | 2026-12-16 | math | professionals | en | Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees |  |
