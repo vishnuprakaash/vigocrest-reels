@@ -5,7 +5,8 @@ pcm = subprocess.run(["ffmpeg","-v","error","-i",wav,"-f","s16le","-ac","1","-ar
 a = np.frombuffer(pcm, np.int16).astype(np.float32)/32768
 print("voice seconds", len(a)/16000)
 m = WhisperModel("small", compute_type="int8")
-for lang, x in (("en", a[:16000*20]), ("hi", a)):
-    segs, _ = m.transcribe(x, language=lang)
+for lang, x in (("hi", a[16000*44:16000*66]), ("en", a[16000*44:16000*66])):
+    segs, _ = m.transcribe(x, language=lang, word_timestamps=True)
     print(f"=== {lang} {'first 20s' if lang=='en' else 'full'} ===")
-    for s in segs: print(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text}")
+    for s in segs:
+        print(" ".join(f"{w.word.strip()}@{44+w.start:.1f}" for w in s.words))
