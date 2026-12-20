@@ -2,7 +2,7 @@ name: Inspect reel (temporary)
 on:
   push:
     branches: [claude/project-thread-rllika]
-    paths: [".github/workflows/tmp-inspect.yml", ".tmp-send"]
+    paths: [".github/workflows/tmp-inspect.yml", ".tmp-send", ".tmp/**"]
 permissions:
   contents: write
   actions: read
@@ -29,17 +29,10 @@ jobs:
             python pipeline/deliver.py work
           else
             mkdir -p inspect
-            ffmpeg -v info -i work/voice.wav -t 12 -af silencedetect=n=-35dB:d=0.4 -f null - 2>&1 | grep silence > inspect/silence.txt || true
+            set -x
+            ffmpeg -i work/voice.wav -t 12 -af silencedetect=n=-35dB:d=0.4 -f null - 2>&1 | grep silence_ > inspect/silence.txt || true
             pip install -q faster-whisper
-            ffmpeg -v error -i work/voice.wav -t 11 -ar 16000 -ac 1 inspect/head.wav
-            python -c "
-          from faster_whisper import WhisperModel
-          m=WhisperModel('small',device='cpu',compute_type='int8')
-          for lang in ['en','hi']:
-              segs,_=m.transcribe('inspect/head.wav',language=lang,word_timestamps=True,vad_filter=False)
-              print(lang,[(round(s.start,1),round(s.end,1),s.text) for s in segs])
-          " > inspect/head_transcript.txt 2>&1
-            rm inspect/head.wav
+            python .tmp/head.py > inspect/head_transcript.txt 2>&1 || true
             cp work/qa/sheet.jpg inspect/ 2>/dev/null || true
             cp work/timing.json inspect/
             ffprobe -v error -show_entries format=duration -of csv=p=0 work/reel.mp4 > inspect/duration.txt
