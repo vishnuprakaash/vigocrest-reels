@@ -20,8 +20,8 @@ posted to Instagram automatically. Same architecture as curiouslydesi-reels. Cos
 ## Topic logs (ongoing scouting)
 | File | What it holds |
 |---|---|
-| `topics/queue.json` | Topics waiting to be made (15+), with pillar, segments, hook, sources, status |
-| `topics/scouted.jsonl` | Every topic found, kept or dropped, and why |
+| `topics/queue.json` | Topics waiting to be made (15+), with pillar, segments, hook, sources, status and a 0-5 business relevance score (below 3 is never made) |
+| `topics/scouted.jsonl` | Every topic found, kept or dropped, why, and its relevance score |
 | `topics/used.jsonl` | Every topic turned into a reel: date, pillar, segment, language, Instagram link |
 | `topics/sources/<id>.md` | The two fact-check sources per topic and the claims each supports |
 | `topics/coverage.md` | Reels per segment and pillar; overdue segments flagged |

@@ -29,20 +29,24 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
    recent Indian business news (Business Standard, Economic Times, Mint, The Hindu BusinessLine, Moneycontrol), plus
    evergreen Indian business stories, real rises and falls, and pricing or customer psychology examples.
    For every candidate, append one line to `topics/scouted.jsonl`:
-   `{"date", "id", "title", "pillar", "segments", "origin": url, "decision": "queued"|"dropped", "reason"}`.
-   Drop anything you can't confirm in 2 independent reliable sources, anything already in used.jsonl or the queue,
-   party politics, religion and caste, and rumours. Queue the rest in `topics/queue.json` (same fields as existing
+   `{"date", "id", "title", "pillar", "segments", "origin": url, "relevance", "decision": "queued"|"dropped", "reason"}`.
+   Score every candidate with the **Relevance check** below BEFORE researching it further, and log the score even
+   when you drop it. Drop anything scoring 0-2 that you can't honestly reframe, anything you can't confirm in
+   2 independent reliable sources, anything already in used.jsonl or the queue, party politics, religion and caste, and rumours. Queue the rest in `topics/queue.json` (same fields as existing
    entries: id, pillar, segments, hook (8 words max), story, sources [{title, url, checked}], added, checked,
-   status `ready` when 2 independent sources are confirmed, else `needs_check`, timely true/false, origin) and write
+   status `ready` when 2 independent sources are confirmed, else `needs_check`, timely true/false, origin, relevance) and write
    `topics/sources/<id>.md` (both sources, the exact claims each supports, date checked).
    Keep the queue at 15+ topics with at least 2 per pillar and 2 per segment. Time-sensitive topics (`timely: true`)
    go first when their pillar comes up.
    **On the 1st of the month** (or when `recheck_stale_topics` lists ids): re-check queued topics older than 30 days,
    since rates, prices and scheme terms change. Update `checked`, fix or drop them, and log drops in scouted.jsonl.
 
-3. **Pick today's topic.** From the queue for today's pillar, take the best fit for the chosen segment. Prefer
+3. **Pick today's topic.** Score anything listed in `needs_relevance_score` first. `candidates` only shows topics
+   scoring 3+; never make one below that, even if the pillar or segment is thin (scout a better one instead).
+   From the queue for today's pillar, take the best fit for the chosen segment. Prefer
    `timely`, then `ready`. If nothing fits, use a scouted topic you just confirmed. Score it 1-5 on: same-day
-   usefulness, story pull (does the hook stop a thumb?), relevance to the segment, visual potential, verifiability.
+   usefulness, story pull (does the hook stop a thumb?), visual potential, verifiability. Also re-check the 0-5
+   relevance score for the segment you chose.
    Put the scores in `_fact_check_notes`.
 
 4. **Fact-check with 2 sources.** Every number, date, name, price and rule in the script must be confirmed by 2
@@ -56,6 +60,7 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
      a <segment> owner today, 1-2 lines), the story in time order with a turning point where each line answers the
      question the last one raised, the lesson (one clear takeaway or action for today), then the reel ends on its own
      with the vigocrest end card (don't write a sign-off line).
+   - The why and the lesson must carry the topic's `relevance.angle`: what this owner does differently in the business.
    - 12-18 lines, 170-220 words, 65-85 s. Flow first: never cut a connecting step just to save seconds.
    - Speak to the chosen segment: name their world (a kirana, a cloud kitchen, a CA's office, a home baker) in the
      why and the lesson, and set the diorama/character there.
@@ -80,6 +85,42 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
    --title "<title>" --spec specs/<date>.json` (moves it from the queue to used.jsonl and rebuilds coverage.md).
    Then `python pipeline/topics.py check` must pass. Commit `specs/<date>.json` and everything under `topics/` with the
    message `Reel <date>: <title>` and push to `main`. Never commit `out/`.
+
+## Relevance check (every topic, before it is queued or made)
+
+Vishnu, 2026-12-22, about a reel on a ₹20 personal accident cover: how is this relevant to small businesses? The
+viewer is an Indian small business owner of any segment, so a topic has to matter to the *business*.
+
+Write `"relevance": {"score": 0-5, "areas": [...], "angle": "..."}` on the scouted row and the queue entry.
+
+- `areas`: which of these it really touches: `income` (what the owner earns, getting paid), `costs` (expenses, margins,
+  taxes paid, borrowing), `customers` (winning, keeping, pricing for them), `compliance` (GST, tax, licences, contracts,
+  labour rules), `growth` (new products, staff, scaling, surviving).
+- `angle`: one sentence saying what an owner would decide or do differently in the business after watching.
+- `score`: how strongly, not how many areas:
+
+| Score | Meaning |
+|---|---|
+| 5 | Changes what an owner does or pays in the business this week (a rule that hits them, a margin, a customer tactic) |
+| 4 | Directly about a decision most owners face, though not urgent |
+| 3 | A company story or lesson with one clear, specific business decision an owner can copy or avoid |
+| 2 | Personal finance, motivation or general news; a business angle exists but isn't what the topic is about |
+| 1 | Only a loose link to business |
+| 0 | None |
+
+**The salaried test:** if the same reel would be just as useful to someone with a salaried job, the score is 2 at most.
+Making the character a shopkeeper or an electrician doesn't change that.
+
+**3 or more:** can be queued and made. **0-2:** drop it (reason: "low relevance: ..."), or reframe it, meaning the story,
+the numbers and the lesson are about the business, then re-score. Example: "₹20 accident cover for you" is 2;
+"your helper gets hurt at work: what does the law say you owe, and what covers it?" could be 5 once it is fact-checked.
+A queued topic that is worth reframing later keeps its low score, gets status `reframe`, and says in `angle` what
+the reframe needs. It is not offered as a candidate and does not count towards the 15+.
+When you reframe, update hook, story, sources and relevance together, and set status back to `needs_check` until the new
+claims have 2 sources. If the topic was changed enough to be a different story, give it a new id.
+
+`topics.py check` fails on a missing or low score, and `topics.py use` refuses the topic. Never raise a score just to
+get past them.
 
 If something blocks you (no web search, the push is refused, you can't confirm the facts), stop and say so plainly in
 your final message instead of pushing a half-checked script.

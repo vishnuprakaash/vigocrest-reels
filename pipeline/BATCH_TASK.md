@@ -27,6 +27,9 @@ Work through the dates in order, oldest first.
 - **Scout once** (DAILY_TASK step 2): find enough fresh candidates for the whole batch, about 3 per reel being made,
   more if `need_to_scout` > 0. Aim at the pillars of the batch's dates and at thin pillars/segments. Log every
   candidate in `topics/scouted.jsonl` with today's date, as before.
+- **Relevance check** (DAILY_TASK "Relevance check"): give every candidate a 0-5 business relevance score as you scout
+  it, and score anything in `needs_relevance_score`. Only 3+ is queued or made; lower is dropped or reframed first.
+  If a date's pillar has no topic at 3+, scout more for that pillar rather than using a weak one.
 - **Stale re-check**: if any batch date is the 1st of a month, run `python pipeline/topics.py today --date <that date>
   --all-stale` and re-check everything it lists. Otherwise re-check what `recheck_stale_topics` lists for the first date.
 - **Timely topics**: a topic tied to news, a deadline or a rate change goes on the EARLIEST matching date in the batch.
@@ -37,7 +40,7 @@ Work through the dates in order, oldest first.
 
 1. `python pipeline/topics.py today --date D` (pillar, language, segment gaps). It counts the reels you already
    added for earlier dates in this batch, so the segment rotation stays correct.
-2. Pick the topic (DAILY_TASK step 3), fact-check with 2 sources (step 4), write `specs/D.json` (step 5).
+2. Pick the topic (DAILY_TASK step 3, relevance 3+ for the chosen segment), fact-check with 2 sources (step 4), write `specs/D.json` (step 5).
    Cover colour: alternate with the spec for the day before D (which may be one you just wrote).
 3. Check it (step 6): `--check` must print `spec ok`; run the preview and look at the sheet.
 4. Ship it: `python pipeline/topics.py use <id> --date D ...` (step 7), then `python pipeline/topics.py check`.
@@ -54,6 +57,6 @@ Also avoid a different id that tells the same story for the same segment (same c
 
 ## Finish
 
-End with one short line per date: date, pillar, segment, title. Then list anything you softened or couldn't verify.
+End with one short line per date: date, pillar, segment, title, relevance score and its angle. Then list anything you softened or couldn't verify.
 If something blocks you, keep the reels already pushed, push nothing half-checked, and say plainly which dates are
 still missing and why.

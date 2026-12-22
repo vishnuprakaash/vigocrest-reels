@@ -19,7 +19,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 3,
+   "areas": [
+    "costs",
+    "growth"
+   ],
+   "angle": "Clear small dues to vendors and partners before spending borrowed money on growth."
+  }
  },
  {
   "id": "tata-ford-jlr",
@@ -38,9 +46,16 @@
   ],
   "added": "2026-12-13",
   "checked": "2026-12-13",
-  "status": "needs_check",
+  "status": "reframe",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 2,
+   "areas": [
+    "growth"
+   ],
+   "angle": "'Let results answer insults' is motivation for anyone. Reframe around a business decision: sell the loss-making line or fix it? Needs sources on why Tata kept the car business."
+  }
  },
  {
   "id": "flipkart-cod",
@@ -62,7 +77,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "customers",
+    "income"
+   ],
+   "angle": "Find the one fear that stops a first-time buyer and remove it with a trial, a return or pay-on-delivery."
+  }
  },
  {
   "id": "zomato-scanned-menus",
@@ -84,7 +107,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "customers",
+    "growth"
+   ],
+   "angle": "Put a plain menu or price list online today instead of waiting for a perfect website or app."
+  }
  },
  {
   "id": "nykaa-at-49",
@@ -104,9 +135,16 @@
   ],
   "added": "2026-12-13",
   "checked": "2026-12-13",
-  "status": "needs_check",
+  "status": "reframe",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 2,
+   "areas": [
+    "growth"
+   ],
+   "angle": "'It's not too late' is motivation for anyone. Reframe around one business choice Nykaa made (what to stock, how to earn buyers' trust). Needs sources on that choice."
+  }
  },
  {
   "id": "gstr3b-late-fee",
@@ -129,7 +167,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "compliance",
+    "costs"
+   ],
+   "angle": "Set a monthly GSTR-3B reminder, nil months included, so late fees and interest never start."
+  }
  },
  {
   "id": "upi-no-mdr",
@@ -151,7 +197,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "customers",
+    "costs"
+   ],
+   "angle": "Check what UPI really costs the shop before turning away customers who don't carry cash."
+  }
  },
  {
   "id": "restaurant-gst-no-itc",
@@ -172,7 +226,16 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "costs",
+    "compliance",
+    "customers"
+   ],
+   "angle": "Price the menu with GST on supplies counted as a cost, because it can't be claimed back."
+  }
  },
  {
   "id": "presumptive-44ada",
@@ -194,7 +257,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "compliance",
+    "costs"
+   ],
+   "angle": "Compare presumptive tax with full books before filing, and keep receipts digital to stay eligible."
+  }
  },
  {
   "id": "chai-10-rupees",
@@ -215,7 +286,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "income",
+    "costs"
+   ],
+   "angle": "Work out the cost of one cup, then decide the price or the daily volume needed."
+  }
  },
  {
   "id": "pani-puri-profit",
@@ -230,7 +309,15 @@
   "checked": "",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "income",
+    "costs"
+   ],
+   "angle": "Count wastage and cart costs per plate to see the real daily profit."
+  }
  },
  {
   "id": "tiffin-100-thali",
@@ -252,7 +339,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "income",
+    "costs"
+   ],
+   "angle": "Add gas, packing and delivery to the ingredient cost before fixing the tiffin price."
+  }
  },
  {
   "id": "tailor-alterations",
@@ -267,7 +362,14 @@
   "checked": "",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "income"
+   ],
+   "angle": "Compare earnings per hour, not per job, and give more time to the work that pays better."
+  }
  },
  {
   "id": "photocopy-shop",
@@ -283,7 +385,15 @@
   "checked": "",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "income",
+    "costs"
+   ],
+   "angle": "Find the add-on service with the best margin and offer it with every low-margin sale."
+  }
  },
  {
   "id": "infosys-1-million",
@@ -305,7 +415,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 3,
+   "areas": [
+    "growth",
+    "income"
+   ],
+   "angle": "Decide your own number and reasons for selling before a buyer or partner makes an offer."
+  }
  },
  {
   "id": "cadbury-worms",
@@ -328,7 +446,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "customers",
+    "growth"
+   ],
+   "angle": "When a product fails a customer, fix the visible cause first and then tell customers what changed."
+  }
  },
  {
   "id": "zerodha-zero-brokerage",
@@ -350,7 +476,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "customers",
+    "income"
+   ],
+   "angle": "Consider which service could be free to bring customers in, and which one then has to pay for it."
+  }
  },
  {
   "id": "sudha-murty-10000",
@@ -370,9 +504,16 @@
   ],
   "added": "2026-12-13",
   "checked": "2026-12-13",
-  "status": "needs_check",
+  "status": "reframe",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 2,
+   "areas": [
+    "growth"
+   ],
+   "angle": "As told, it is a question about family savings. Reframe from the founder's side: taking family money into a business, and what to agree in writing. Needs sources."
+  }
  },
  {
   "id": "kodak-digital-camera",
@@ -394,7 +535,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 3,
+   "areas": [
+    "growth",
+    "customers"
+   ],
+   "angle": "Test the new thing that could replace your best seller yourself, before a competitor does."
+  }
  },
  {
   "id": "nokia-sold",
@@ -416,7 +565,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 3,
+   "areas": [
+    "customers",
+    "growth"
+   ],
+   "angle": "Ask what customers are switching to, and stock or offer it while they still come to you."
+  }
  },
  {
   "id": "jet-airways-grounded",
@@ -437,7 +594,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 3,
+   "areas": [
+    "costs",
+    "growth"
+   ],
+   "angle": "Keep a cash buffer and know how many months the business can run if lenders stop."
+  }
  },
  {
   "id": "kingfisher-licence",
@@ -459,7 +624,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 3,
+   "areas": [
+    "costs",
+    "growth"
+   ],
+   "angle": "Match spending on image to what the business earns, and pay salaries before show."
+  }
  },
  {
   "id": "ambassador-halted",
@@ -480,7 +653,15 @@
   "checked": "2026-12-13",
   "status": "needs_check",
   "timely": false,
-  "origin": "concept doc"
+  "origin": "concept doc",
+  "relevance": {
+   "score": 3,
+   "areas": [
+    "customers",
+    "growth"
+   ],
+   "angle": "Review an old best seller every year: is demand falling, and what replaces it?"
+  }
  },
  {
   "id": "upi-mdr-above-2000",
@@ -514,7 +695,15 @@
   "checked": "2026-12-16",
   "status": "needs_check",
   "timely": true,
-  "origin": "https://inc42.com/features/upi-mdr-regime-explained-heres-what-will-be-charged-after-oct-15/"
+  "origin": "https://inc42.com/features/upi-mdr-regime-explained-heres-what-will-be-charged-after-oct-15/",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "costs",
+    "customers"
+   ],
+   "angle": "Work out the fee on larger UPI payments and plan for it once the final rate and date are notified."
+  }
  },
  {
   "id": "advance-tax-march-professionals",
@@ -530,7 +719,15 @@
   "checked": "",
   "status": "needs_check",
   "timely": false,
-  "origin": "https://www.incometaxindia.gov.in/"
+  "origin": "https://www.incometaxindia.gov.in/",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "compliance",
+    "costs"
+   ],
+   "angle": "Set aside and pay the year's advance tax by the March date to avoid interest."
+  }
  },
  {
   "id": "clinic-consult-500-math",
@@ -545,7 +742,15 @@
   "checked": "",
   "status": "needs_check",
   "timely": false,
-  "origin": "own idea (needs checked inputs)"
+  "origin": "own idea (needs checked inputs)",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "income",
+    "costs"
+   ],
+   "angle": "Work out the cost per patient before setting the consultation fee."
+  }
  },
  {
   "id": "gst-auto-cancellation-reg38",
@@ -568,7 +773,15 @@
   "checked": "2026-12-20",
   "status": "needs_check",
   "timely": true,
-  "origin": "https://www.careerindia.com/news/gst-auto-cancellation-rule-2026-close-business-registration-form-gst-reg-38-011-69297.html"
+  "origin": "https://www.careerindia.com/news/gst-auto-cancellation-rule-2026-close-business-registration-form-gst-reg-38-011-69297.html",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "compliance",
+    "costs"
+   ],
+   "angle": "If you close or stop the business, close the GST registration properly so filings and fees don't continue."
+  }
  },
  {
   "id": "gst-dec1-2026-changes",
@@ -591,7 +804,15 @@
   "checked": "2026-12-20",
   "status": "needs_check",
   "timely": true,
-  "origin": "https://www.bdo.in/en-gb/news/2026/new-gst-rules-from-dec-1-what-changes-for-refunds,-registration-and-businesses"
+  "origin": "https://www.bdo.in/en-gb/news/2026/new-gst-rules-from-dec-1-what-changes-for-refunds,-registration-and-businesses",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "compliance",
+    "costs"
+   ],
+   "angle": "Check whether the new refund or registration rules change what you file, once the exact rules are read."
+  }
  },
  {
   "id": "msme-payment-treds-2026",
@@ -613,7 +834,15 @@
   "checked": "2026-12-20",
   "status": "needs_check",
   "timely": false,
-  "origin": "https://themunim.com/blog/msme-new-rules-and-amendments/"
+  "origin": "https://themunim.com/blog/msme-new-rules-and-amendments/",
+  "relevance": {
+   "score": 5,
+   "areas": [
+    "income",
+    "compliance"
+   ],
+   "angle": "Use the payment-time rules or TReDS to get paid sooner by bigger buyers."
+  }
  },
  {
   "id": "gst-small-seller-nov-2026",
@@ -636,6 +865,14 @@
   "checked": "2026-12-20",
   "status": "needs_check",
   "timely": false,
-  "origin": "https://busy.in/business-updates/new-gst-rules-2026-changes-for-small-and-online-sellers-from-1-november/"
+  "origin": "https://busy.in/business-updates/new-gst-rules-2026-changes-for-small-and-online-sellers-from-1-november/",
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "compliance",
+    "customers"
+   ],
+   "angle": "Check whether selling online now needs a different registration or filing, once CBIC confirms it."
+  }
  }
 ]
