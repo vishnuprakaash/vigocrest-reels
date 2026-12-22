@@ -1,0 +1,39 @@
+name: Check and send 22 Dec reel (temporary)
+on:
+  push:
+    branches: [claude/project-thread-iampvz]
+    paths: [".github/workflows/tmp-send.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/download-artifact@v4
+        with:
+          name: reel-2026-12-22
+          path: work
+          run-id: 51091061620
+          github-token: ${{ github.token }}
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: whisper-base-en-small-v1 }
+      - name: Listen, stop if the style note is spoken
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+          ls -la work
+          ffprobe -v error -show_entries format=duration work/reel.mp4
+          python .tmp/listen.py work/voice.wav | tee heard.txt
+          if sed 's/@[0-9.]*//g' heard.txt | grep -iE 'storytell|friendly|mixing|narrat|english natural|in a .*voice'; then echo "style note leaked"; exit 1; fi
+      - name: Send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          cp specs/2026-12-22.json work/spec.json
+          for i in 1 2 3; do python pipeline/deliver.py work && exit 0; sleep 20; done; exit 1
