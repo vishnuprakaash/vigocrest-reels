@@ -8,8 +8,8 @@
   python pipeline/topics.py summary [--days 7]          the weekly Telegram summary text
 
 Files (all in topics/):
-  queue.json     topics waiting to be made (always 15+ with status "ready")
-  scouted.jsonl  every topic ever found, kept or dropped, with why
+  queue.json     topics waiting to be made (always 15+ with status "ready"), each with a 0-5 business relevance score
+  scouted.jsonl  every topic ever found, kept or dropped, with why and its relevance score
   used.jsonl     every topic turned into a reel (date, pillar, segment, language, link)
   sources/<id>.md  the two fact-check sources per topic and the claims each supports
   coverage.md    reels per segment and pillar, overdue segments flagged (generated)
@@ -32,6 +32,12 @@ WEEK = ["story", "tips", ("math", "giants"), "tips", "wwyd", "tips", "money"]  #
 SEGMENTS = {"shops": "Shops and retail", "fnb": "Food and beverage", "home": "Home businesses", "services": "Local services",
             "professionals": "Professionals", "freelancers": "Freelancers and solo", "makers": "Small manufacturers and traders"}
 MIN_READY, MAX_GAP_DAYS, STALE_DAYS = 15, 10, 30
+# Vishnu, 2026-12-22: every topic must matter to a small business, not just to a person. Each topic carries
+# relevance = {"score": 0-5, "areas": [...], "angle": "what the owner does differently in the business"}.
+# Rubric: pipeline/DAILY_TASK.md, "Relevance check". Below MIN_RELEVANCE it is dropped, or parked with status "reframe".
+RELEVANCE_AREAS = {"income": "Owner income", "costs": "Costs", "customers": "Customers", "compliance": "Compliance and legal", "growth": "Growth"}
+MIN_RELEVANCE = 3
+RELEVANCE_LOG_FROM = "2026-12-23"  # scouted.jsonl rows from this date on must carry the score
 
 
 def today_ist():
@@ -68,6 +74,28 @@ def plan_for(d):
     return p, lang
 
 
+def relevance_problem(t):
+    """Why this topic's relevance entry is missing or malformed, or None if it is well formed (whatever the score)."""
+    r = t.get("relevance")
+    if not isinstance(r, dict):
+        return "no relevance score"
+    score, areas = r.get("score"), r.get("areas")
+    if type(score) is not int or not 0 <= score <= 5:
+        return "relevance score must be a whole number 0-5"
+    if not isinstance(areas, list) or any(a not in RELEVANCE_AREAS for a in areas):
+        return f"relevance areas must be a list from {list(RELEVANCE_AREAS)}"
+    if score >= MIN_RELEVANCE and not areas:
+        return f"relevance {score} needs at least one area"
+    if not isinstance(r.get("angle"), str) or not r["angle"].strip():
+        return "relevance needs an angle (what the owner does differently, or why there isn't one)"
+    return None
+
+
+def usable(t):
+    """Relevant enough to be made: scored, at or above MIN_RELEVANCE, and not parked for a reframe."""
+    return relevance_problem(t) is None and t["relevance"]["score"] >= MIN_RELEVANCE and t.get("status") != "reframe"
+
+
 def segment_gaps(d, used):
     last = {}
     for u in used:
@@ -88,9 +116,9 @@ def cmd_today(a):
     rank = {s: i for i, (s, _) in enumerate(gaps)}
     week = [u for u in used if 0 < (d - dt.date.fromisoformat(u["date"])).days <= 6]
     week_segs = sorted({u.get("segment") for u in week})
-    ready = [t for t in q if t.get("status") == "ready"]
-    cands = [t for t in q if t.get("pillar") == pillar]
-    cands.sort(key=lambda t: (t.get("status") != "ready", min(rank.get(s, 99) for s in t.get("segments", ["?"]) or ["?"]), not t.get("timely"), t.get("added", "")))
+    ready = [t for t in q if t.get("status") == "ready" and usable(t)]
+    cands = [t for t in q if t.get("pillar") == pillar and usable(t)]
+    cands.sort(key=lambda t: (t.get("status") != "ready", min(rank.get(s, 99) for s in t.get("segments", ["?"]) or ["?"]), not t.get("timely"), -t["relevance"]["score"], t.get("added", "")))
     stale = [t["id"] for t in q if t.get("checked") and (d - dt.date.fromisoformat(t["checked"])).days > STALE_DAYS]
     out = {
         "date": d.isoformat(), "weekday": d.strftime("%A"), "pillar": pillar, "pillar_name": PILLARS[pillar], "language": lang,
@@ -100,7 +128,9 @@ def cmd_today(a):
         "queue_ready": len(ready), "queue_total": len(q), "need_to_scout": max(0, MIN_READY + 1 - len(ready)),
         "queue_by_pillar": dict(Counter(t.get("pillar") for t in ready)),
         "queue_by_segment": dict(Counter(s for t in ready for s in t.get("segments", []))),
-        "candidates": [{k: t.get(k) for k in ("id", "status", "segments", "hook", "timely", "checked")} for t in cands[:8]],
+        "candidates": [{k: t.get(k) for k in ("id", "status", "segments", "hook", "timely", "checked", "relevance")} for t in cands[:8]],
+        "needs_relevance_score": [t["id"] for t in q if relevance_problem(t)],
+        "parked_for_reframe": [{"id": t["id"], "pillar": t.get("pillar"), "relevance": t["relevance"]} for t in q if not relevance_problem(t) and not usable(t)],
         "recheck_stale_topics": stale if d.day == 1 or a.all_stale else stale[:2],
         "sunday_summary_day": d.weekday() == 6,
         "language_note": "Hinglish: lines are {voice, caption} objects" if lang == "hinglish" else "English: lines are strings with {display|spoken} markup",
@@ -131,26 +161,41 @@ def cmd_check(a):
             warns.append(f"{t.get('id')}: hook over 8 words")
         if t.get("status") == "ready" and len(t.get("sources", [])) < 2:
             errs.append(f"{t.get('id')}: status ready needs 2 independent sources")
+        rp = relevance_problem(t)
+        if rp:
+            errs.append(f"{t.get('id')}: {rp}")
+        elif t["relevance"]["score"] < MIN_RELEVANCE and t.get("status") != "reframe":
+            errs.append(f"{t.get('id')}: relevance {t['relevance']['score']} is below {MIN_RELEVANCE}; drop it or set status \"reframe\"")
+        elif t["relevance"]["score"] >= MIN_RELEVANCE and t.get("status") == "reframe":
+            warns.append(f"{t.get('id')}: relevance is now {t['relevance']['score']}; set status back to needs_check or ready")
         if not os.path.exists(os.path.join(T, "sources", f"{t.get('id')}.md")):
             warns.append(f"{t.get('id')}: no topics/sources/{t.get('id')}.md")
-    ready = [t for t in q if t.get("status") == "ready"]
-    if len(q) < MIN_READY:
-        errs.append(f"queue has {len(q)} topics; keep it at {MIN_READY}+")
+    for s in jsonl("scouted.jsonl"):
+        if s["date"] >= RELEVANCE_LOG_FROM:
+            rp = relevance_problem(s)
+            if rp:
+                errs.append(f"scouted.jsonl {s.get('id')}: {rp}")
+            elif s.get("decision") == "queued" and s["relevance"]["score"] < MIN_RELEVANCE:
+                errs.append(f"scouted.jsonl {s.get('id')}: queued with relevance {s['relevance']['score']}, below {MIN_RELEVANCE}")
+    good = [t for t in q if usable(t)]
+    ready = [t for t in good if t.get("status") == "ready"]
+    if len(good) < MIN_READY:
+        errs.append(f"queue has {len(good)} usable topics; keep it at {MIN_READY}+")
     if len(ready) < MIN_READY:
         warns.append(f"only {len(ready)} topics are fully checked (status ready); {MIN_READY}+ is the goal")
     for p in PILLARS:
-        n = sum(1 for t in q if t.get("pillar") == p)
+        n = sum(1 for t in good if t.get("pillar") == p)
         if n < 2:
             warns.append(f"pillar {p} has only {n} queued topics")
     for s in SEGMENTS:
-        n = sum(1 for t in q if s in t.get("segments", []))
+        n = sum(1 for t in good if s in t.get("segments", []))
         if n < 2:
             warns.append(f"segment {s} has only {n} queued topics")
     for w in warns:
         print("warning:", w)
     for e in errs:
         print("ERROR:", e)
-    print(f"queue: {len(q)} topics, {len(ready)} ready")
+    print(f"queue: {len(q)} topics, {len(good)} relevant enough to make, {len(ready)} ready")
     sys.exit(1 if errs else 0)
 
 
@@ -159,10 +204,14 @@ def cmd_use(a):
     t = next((x for x in q if x["id"] == a.id), None)
     if not t:
         sys.exit(f"{a.id} not in queue")
+    if not usable(t):
+        why = relevance_problem(t) or (f"relevance {t['relevance']['score']}/5, status {t.get('status')}")
+        sys.exit(f"{a.id} can't be made: {why}. Needs {MIN_RELEVANCE}+ and not parked; reframe and re-score it, or pick another topic.")
     q = [x for x in q if x["id"] != a.id]
     save_queue(q)
     append_jsonl("used.jsonl", {"date": a.date, "id": a.id, "pillar": t["pillar"], "segment": a.segment, "segments": t.get("segments", []),
-                                "language": a.language, "title": a.title, "spec": a.spec, "post_url": ""})
+                                "language": a.language, "title": a.title, "spec": a.spec, "post_url": "",
+                                "relevance": t["relevance"]})
     cmd_coverage(a)
     print(f"used {a.id}; queue now {len(q)}")
 
@@ -210,9 +259,10 @@ def cmd_summary(a):
     behind = [SEGMENTS[s] for s, g in gaps if g >= 7]
     segs = sorted({SEGMENTS.get(u.get("segment"), u.get("segment")) for u in used})
     kept = sum(1 for s in sc if s.get("decision") == "queued")
+    low = sum(1 for s in sc if s.get("decision") == "dropped" and not relevance_problem(s) and s["relevance"]["score"] < MIN_RELEVANCE)
     txt = [f"📊 Vigocrest weekly summary ({since + dt.timedelta(days=1):%d %b} to {d:%d %b})", "",
            f"Reels made: {len(used)}" + (f" ({', '.join(u['pillar'] for u in used)})" if used else ""),
-           f"Topics scouted: {len(sc)} ({kept} queued, {len(sc) - kept} dropped)",
+           f"Topics scouted: {len(sc)} ({kept} queued, {len(sc) - kept} dropped" + (f", {low} of them not relevant enough to a business" if low else "") + ")",
            f"Queue now: {len(q)} topics, {sum(1 for t in q if t.get('status') == 'ready')} fully checked",
            f"Segments covered this week: {len(segs)} of 7" + (f": {', '.join(segs)}" if segs else ""),
            "Falling behind: " + (", ".join(behind) if behind else "none")]
