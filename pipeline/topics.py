@@ -22,8 +22,8 @@ T = os.path.join(ROOT, "topics")
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
 EPOCH = dt.date(2026, 12, 14)  # Monday (week anchor)
-# Vishnu, 2026-12-15: about 5 Hinglish and 2 English reels a week. English on Wednesday and Saturday.
-ENGLISH_DAYS = {2, 5}  # Monday = 0
+# Vishnu, 2026-12-23: every reel is 100% Hinglish, cover included. Add weekdays here (Monday = 0) only if he asks for English.
+ENGLISH_DAYS = set()
 PILLARS = {"story": "Real business story", "money": "Money mistake or success habit", "math": "The ₹10 business math",
            "tips": "Business tips and tricks", "wwyd": "What would you do?", "giants": "How giants fell"}
 # Vishnu, 2026-12-20: business tips three times a week (Tue, Thu, Sat). ₹10 math and How giants fell share Wednesday,

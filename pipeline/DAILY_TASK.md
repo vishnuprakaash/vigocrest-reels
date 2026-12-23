@@ -11,7 +11,7 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
 0. **Already done?** If `specs/<date>.json` already exists on `main`, stop and push nothing.
 
 1. **Today's plan.** Run `python pipeline/topics.py today`. It gives the pillar (fixed by weekday), the language
-   (Hinglish 5 days a week; English on Wednesday and Saturday), segments ordered by how long they've waited, the queue state and candidate topics.
+   (always Hinglish, every day), segments ordered by how long they've waited, the queue state and candidate topics.
    Weekly rotation (since 2026-12-24): Mon story, Tue tips, Wed ₹10 math and How giants fell on alternate weeks,
    Thu tips, Fri What would you do?, Sat tips, Sun money mistake/habit. Tips reels (dream-selling, pricing, customer
    psychology, small growth tricks) are still told through one real example, never a bare list. Segments: shops, fnb (restaurants, cafes, cloud kitchens, street food, caterers),
@@ -64,13 +64,14 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
    - 12-18 lines, 170-220 words, 65-85 s. Flow first: never cut a connecting step just to save seconds.
    - Speak to the chosen segment: name their world (a kirana, a cloud kitchen, a CA's office, a home baker) in the
      why and the lesson, and set the diorama/character there.
-   - Hinglish days: lines are `{voice, caption}` objects (Hindi in Devanagari for the voice, Roman Hinglish captions).
+   - **100% Hinglish** (Vishnu, 2026-12-23): voice, captions, on-screen text, cover and Instagram caption. No English reels.
+     Lines are `{voice, caption}` objects (Hindi in Devanagari for the voice, Roman Hinglish captions).
      Names always go to the voice in native script (Devanagari for Indian names), never guessed spellings.
    - Recurring characters (Ramesh, Priya) are allowed when they fit, not required.
    - 8-12 scenes, at least 4 different kinds, never the same kind twice in a row, each kind at most 3 times, and
      the picture always shows what the line is saying at that moment (no number before it's spoken).
-   - Cover: 3-5 words, honest, alternate cream/forest with yesterday's cover.
-   - Caption 2-4 short sentences + a question or save/share nudge; 6-8 hashtags (#smallbusiness #vigocrest + topic tags);
+   - Cover: 3-5 words in Roman-script Hinglish (title and tag), honest, alternate cream/forest with yesterday's cover.
+   - Caption in Roman-script Hinglish, 2-4 short sentences + a question or save/share nudge; 6-8 hashtags (#smallbusiness #vigocrest + topic tags);
      no link (the site isn't promoted yet).
 
 6. **Check it yourself before pushing.**
@@ -81,7 +82,7 @@ well-researched spec plus the topic logs. Use today's date in India (Asia/Kolkat
    - Read the script aloud in order: does each line follow from the last? Is every name in native script for the voice?
      Would a busy <segment> owner understand it on first hearing?
 
-7. **Ship it.** Run `python pipeline/topics.py use <id> --date <date> --segment <segment> --language <en|hinglish>
+7. **Ship it.** Run `python pipeline/topics.py use <id> --date <date> --segment <segment> --language hinglish
    --title "<title>" --spec specs/<date>.json` (moves it from the queue to used.jsonl and rebuilds coverage.md).
    Then `python pipeline/topics.py check` must pass. Commit `specs/<date>.json` and everything under `topics/` with the
    message `Reel <date>: <title>` and push to `main`. Never commit `out/`.

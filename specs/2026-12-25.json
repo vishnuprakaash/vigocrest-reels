@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "title": "Half his patients free, and it still runs: Aravind's fee rule",
+  "title": "Aadhe mareez muft, phir bhi chalta hai: Aravind ka fees rule",
   "topic_id": "aravind-cross-subsidy",
   "pillar": "wwyd",
   "segment": "professionals",
@@ -73,8 +73,8 @@
       "from_line": 0,
       "kind": "object",
       "item": "doctor",
-      "label": "50% FREE",
-      "sub": "still running",
+      "label": "50% MUFT",
+      "sub": "phir bhi chalu",
       "action": "slam"
     },
     {
@@ -102,7 +102,7 @@
       "kind": "diorama",
       "setting": "clinic",
       "time": "day",
-      "sign": "11 BEDS",
+      "sign": "11 BISTAR",
       "characters": [
         {
           "who": {
@@ -123,7 +123,7 @@
           "type": "calendar",
           "x": 75,
           "label": "1976",
-          "sub": "year",
+          "sub": "saal",
           "at": "1976"
         }
       ]
@@ -132,7 +132,7 @@
       "from_line": 3,
       "kind": "object",
       "item": "question",
-      "label": "WHO PAYS?",
+      "label": "KHARCHA KISKA?",
       "action": "slam"
     },
     {
@@ -140,7 +140,7 @@
       "kind": "money",
       "boxes": [
         {
-          "label": "Full-fee patient",
+          "label": "Poori fees",
           "icon": "person"
         },
         {
@@ -148,9 +148,9 @@
           "icon": "bank"
         },
         {
-          "label": "Free patient",
+          "label": "Muft mareez",
           "icon": "person",
-          "value": "Free care",
+          "value": "Muft ilaaj",
           "value_at": "baaki",
           "tone": "gain"
         }
@@ -162,7 +162,7 @@
           "at": "poori",
           "item": "note",
           "count": 5,
-          "label": "FULL FEE",
+          "label": "POORI FEES",
           "tone": "gain"
         },
         {
@@ -171,7 +171,7 @@
           "at": "baaki",
           "item": "coin",
           "count": 4,
-          "label": "FUNDS CARE",
+          "label": "ILAAJ",
           "tone": "gain"
         }
       ]
@@ -183,54 +183,54 @@
       "to": 50,
       "prefix": "",
       "suffix": "%",
-      "label": "free or low-cost",
+      "label": "muft ya kam daam",
       "at": "aadhe",
       "duration": 1.4,
       "tone": "neutral",
       "icon": "heart",
-      "icon_label": "CARE"
+      "icon_label": "ILAAJ"
     },
     {
       "from_line": 6,
       "kind": "split",
       "mode": "vs",
       "left": {
-        "label": "Free or subsidised",
+        "label": "Muft ya kam fees",
         "icon": "heart",
-        "value": "Same quality"
+        "value": "Wahi quality"
       },
       "right": {
-        "label": "Full fee",
+        "label": "Poori fees",
         "icon": "rupee",
-        "value": "Same quality"
+        "value": "Wahi quality"
       }
     },
     {
       "from_line": 7,
       "kind": "object",
       "item": "chart_down",
-      "label": "COST / OPERATION",
-      "sub": "more patients",
+      "label": "HAR OPERATION",
+      "sub": "kharcha kam",
       "action": "zoom"
     },
     {
       "from_line": 8,
       "kind": "split",
       "mode": "choice",
-      "question": "What would you do?",
+      "question": "Aap kya karenge?",
       "question_at": "karenge",
       "left": {
-        "label": "Same fee for all",
+        "label": "Sabse ek fees",
         "icon": "price_tag"
       },
       "right": {
-        "label": "Full-fee patients fund the rest",
+        "label": "Kam fees",
         "icon": "heart"
       },
       "reveal": {
         "side": "right",
         "at": "doosra",
-        "text": "Aravind's way"
+        "text": "Aravind ka raasta"
       }
     },
     {
@@ -249,7 +249,7 @@
         {
           "type": "calendar",
           "label": "1",
-          "sub": "slot a week",
+          "sub": "slot har hafte",
           "at": "slot"
         }
       ]
@@ -279,25 +279,25 @@
         {
           "type": "cashbox",
           "x": 72,
-          "label": "COSTS FIRST",
+          "label": "PEHLE KHARCHA",
           "at": "kharcha"
         }
       ]
     }
   ],
   "cover": {
-    "title": "Half free, still standing",
-    "key": "standing",
+    "title": "Aadhe mareez muft, kaise?",
+    "key": "muft",
     "key_color": "leaf",
     "item": "doctor",
-    "item_label": "50% FREE",
+    "item_label": "50% MUFT",
     "who": null,
     "expression": "thinking",
     "stamp": null,
     "bg": "cream",
-    "tag": "WHAT WOULD YOU DO?"
+    "tag": "AAP KYA KARENGE?"
   },
-  "caption": "Aravind Eye Hospital began in 1976 with 11 beds. About half its patients get free or heavily subsidised care, paying patients cover the cost, quality stays the same for everyone, and it sustains itself through volume. A small clinic, CA or law office can't copy the scale, but it can set one fixed reduced-fee slot a week once its costs are covered. Dr Meera is an example, not a real case. What would you do: one fee for all, or fund some patients from others? Save this and send it to a doctor friend.",
+  "caption": "Aravind Eye Hospital 1976 mein 11 bistar se shuru hua. Kareeb aadhe mareezon ka ilaaj muft ya bahut kam daam par hota hai, kharcha poori fees dene wale mareezon se nikalta hai, aur quality sabke liye ek jaisi. Chhota clinic, CA ya vakeel itna bada nahi kar sakta, par apna kharcha nikalne ke baad hafte mein ek kam-fees slot rakh sakta hai. Dr Meera ek example hain, asli case nahi. Aap kya karenge: sabse ek fees, ya kuch mareezon ko kam fees mein dekhenge? Save karo aur ek doctor dost ko bhejo.",
   "hashtags": [
     "#smallbusiness",
     "#vigocrest",
