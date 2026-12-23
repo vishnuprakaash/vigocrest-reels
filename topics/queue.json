@@ -58,36 +58,6 @@
   }
  },
  {
-  "id": "flipkart-cod",
-  "pillar": "tips",
-  "segments": [
-   "shops",
-   "freelancers"
-  ],
-  "hook": "Remove the one fear that stops buyers",
-  "story": "Flipkart let people pay cash on delivery; it quickly became a large share of sales. Lesson: find the fear that stops the first purchase and remove it.",
-  "sources": [
-   {
-    "title": "Business Standard: Flipkart cash on delivery",
-    "url": "https://www.business-standard.com/article/management/cash-on-delivery-110071900074_1.html",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc",
-  "relevance": {
-   "score": 5,
-   "areas": [
-    "customers",
-    "income"
-   ],
-   "angle": "Find the one fear that stops a first-time buyer and remove it with a trial, a return or pay-on-delivery."
-  }
- },
- {
   "id": "zomato-scanned-menus",
   "pillar": "tips",
   "segments": [
