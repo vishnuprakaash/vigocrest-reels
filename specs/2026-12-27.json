@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "title": "UPI now charges some shops 0.4% above ₹2,000: check your category",
+  "title": "UPI par ₹2,000 se upar ab 0.4% katta hai: apni category dekho",
   "topic_id": "upi-mdr-above-2000",
   "pillar": "money",
   "segment": "shops",
@@ -98,7 +98,7 @@
       "kind": "headline",
       "paper": "THE MARKET DAILY",
       "date": "15 OCTOBER 2026",
-      "text": "UPI rules change for merchants",
+      "text": "Dukaandaaron ke liye UPI ka niyam badla",
       "icon": "phone",
       "tone": "loss"
     },
@@ -118,7 +118,7 @@
       "props": [
         {
           "type": "phone",
-          "label": "₹2L/month",
+          "label": "₹2L/mahina",
           "at": "UPI"
         }
       ]
@@ -128,7 +128,7 @@
       "kind": "money",
       "boxes": [
         {
-          "label": "Customer",
+          "label": "Grahak",
           "icon": "person"
         },
         {
@@ -139,7 +139,7 @@
           "tone": "loss"
         },
         {
-          "label": "UPI fee",
+          "label": "UPI charge",
           "icon": "bank"
         }
       ],
@@ -169,7 +169,7 @@
       "kind": "object",
       "item": "price_tag",
       "label": "0.4%",
-      "sub": "above ₹2,000",
+      "sub": "₹2,000 se upar",
       "action": "slam"
     },
     {
@@ -177,12 +177,12 @@
       "kind": "split",
       "mode": "vs",
       "left": {
-        "label": "Up to ₹2,000",
+        "label": "₹2,000 tak",
         "icon": "check",
-        "value": "No charge"
+        "value": "Kuch nahi"
       },
       "right": {
-        "label": "Above ₹2,000",
+        "label": "₹2,000 se upar",
         "icon": "warning",
         "value": "0.4%"
       }
@@ -208,7 +208,7 @@
         {
           "label": "₹75,000+",
           "value": 300,
-          "display": "₹300 max",
+          "display": "max ₹300",
           "tone": "loss",
           "at": "₹75,000"
         }
@@ -220,7 +220,7 @@
       "kind": "diorama",
       "setting": "shop",
       "time": "day",
-      "sign": "SMALL SHOP",
+      "sign": "CHHOTI DUKAAN",
       "characters": [
         {
           "who": {
@@ -241,7 +241,7 @@
         {
           "type": "signboard",
           "x": 72,
-          "label": "UP TO ₹1L",
+          "label": "₹1L TAK",
           "at": "QR"
         }
       ]
@@ -251,22 +251,22 @@
       "kind": "timeline",
       "events": [
         {
-          "year": "Month 1",
-          "label": "Above ₹1L",
+          "year": "Mahina 1",
+          "label": "₹1L se upar",
           "icon": "calendar",
           "at": "lagaatar",
           "tone": "up"
         },
         {
-          "year": "Month 2",
-          "label": "Above ₹1L",
+          "year": "Mahina 2",
+          "label": "₹1L se upar",
           "icon": "calendar",
           "at": "3",
           "tone": "up"
         },
         {
-          "year": "Month 3",
-          "label": "New category",
+          "year": "Mahina 3",
+          "label": "Nayi category",
           "icon": "warning",
           "at": "doosri",
           "tone": "down"
@@ -286,7 +286,7 @@
       },
       "expression": "worried",
       "gesture": "shrug",
-      "bubble": "No extra charge on bill",
+      "bubble": "Alag charge nahi!",
       "bubble_at": "Aur"
     },
     {
@@ -338,7 +338,7 @@
     }
   ],
   "cover": {
-    "title": "UPI now charges 0.4%",
+    "title": "UPI par ab 0.4% katega",
     "key": "0.4%",
     "key_color": "red",
     "item": "phone",
@@ -347,9 +347,9 @@
     "expression": "worried",
     "stamp": null,
     "bg": "cream",
-    "tag": "MONEY MISTAKE"
+    "tag": "PAISE KI GALTI"
   },
-  "caption": "Since 15 October 2026, UPI payments to merchants above ₹2,000 carry a 0.4% merchant fee, capped at ₹300 per payment, but small merchants receiving up to ₹1 lakh a month through UPI QR codes are exempt. Customers can't be charged for it. Imran is an example, not a real case. Do you know which category your account is in? Save this and send it to a shopkeeper friend.",
+  "caption": "15 October 2026 se, ₹2,000 se upar ke UPI payment par merchant ko 0.4% dena padta hai, ek payment par zyada se zyada ₹300. Par jo chhote dukaandaar QR se mahine mein ₹1 lakh tak lete hain, un par ye charge nahi lagta. Grahak se ye charge nahi le sakte. Imran ek example hai, asli case nahi. Aapko pata hai aapka account kis category mein hai? Save karo aur ek dukaandaar dost ko bhejo.",
   "hashtags": [
     "#smallbusiness",
     "#vigocrest",

@@ -31,10 +31,10 @@ Reels made: **15**. Queue: **28** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
-| 2026-12-27 | money | shops | hinglish | UPI now charges some shops 0.4% above ₹2,000: check your category |  |
-| 2026-12-26 | tips | home | en | From a backyard to McDonald's buns: the Cremica story |  |
-| 2026-12-25 | wwyd | professionals | hinglish | Half his patients free, and it still runs: Aravind's fee rule |  |
-| 2026-12-24 | tips | freelancers | hinglish | Flipkart removed one fear: the cash on delivery tip for freelancers |  |
+| 2026-12-27 | money | shops | hinglish | UPI par ₹2,000 se upar ab 0.4% katta hai: apni category dekho |  |
+| 2026-12-26 | tips | home | hinglish | Ghar ke aangan se McDonald's ke buns tak: Cremica ki kahani |  |
+| 2026-12-25 | wwyd | professionals | hinglish | Aadhe mareez muft, phir bhi chalta hai: Aravind ka fees rule |  |
+| 2026-12-24 | tips | freelancers | hinglish | Flipkart ne ek dar hataya: freelancers ke liye COD wali tip |  |
 | 2026-12-20 | story | services | hinglish | 2 lakh lunches a day, no app: the dabbawala system |  |
 | 2026-12-23 | math | makers | en | A ₹10 packet and the ₹1.50 gas bill |  |
 | 2026-12-22 | money | services | hinglish | ₹20 a year for a ₹2 lakh accident cover: PMSBY |  |

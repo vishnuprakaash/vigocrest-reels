@@ -8,17 +8,17 @@ by `studio/` (Remotion) from this file, so the spec decides what the viewer sees
 ```json
 {
   "date": "2026-12-14",
-  "title": "He sold detergent at one-third the price",
+  "title": "₹3 ke packet ne bade brands ko hila diya",
   "topic_id": "nirma-3-rupees",
   "pillar": "story",              // story | money | math | tips | wwyd | giants
   "segment": "makers",            // the ONE segment this reel is told for (shops | fnb | home | services | professionals | freelancers | makers)
   "segments": ["makers", "shops"],// every segment it speaks to
-  "language": "en",               // en | hinglish  (from `topics.py today`)
+  "language": "hinglish",         // always hinglish (Vishnu, 2026-12-23)
   "music": "docu-pluck",          // optional: docu-pluck | lofi-warm | soft-pad | cinematic-min
   "lines": [ ... ],
   "scenes": [ ... ],
   "cover": { ... },
-  "caption": "Instagram caption, 2-4 short sentences, ends with a question or a nudge to save/share.",
+  "caption": "Instagram caption in Roman-script Hinglish, 2-4 short sentences, ends with a question or a nudge to save/share.",
   "hashtags": ["#smallbusiness", "#businessstory", "#vigocrest", "..."],
   "sources": [{"title": "Publisher: headline", "url": "https://...", "claims": "what this source confirms"}],
   "_fact_check_notes": "One paragraph: which claims each source confirmed, what was softened, topic scores."
@@ -29,7 +29,7 @@ by `studio/` (Remotion) from this file, so the spec decides what the viewer sees
 
 12-18 lines, 170-220 spoken words, so the reel runs 65-85 s. Line 0 is the hook (8 words max).
 
-**English days**: each line is a string. Anything that must be *shown* one way and *said* another uses
+**Old English format** (kept only so old specs still render; don't write new ones): each line is a string. Anything that must be *shown* one way and *said* another uses
 `{display|spoken}`:
 - numbers and money: `{₹3|three rupees}`, `{1969|nineteen sixty-nine}`, `{₹2,50,000|two lakh fifty thousand rupees}`, `{30%|thirty percent}`
 - names and Hindi words, spoken in their native script, never guessed phonetic spellings:
@@ -37,14 +37,17 @@ by `studio/` (Remotion) from this file, so the spec decides what the viewer sees
 - English brand names that any Indian says correctly can stay plain (Flipkart, Zomato, Nokia).
 No digits outside braces (the checker warns).
 
-**Hinglish days**: each line is an object:
+**Every reel is 100% Hinglish, cover included** (Vishnu, 2026-12-23). Each line is an object:
 ```json
 {"voice": "ये हैं रमेश। Catering का छोटा business है।", "caption": "Ye hain Ramesh. Catering ka chhota business hai."}
 ```
 - `voice`: Hindi words in Devanagari, English words in English (that's how people actually mix them), numbers
   written as words in Devanagari or English (`दो लाख`, `two lakh`), names in Devanagari.
 - `caption`: the same sentence in Roman-script Hinglish, with numbers as digits (`₹2 lakh`, `₹2,50,000`).
-- On-screen labels, scene text, cover and Instagram caption stay in English (the caption can add one Hinglish line).
+- On-screen labels, scene text, speech bubbles, the cover (title, tag, stamp) and the Instagram caption are in
+  Roman-script Hinglish too: "Kharcha kaun uthaye?", not "Who pays?". Everyday English words people really say in
+  Hinglish (client, order, recipe, sample, free), brand names and place names stay as they are. Never a full
+  English sentence or phrase on screen, and never Devanagari on screen.
 
 ## Scenes
 
@@ -59,7 +62,7 @@ Common fields for every scene:
   `title_color`: `leaf` | `red`. Use it only when the picture needs a label; most scenes need none.
 - `stamp`: a red rubber stamp across the picture ("PENALTY", "BANKRUPT", "FREE"), `stamp_at`: the word it lands on.
 - Anything with `at` appears when that word is spoken: give the first word of the phrase, as it appears in the
-  caption (English display text, or the Roman caption on Hinglish days).
+  caption (the Roman-script one).
 
 Only one text element besides captions may be on screen: if a scene has a `title`, keep labels inside the picture
 short (a price tag, a sign). Never put a sentence on screen; the captions already carry the words.
@@ -112,9 +115,9 @@ Agra, Goa, Varanasi, Amritsar, Udaipur, Coimbatore, Madurai ...). Others need `"
 
 **split**: two sides. `mode`: `vs`, `then_now`, or `choice` (the "What would you do?" pause: a gold question chip and a
 countdown ring until `reveal.at`, then the chosen side gets a tick).
-`{"kind": "split", "mode": "choice", "question": "What would you do?", "question_at": "would",
-  "left": {"label": "Sell for $1M", "icon": "rupee", "value": "$1 million"}, "right": {"label": "Keep going", "icon": "chart_up"},
-  "reveal": {"side": "right", "at": "stayed", "text": "They stayed"}}`
+`{"kind": "split", "mode": "choice", "question": "Aap kya karenge?", "question_at": "karenge",
+  "left": {"label": "Bech do", "icon": "rupee", "value": "$1 million"}, "right": {"label": "Chalate raho", "icon": "chart_up"},
+  "reveal": {"side": "right", "at": "ruke", "text": "Woh ruke"}}`
 A side can show a person instead of an icon: `"who": "ramesh", "expression": "worried"`.
 
 **headline**: a newspaper spinning in, for real news moments (crises, collapses, rule changes).
@@ -135,12 +138,12 @@ Real brands: show a generic look-alike object (a plain packet labelled "DETERGEN
 ## Cover
 
 ```json
-"cover": {"title": "₹3 beat the giants", "key": "beat", "key_color": "leaf|red", "item": "packet", "item_label": "₹3/kg",
-          "who": null, "expression": "shocked", "stamp": null, "bg": "cream|forest", "tag": "STORY"}
+"cover": {"title": "₹3 ne giants ko haraya", "key": "haraya", "key_color": "leaf|red", "item": "packet", "item_label": "₹3/kg",
+          "who": null, "expression": "shocked", "stamp": null, "bg": "cream|forest", "tag": "KAHANI"}
 ```
-3-5 words, one key word coloured. Either `item` (a Thing) or `who` (a character's face). Alternate `bg` day to day
-(check yesterday's spec) so the grid reads as a checkerboard. Tags: STORY, MONEY MISTAKE, ₹10 MATH, BUSINESS TIP,
-WHAT WOULD YOU DO?, HOW GIANTS FELL. Click-worthy but honest: the reel must pay off the cover's promise.
+3-5 words in Roman-script Hinglish, one key word coloured. Either `item` (a Thing) or `who` (a character's face). Alternate `bg` day to day
+(check yesterday's spec) so the grid reads as a checkerboard. Tags: KAHANI, PAISE KI GALTI, ₹10 KA HISAAB, BUSINESS TIP,
+AAP KYA KARENGE?, GIANTS KAISE GIRE. Click-worthy but honest: the reel must pay off the cover's promise.
 
 ## Checks
 

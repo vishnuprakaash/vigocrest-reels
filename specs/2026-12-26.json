@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "title": "From a backyard to McDonald's buns: the Cremica story",
+  "title": "Ghar ke aangan se McDonald's ke buns tak: Cremica ki kahani",
   "topic_id": "bector-cremica-backyard",
   "pillar": "tips",
   "segment": "home",
@@ -9,32 +9,80 @@
     "makers",
     "fnb"
   ],
-  "language": "en",
+  "language": "hinglish",
   "music": "docu-pluck",
   "lines": [
-    "From her backyard to McDonald's buns.",
-    "If you run a business from home, you may think big buyers only want big companies.",
-    "Here is a story that says otherwise.",
-    "{Rajni Bector|रजनी बेक्टर} lived in {Ludhiana|लुधियाना}, Punjab. She began at home, making ice cream in her backyard.",
-    "People liked it, orders came in, and she added bakery items.",
-    "In the {1980s|nineteen eighties}, she gave her products a brand name, Cremica.",
-    "Then, in the {mid-1990s|mid nineteen nineties}, McDonald's chose her to make its burger buns.",
-    "A home baker, supplying one of the world's biggest burger chains.",
-    "A burger chain needs every bun to be the same, every single day.",
-    "That is what turns a home kitchen into a business: not size, but sameness.",
-    "So pick one product you already sell well. Write the recipe down, weigh every ingredient, and fix a price per piece.",
-    "Cost it once: ingredients, gas and packing. Then you can quote any order in a minute.",
-    "Next, find one local buyer who orders in bulk: a cafe, an office canteen, a shop or a wedding planner.",
-    "Offer a small sample batch at a clear price. Ask for a repeat order, not a one-time favour.",
-    "A bigger order only helps if your small orders already come out the same every time.",
-    "This week, write down your best seller's recipe, with weights. That is step one."
+    {
+      "voice": "घर के आँगन से McDonald's के buns तक।",
+      "caption": "Ghar ke aangan se McDonald's ke buns tak."
+    },
+    {
+      "voice": "अगर आप घर से business चलाते हैं, तो लगता होगा कि बड़े buyers सिर्फ़ बड़ी companies से माल लेते हैं।",
+      "caption": "Agar aap ghar se business chalate hain, toh lagta hoga ki bade buyers sirf badi companies se maal lete hain."
+    },
+    {
+      "voice": "पर ये कहानी कुछ और कहती है।",
+      "caption": "Par ye kahani kuch aur kehti hai."
+    },
+    {
+      "voice": "रजनी बेक्टर लुधियाना, पंजाब में रहती थीं। उन्होंने घर के आँगन में ice cream बनाने से शुरुआत की।",
+      "caption": "Rajni Bector Ludhiana, Punjab mein rehti thin. Unhone ghar ke aangan mein ice cream banane se shuruaat ki."
+    },
+    {
+      "voice": "लोगों को पसंद आई, orders आने लगे, और उन्होंने bakery का सामान भी जोड़ लिया।",
+      "caption": "Logon ko pasand aayi, orders aane lage, aur unhone bakery ka saaman bhi jod liya."
+    },
+    {
+      "voice": "उन्नीस सौ अस्सी के दशक में उन्होंने अपने products को एक नाम दिया, क्रेमिका।",
+      "caption": "1980s mein unhone apne products ko ek naam diya, Cremica."
+    },
+    {
+      "voice": "फिर उन्नीस सौ नब्बे के दशक के बीच में, McDonald's ने burger buns बनाने के लिए उन्हें चुना।",
+      "caption": "Phir 1990s ke beech mein, McDonald's ne burger buns banane ke liye unhe chuna."
+    },
+    {
+      "voice": "घर से शुरू हुआ काम, और customer दुनिया की सबसे बड़ी burger chains में से एक।",
+      "caption": "Ghar se shuru hua kaam, aur customer duniya ki sabse badi burger chains mein se ek."
+    },
+    {
+      "voice": "Burger chain को हर bun एक जैसा चाहिए, हर दिन।",
+      "caption": "Burger chain ko har bun ek jaisa chahiye, har din."
+    },
+    {
+      "voice": "यही बात घर की kitchen को business बनाती है: size नहीं, हर बार एक जैसा माल।",
+      "caption": "Yahi baat ghar ki kitchen ko business banati hai: size nahi, har baar ek jaisa maal."
+    },
+    {
+      "voice": "तो अपना एक product चुनिए जो अच्छा बिकता है। उसकी recipe लिखिए, हर चीज़ तौलिए, और दाम तय कीजिए।",
+      "caption": "Toh apna ek product chuniye jo achcha bikta hai. Uski recipe likhiye, har cheez tauliye, aur daam tay kijiye."
+    },
+    {
+      "voice": "खर्चा एक बार जोड़ लीजिए: सामान, gas, packing। फिर हर order का दाम एक minute में बता पाएँगे।",
+      "caption": "Kharcha ek baar jod lijiye: saaman, gas, packing. Phir har order ka daam ek minute mein bata paayenge."
+    },
+    {
+      "voice": "अब पास का एक buyer ढूँढिए जो थोक में लेता हो: cafe, office canteen या दुकान।",
+      "caption": "Ab paas ka ek buyer dhoondhiye jo thok mein leta ho: cafe, office canteen ya dukaan."
+    },
+    {
+      "voice": "उसे एक छोटा sample दीजिए, और बार बार का order माँगिए, एक बार का एहसान नहीं।",
+      "caption": "Use ek chhota sample dijiye, aur baar baar ka order maangiye, ek baar ka ehsaan nahi."
+    },
+    {
+      "voice": "बड़ा order तभी फ़ायदा देगा, जब छोटे orders हर बार एक जैसे निकलें।",
+      "caption": "Bada order tabhi fayda dega, jab chhote orders har baar ek jaise niklein."
+    },
+    {
+      "voice": "इस हफ़्ते अपने best seller की recipe लिखिए, वज़न के साथ। यही पहला कदम है।",
+      "caption": "Is hafte apne best seller ki recipe likhiye, wazan ke saath. Yahi pehla kadam hai."
+    }
   ],
   "scenes": [
     {
       "from_line": 0,
       "kind": "object",
       "item": "house",
-      "label": "BACKYARD",
+      "label": "AANGAN",
       "action": "slam",
       "extra": [
         {
@@ -56,8 +104,8 @@
       },
       "expression": "worried",
       "gesture": "shrug",
-      "bubble": "Only big firms?",
-      "bubble_at": "big"
+      "bubble": "Sirf badi company?",
+      "bubble_at": "bade"
     },
     {
       "from_line": 3,
@@ -65,7 +113,7 @@
       "pins": [
         {
           "name": "Ludhiana",
-          "label": "Backyard ice cream",
+          "label": "Ghar ki ice cream",
           "at": "Ludhiana"
         }
       ],
@@ -77,7 +125,7 @@
       "kind": "diorama",
       "setting": "kitchen",
       "time": "day",
-      "sign": "BACKYARD BAKERY",
+      "sign": "GHAR KI BAKERY",
       "characters": [
         {
           "who": {
@@ -90,7 +138,7 @@
           "x": 38,
           "expression": "happy",
           "gesture": "wave",
-          "at": "People"
+          "at": "Logon"
         }
       ],
       "props": [
@@ -117,7 +165,7 @@
           "year": "1980s",
           "label": "Cremica brand",
           "icon": "signboard",
-          "at": "Then",
+          "at": "Phir",
           "tone": "up"
         },
         {
@@ -134,7 +182,7 @@
       "kind": "split",
       "mode": "then_now",
       "left": {
-        "label": "Backyard",
+        "label": "Aangan",
         "icon": "house"
       },
       "right": {
@@ -148,25 +196,25 @@
       "type": "bar",
       "items": [
         {
-          "label": "Mon",
+          "label": "Som",
           "value": 10,
           "display": "Same",
           "tone": "gain"
         },
         {
-          "label": "Tue",
+          "label": "Mangal",
           "value": 10,
           "display": "Same",
           "tone": "gain"
         },
         {
-          "label": "Wed",
+          "label": "Budh",
           "value": 10,
           "display": "Same",
           "tone": "gain"
         },
         {
-          "label": "Thu",
+          "label": "Guru",
           "value": 10,
           "display": "Same",
           "tone": "gain"
@@ -179,7 +227,7 @@
       "kind": "object",
       "item": "ledger",
       "label": "RECIPE",
-      "sub": "in grams",
+      "sub": "gram mein",
       "action": "slam"
     },
     {
@@ -187,22 +235,22 @@
       "kind": "diorama",
       "setting": "kitchen",
       "time": "day",
-      "sign": "COST IT ONCE",
+      "sign": "KHARCHA JODO",
       "characters": [
         {
           "who": "priya",
           "x": 36,
           "expression": "thinking",
           "gesture": "chin",
-          "at": "Cost"
+          "at": "Kharcha"
         }
       ],
       "props": [
         {
           "type": "sack",
           "x": 62,
-          "label": "FLOUR",
-          "at": "ingredients"
+          "label": "MAIDA",
+          "at": "saaman"
         },
         {
           "type": "lpg",
@@ -217,14 +265,14 @@
       "kind": "split",
       "mode": "vs",
       "left": {
-        "label": "One-time favour",
+        "label": "Ek baar ka ehsaan",
         "icon": "cross",
-        "value": "Skip"
+        "value": "Nahi"
       },
       "right": {
-        "label": "Repeat order",
+        "label": "Baar baar order",
         "icon": "check",
-        "value": "Aim here"
+        "value": "Ye maango"
       }
     },
     {
@@ -249,7 +297,7 @@
     }
   ],
   "cover": {
-    "title": "Backyard to burger buns",
+    "title": "Aangan se burger buns tak",
     "key": "buns",
     "key_color": "leaf",
     "item": "packet",
@@ -260,7 +308,7 @@
     "bg": "forest",
     "tag": "BUSINESS TIP"
   },
-  "caption": "Rajni Bector began by making ice cream at home in Ludhiana, grew into bakery products under the Cremica name, and by the mid-1990s was supplying McDonald's burger buns. A big buyer wants the same product every time, so if you sell from home, write down one recipe with weights, cost it once and quote any bulk order in a minute. Asha is an example, not a real case. Which of your products could you make the same way every time? Save this and send it to a home baker.",
+  "caption": "Rajni Bector ne Ludhiana mein ghar par ice cream banane se shuruaat ki, phir Cremica naam se bakery products banaye, aur 1990s ke beech tak McDonald's ko burger buns dene lagin. Bade buyer ko har baar ek jaisa maal chahiye. Toh ek recipe wazan ke saath likho, kharcha ek baar jodo, aur bulk order ka daam ek minute mein batao. Asha ek example hai, asli case nahi. Aapka kaun sa product har baar ek jaisa banta hai? Save karo aur ek home baker ko bhejo.",
   "hashtags": [
     "#smallbusiness",
     "#vigocrest",

@@ -331,7 +331,7 @@ export const Split = ({ sc, t, at, bg }: SP) => {
       {mode === "choice" && sc.question !== false && !revealed && (
         <div style={{ position: "absolute", left: 0, right: 0, top: Z.titleTop + 60, textAlign: "center", opacity: clamp((t - ringT) / 0.3) }}>
           <span style={{ background: C.gold, color: C.forest, borderRadius: 50, padding: "16px 44px", fontFamily: FONT, fontWeight: 900, fontSize: 64 }}>
-            {sc.question || "What would you do?"}</span>
+            {sc.question || "Aap kya karenge?"}</span>
         </div>
       )}
       {revealed && sc.reveal?.text && (

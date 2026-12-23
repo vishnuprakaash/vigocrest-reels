@@ -31,6 +31,8 @@ def validate(spec):
         if not spec.get(k):
             raise SystemExit(f"spec is missing '{k}'")
     hing = spec["language"].lower().startswith("hi")
+    if not hing:
+        warn.append("language is not hinglish: every reel is 100% Hinglish, cover included")
     n = len(spec["lines"])
     for i, ln in enumerate(spec["lines"]):
         if hing and not (isinstance(ln, dict) and ln.get("voice") and ln.get("caption")):

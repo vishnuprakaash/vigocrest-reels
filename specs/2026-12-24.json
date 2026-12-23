@@ -1,62 +1,338 @@
 {
   "date": "2026-12-24",
-  "title": "Flipkart removed one fear: the cash on delivery tip for freelancers",
+  "title": "Flipkart ne ek dar hataya: freelancers ke liye COD wali tip",
   "topic_id": "flipkart-cod",
   "pillar": "tips",
   "segment": "freelancers",
-  "segments": ["freelancers", "shops"],
+  "segments": [
+    "freelancers",
+    "shops"
+  ],
   "language": "hinglish",
   "music": "lofi-warm",
   "lines": [
-    {"voice": "Flipkart ने बस एक डर हटाया।", "caption": "Flipkart ne bas ek dar hataya."},
-    {"voice": "अगर आप freelancer हैं, तो नया client काम देने से पहले ठहर जाता है। वजह अक्सर एक छोटा सा डर होती है।", "caption": "Agar aap freelancer hain, toh naya client kaam dene se pehle thehar jata hai. Wajah aksar ek chhota sa dar hoti hai."},
-    {"voice": "पहले Flipkart की बात। दो हज़ार सात में वो online किताबें बेचता था।", "caption": "Pehle Flipkart ki baat. 2007 mein wo online kitaabein bechta tha."},
-    {"voice": "पैसा सिर्फ़ card या net banking से देना पड़ता था।", "caption": "Paisa sirf card ya net banking se dena padta tha."},
-    {"voice": "तब बहुत कम लोगों के पास card था, और अनजान website पर पैसे डालने से लोग डरते भी थे।", "caption": "Tab bahut kam logon ke paas card tha, aur anjaan website par paise daalne se log darte bhi the."},
-    {"voice": "तो जिनके पास card नहीं था, वो खरीद ही नहीं सकते थे।", "caption": "Toh jinke paas card nahi tha, wo kharid hi nahi sakte the."},
-    {"voice": "फिर दो हज़ार दस में Flipkart ने cash on delivery शुरू किया। सामान आए, देखिए, फिर पैसे दीजिए।", "caption": "Phir 2010 mein Flipkart ne cash on delivery shuru kiya. Saaman aaye, dekhiye, phir paise dijiye."},
-    {"voice": "नतीजा? सिर्फ़ दो महीने में, करीब तीस percent sales cash on delivery से आने लगी।", "caption": "Nateeja? Sirf 2 mahine mein, kareeb 30% sales cash on delivery se aane lagi."},
-    {"voice": "यानी सामान वही था, दाम वही था। बस खरीदने वाले का डर हट गया।", "caption": "Yaani saaman wahi tha, daam wahi tha. Bas kharidne wale ka dar hat gaya."},
-    {"voice": "अब मान लीजिए, ये नेहा हैं, एक freelance designer।", "caption": "Ab maan lijiye, ye Neha hain, ek freelance designer."},
-    {"voice": "नया client logo बनवाना चाहता है, पर पूरे पैसे पहले देने से डरता है। कहीं काम पसंद न आया तो?", "caption": "Naya client logo banwana chahta hai, par poore paise pehle dene se darta hai. Kahin kaam pasand na aaya toh?"},
-    {"voice": "नेहा ने कहा, पहले तीस percent दीजिए, पहला draft देखिए, पसंद आए तो बाकी पैसे दीजिए।", "caption": "Neha ne kaha, pehle 30% dijiye, pehla draft dekhiye, pasand aaye toh baaki paise dijiye."},
-    {"voice": "अब client का risk छोटा हो गया, और हाँ कहना आसान।", "caption": "Ab client ka risk chhota ho gaya, aur haan kehna aasan."},
-    {"voice": "पर पूरा risk अपने ऊपर मत लीजिए। थोड़ा advance ज़रूर रखिए।", "caption": "Par poora risk apne upar mat lijiye. Thoda advance zaroor rakhiye."},
-    {"voice": "तो आज अपने पिछले तीन clients से पूछिए, शुरू में किस बात से डर लगा था?", "caption": "Toh aaj apne pichhle 3 clients se poochhiye, shuru mein kis baat se dar laga tha?"},
-    {"voice": "और उस एक डर को अपनी offer से हटा दीजिए।", "caption": "Aur us ek dar ko apni offer se hata dijiye."}
+    {
+      "voice": "Flipkart ने बस एक डर हटाया।",
+      "caption": "Flipkart ne bas ek dar hataya."
+    },
+    {
+      "voice": "अगर आप freelancer हैं, तो नया client काम देने से पहले ठहर जाता है। वजह अक्सर एक छोटा सा डर होती है।",
+      "caption": "Agar aap freelancer hain, toh naya client kaam dene se pehle thehar jata hai. Wajah aksar ek chhota sa dar hoti hai."
+    },
+    {
+      "voice": "पहले Flipkart की बात। दो हज़ार सात में वो online किताबें बेचता था।",
+      "caption": "Pehle Flipkart ki baat. 2007 mein wo online kitaabein bechta tha."
+    },
+    {
+      "voice": "पैसा सिर्फ़ card या net banking से देना पड़ता था।",
+      "caption": "Paisa sirf card ya net banking se dena padta tha."
+    },
+    {
+      "voice": "तब बहुत कम लोगों के पास card था, और अनजान website पर पैसे डालने से लोग डरते भी थे।",
+      "caption": "Tab bahut kam logon ke paas card tha, aur anjaan website par paise daalne se log darte bhi the."
+    },
+    {
+      "voice": "तो जिनके पास card नहीं था, वो खरीद ही नहीं सकते थे।",
+      "caption": "Toh jinke paas card nahi tha, wo kharid hi nahi sakte the."
+    },
+    {
+      "voice": "फिर दो हज़ार दस में Flipkart ने cash on delivery शुरू किया। सामान आए, देखिए, फिर पैसे दीजिए।",
+      "caption": "Phir 2010 mein Flipkart ne cash on delivery shuru kiya. Saaman aaye, dekhiye, phir paise dijiye."
+    },
+    {
+      "voice": "नतीजा? सिर्फ़ दो महीने में, करीब तीस percent sales cash on delivery से आने लगी।",
+      "caption": "Nateeja? Sirf 2 mahine mein, kareeb 30% sales cash on delivery se aane lagi."
+    },
+    {
+      "voice": "यानी सामान वही था, दाम वही था। बस खरीदने वाले का डर हट गया।",
+      "caption": "Yaani saaman wahi tha, daam wahi tha. Bas kharidne wale ka dar hat gaya."
+    },
+    {
+      "voice": "अब मान लीजिए, ये नेहा हैं, एक freelance designer।",
+      "caption": "Ab maan lijiye, ye Neha hain, ek freelance designer."
+    },
+    {
+      "voice": "नया client logo बनवाना चाहता है, पर पूरे पैसे पहले देने से डरता है। कहीं काम पसंद न आया तो?",
+      "caption": "Naya client logo banwana chahta hai, par poore paise pehle dene se darta hai. Kahin kaam pasand na aaya toh?"
+    },
+    {
+      "voice": "नेहा ने कहा, पहले तीस percent दीजिए, पहला draft देखिए, पसंद आए तो बाकी पैसे दीजिए।",
+      "caption": "Neha ne kaha, pehle 30% dijiye, pehla draft dekhiye, pasand aaye toh baaki paise dijiye."
+    },
+    {
+      "voice": "अब client का risk छोटा हो गया, और हाँ कहना आसान।",
+      "caption": "Ab client ka risk chhota ho gaya, aur haan kehna aasan."
+    },
+    {
+      "voice": "पर पूरा risk अपने ऊपर मत लीजिए। थोड़ा advance ज़रूर रखिए।",
+      "caption": "Par poora risk apne upar mat lijiye. Thoda advance zaroor rakhiye."
+    },
+    {
+      "voice": "तो आज अपने पिछले तीन clients से पूछिए, शुरू में किस बात से डर लगा था?",
+      "caption": "Toh aaj apne pichhle 3 clients se poochhiye, shuru mein kis baat se dar laga tha?"
+    },
+    {
+      "voice": "और उस एक डर को अपनी offer से हटा दीजिए।",
+      "caption": "Aur us ek dar ko apni offer se hata dijiye."
+    }
   ],
   "scenes": [
-    {"from_line": 0, "kind": "object", "item": "cart", "label": "COD", "sub": "pay on delivery", "action": "slam"},
-    {"from_line": 1, "kind": "character", "who": {"name": "Neha", "look": "young_woman", "skin": "wheat", "outfit": "maroon", "glasses": true}, "expression": "worried", "gesture": "shrug", "props": [{"type": "laptop", "label": "FREELANCE", "at": "freelancer"}]},
-    {"from_line": 2, "kind": "object", "item": "box", "label": "BOOKS", "sub": "2007", "action": "zoom", "at": "2007"},
-    {"from_line": 3, "kind": "split", "mode": "vs", "left": {"label": "Card needed", "icon": "bank", "value": "Few had one"}, "right": {"label": "No card", "icon": "cross", "value": "Can't buy"}},
-    {"from_line": 6, "kind": "timeline", "events": [
-      {"year": "2007", "label": "Books online", "icon": "box", "at": "Phir", "tone": "up"},
-      {"year": "2010", "label": "Cash on delivery", "icon": "cashbox", "at": "2010", "tone": "up"}
-    ]},
-    {"from_line": 7, "kind": "counter", "from": 0, "to": 30, "prefix": "", "suffix": "%", "label": "sales by cash on delivery", "at": "30%", "duration": 1.4, "tone": "gain", "icon": "cart", "icon_label": "COD"},
-    {"from_line": 8, "kind": "split", "mode": "vs", "left": {"label": "Product", "icon": "box", "value": "Same"}, "right": {"label": "Buyer's fear", "icon": "heart", "value": "Gone"}},
-    {"from_line": 9, "kind": "diorama", "setting": "office", "time": "day", "sign": "NEHA DESIGNS", "characters": [
-      {"who": {"name": "Neha", "look": "young_woman", "skin": "wheat", "outfit": "maroon", "glasses": true}, "x": 30, "expression": "confident", "gesture": "wave", "at": "Neha"},
-      {"who": {"name": "Client", "look": "man", "skin": "medium", "outfit": "blue"}, "x": 70, "expression": "thinking", "gesture": "none", "at": "client", "change": [{"at": "darta", "expression": "worried"}]}
-    ], "props": [{"type": "laptop", "x": 50, "label": "LOGO", "at": "logo"}]},
-    {"from_line": 11, "kind": "money", "boxes": [
-      {"label": "Client", "icon": "person"},
-      {"label": "Neha", "icon": "laptop", "value": "30% first", "value_at": "30%", "tone": "gain"}
-    ], "flows": [
-      {"from": 0, "to": 1, "at": "30%", "item": "note", "count": 3, "label": "30% NOW", "tone": "gain"},
-      {"from": 0, "to": 1, "at": "baaki", "item": "note", "count": 5, "label": "REST LATER", "tone": "gain"}
-    ]},
-    {"from_line": 12, "kind": "character", "who": {"name": "Client", "look": "man", "skin": "medium", "outfit": "blue"}, "expression": "happy", "gesture": "cheer", "bubble": "Haan, chalega!", "bubble_at": "haan"},
-    {"from_line": 13, "kind": "object", "item": "shield", "label": "KEEP SOME", "sub": "advance", "action": "float"},
-    {"from_line": 14, "kind": "character", "who": {"name": "Neha", "look": "young_woman", "skin": "wheat", "outfit": "maroon", "glasses": true}, "expression": "thinking", "gesture": "chin", "bubble": "Kis baat se dar?", "bubble_at": "kis"}
+    {
+      "from_line": 0,
+      "kind": "object",
+      "item": "cart",
+      "label": "COD",
+      "sub": "saaman dekho, phir paise",
+      "action": "slam"
+    },
+    {
+      "from_line": 1,
+      "kind": "character",
+      "who": {
+        "name": "Neha",
+        "look": "young_woman",
+        "skin": "wheat",
+        "outfit": "maroon",
+        "glasses": true
+      },
+      "expression": "worried",
+      "gesture": "shrug",
+      "props": [
+        {
+          "type": "laptop",
+          "label": "FREELANCE",
+          "at": "freelancer"
+        }
+      ]
+    },
+    {
+      "from_line": 2,
+      "kind": "object",
+      "item": "box",
+      "label": "KITAABEIN",
+      "sub": "2007",
+      "action": "zoom"
+    },
+    {
+      "from_line": 3,
+      "kind": "split",
+      "mode": "vs",
+      "left": {
+        "label": "Card zaroori",
+        "icon": "bank",
+        "value": "Kam log"
+      },
+      "right": {
+        "label": "Card nahi",
+        "icon": "cross",
+        "value": "Atak gaye"
+      }
+    },
+    {
+      "from_line": 6,
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "2007",
+          "label": "Online kitaabein",
+          "icon": "box",
+          "at": "Phir",
+          "tone": "up"
+        },
+        {
+          "year": "2010",
+          "label": "Cash on delivery",
+          "icon": "cashbox",
+          "at": "2010",
+          "tone": "up"
+        }
+      ]
+    },
+    {
+      "from_line": 7,
+      "kind": "counter",
+      "from": 0,
+      "to": 30,
+      "prefix": "",
+      "suffix": "%",
+      "label": "sales COD se",
+      "at": "30%",
+      "duration": 1.4,
+      "tone": "gain",
+      "icon": "cart",
+      "icon_label": "COD"
+    },
+    {
+      "from_line": 8,
+      "kind": "split",
+      "mode": "vs",
+      "left": {
+        "label": "Saaman",
+        "icon": "box",
+        "value": "Wahi"
+      },
+      "right": {
+        "label": "Buyer ka dar",
+        "icon": "heart",
+        "value": "Gaya"
+      }
+    },
+    {
+      "from_line": 9,
+      "kind": "diorama",
+      "setting": "office",
+      "time": "day",
+      "sign": "NEHA DESIGNS",
+      "characters": [
+        {
+          "who": {
+            "name": "Neha",
+            "look": "young_woman",
+            "skin": "wheat",
+            "outfit": "maroon",
+            "glasses": true
+          },
+          "x": 30,
+          "expression": "confident",
+          "gesture": "wave",
+          "at": "Neha"
+        },
+        {
+          "who": {
+            "name": "Client",
+            "look": "man",
+            "skin": "medium",
+            "outfit": "blue"
+          },
+          "x": 70,
+          "expression": "thinking",
+          "gesture": "none",
+          "at": "client",
+          "change": [
+            {
+              "at": "darta",
+              "expression": "worried"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "laptop",
+          "x": 50,
+          "label": "LOGO",
+          "at": "logo"
+        }
+      ]
+    },
+    {
+      "from_line": 11,
+      "kind": "money",
+      "boxes": [
+        {
+          "label": "Client",
+          "icon": "person"
+        },
+        {
+          "label": "Neha",
+          "icon": "laptop",
+          "value": "30% pehle",
+          "value_at": "30%",
+          "tone": "gain"
+        }
+      ],
+      "flows": [
+        {
+          "from": 0,
+          "to": 1,
+          "at": "30%",
+          "item": "note",
+          "count": 3,
+          "label": "30% ABHI",
+          "tone": "gain"
+        },
+        {
+          "from": 0,
+          "to": 1,
+          "at": "baaki",
+          "item": "note",
+          "count": 5,
+          "label": "BAAKI BAAD",
+          "tone": "gain"
+        }
+      ]
+    },
+    {
+      "from_line": 12,
+      "kind": "character",
+      "who": {
+        "name": "Client",
+        "look": "man",
+        "skin": "medium",
+        "outfit": "blue"
+      },
+      "expression": "happy",
+      "gesture": "cheer",
+      "bubble": "Haan, chalega!",
+      "bubble_at": "haan"
+    },
+    {
+      "from_line": 13,
+      "kind": "object",
+      "item": "shield",
+      "label": "30%",
+      "sub": "advance rakho",
+      "action": "float"
+    },
+    {
+      "from_line": 14,
+      "kind": "character",
+      "who": {
+        "name": "Neha",
+        "look": "young_woman",
+        "skin": "wheat",
+        "outfit": "maroon",
+        "glasses": true
+      },
+      "expression": "thinking",
+      "gesture": "chin",
+      "bubble": "Kis baat se dar?",
+      "bubble_at": "kis"
+    }
   ],
-  "cover": {"title": "Flipkart removed one fear", "key": "fear", "key_color": "red", "item": "cart", "item_label": "COD", "who": null, "expression": "thinking", "stamp": null, "bg": "forest", "tag": "BUSINESS TIP"},
-  "caption": "In 2010 Flipkart added cash on delivery, and within two months about 30% of its sales came that way. Same books, same prices, one fear removed. A freelancer can do the same: ask for 30% to start and the rest after the first draft. Neha is an example, not a real case. What was the one thing your client was afraid of? Save this and send it to a freelancer friend.",
-  "hashtags": ["#smallbusiness", "#vigocrest", "#freelancer", "#businesstips", "#flipkart", "#clientwork", "#freelanceindia"],
+  "cover": {
+    "title": "Flipkart ne ek dar hataya",
+    "key": "dar",
+    "key_color": "red",
+    "item": "cart",
+    "item_label": "COD",
+    "who": null,
+    "expression": "thinking",
+    "stamp": null,
+    "bg": "forest",
+    "tag": "BUSINESS TIP"
+  },
+  "caption": "2010 mein Flipkart ne cash on delivery shuru kiya, aur 2 mahine mein kareeb 30% sales usi se aane lagi. Wahi kitaabein, wahi daam, bas ek dar hat gaya. Freelancer bhi yahi kar sakta hai: 30% pehle, baaki pehla draft pasand aane ke baad. Neha ek example hai, asli case nahi. Aapke client ko kis baat se dar lagta hai? Save karo aur ek freelancer dost ko bhejo.",
+  "hashtags": [
+    "#smallbusiness",
+    "#vigocrest",
+    "#freelancer",
+    "#businesstips",
+    "#flipkart",
+    "#clientwork",
+    "#freelanceindia"
+  ],
   "sources": [
-    {"title": "Business Standard: Cash on delivery (July 2010)", "url": "https://www.business-standard.com/article/management/cash-on-delivery-110071900074_1.html", "claims": "Flipkart launched in 2007; COD contributed up to 30% of sales in the last two months; launched because card and net banking use was very low in India."},
-    {"title": "YourStory: Will CoD kill the Indian e-commerce star? (April 2016)", "url": "https://yourstory.com/2016/04/cod-kill-indian-e-commerce/", "claims": "Flipkart started in 2007 on electronic payments, introduced CoD in 2010; CoD was 30% of its sales within two months of launch; CoD brings the trust factor."}
+    {
+      "title": "Business Standard: Cash on delivery (July 2010)",
+      "url": "https://www.business-standard.com/article/management/cash-on-delivery-110071900074_1.html",
+      "claims": "Flipkart launched in 2007; COD contributed up to 30% of sales in the last two months; launched because card and net banking use was very low in India."
+    },
+    {
+      "title": "YourStory: Will CoD kill the Indian e-commerce star? (April 2016)",
+      "url": "https://yourstory.com/2016/04/cod-kill-indian-e-commerce/",
+      "claims": "Flipkart started in 2007 on electronic payments, introduced CoD in 2010; CoD was 30% of its sales within two months of launch; CoD brings the trust factor."
+    }
   ],
   "_fact_check_notes": "Business Standard (2010) and YourStory (2016), both opened 2026-12-23, agree: Flipkart began in 2007 as an online bookseller taking electronic payments only, added cash on delivery in 2010, and COD reached about 30% of sales within two months. BS adds that card/net banking use was very low and COD was meant for people without cards. Business Insider India (only 0.5% used credit cards) was a soft third source and is not quoted. 'Afraid of paying a stranger website' is YourStory's trust point, said softly. Softened: 'about/kareeb 30%'. Dropped: COD cost and return rates (single source, and a stat from 2016). Neha and her client are made-up examples and are said to be (maan lijiye); the 30% advance is the reel's suggestion, not a rule. Scores: usefulness 4, story pull 4, visuals 3, verifiability 4. Relevance 5 (customers, income): find the one fear that stops a first-time client and remove it with a split payment."
 }
