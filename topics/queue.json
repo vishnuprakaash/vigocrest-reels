@@ -634,48 +634,6 @@
   }
  },
  {
-  "id": "upi-mdr-above-2000",
-  "pillar": "money",
-  "segments": [
-   "shops",
-   "professionals",
-   "services",
-   "makers"
-  ],
-  "hook": "UPI above ₹2,000 may cost merchants soon",
-  "story": "NPCI announced 0.4% MDR on P2M UPI payments above ₹2,000 (cap ₹300; small P2PM merchants up to ₹1 lakh a month exempt; no surcharge to customers), first for 15 Oct 2026, then deferred; reports in Dec 2026 say a phased, possibly lower-rate rollout from next financial year. Use only once the final rate and date are notified.",
-  "sources": [
-   {
-    "title": "SCC Online: NPCI UPI MDR FAQs explained (16 Sep 2026)",
-    "url": "https://www.scconline.com/blog/post/2026/09/16/npci-released-upi-mdr-faqs-explained/",
-    "checked": "2026-12-16"
-   },
-   {
-    "title": "Organiser: UPI MDR rollout deferred until after Diwali (14 Oct 2026)",
-    "url": "https://organiser.org/2026/10/14/386311/bharat/mdr-on-upi-transactions-till-rs-2000-postponed-govts-digital-payments-push-remains-focused-on-accessibility/",
-    "checked": "2026-12-16"
-   },
-   {
-    "title": "Upstox: reports of lower initial UPI MDR, phased rollout (4 Dec 2026)",
-    "url": "https://upstox.com/news/market-news/stocks/paytm-shares-fall-4-as-reports-suggest-lower-initial-upi-mdr-rates-phased-rollout/article-204483/",
-    "checked": "2026-12-16"
-   }
-  ],
-  "added": "2026-12-16",
-  "checked": "2026-12-16",
-  "status": "needs_check",
-  "timely": true,
-  "origin": "https://inc42.com/features/upi-mdr-regime-explained-heres-what-will-be-charged-after-oct-15/",
-  "relevance": {
-   "score": 5,
-   "areas": [
-    "costs",
-    "customers"
-   ],
-   "angle": "Work out the fee on larger UPI payments and plan for it once the final rate and date are notified."
-  }
- },
- {
   "id": "advance-tax-march-professionals",
   "pillar": "money",
   "segments": [

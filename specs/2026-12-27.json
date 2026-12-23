@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-27",
+  "title": "UPI now charges some shops 0.4% above ₹2,000: check your category",
+  "topic_id": "upi-mdr-above-2000",
+  "pillar": "money",
+  "segment": "shops",
+  "segments": [
+    "shops",
+    "professionals",
+    "services",
+    "makers"
+  ],
+  "language": "hinglish",
+  "music": "soft-pad",
+  "lines": [
+    {
+      "voice": "UPI पर तीन हज़ार आए, बारह रुपये कटे।",
+      "caption": "UPI par ₹3,000 aaye, ₹12 kate."
+    },
+    {
+      "voice": "अगर आप दुकान चलाते हैं, तो ये आपके लिए ज़रूरी है। पंद्रह अक्टूबर से UPI का नियम बदला है।",
+      "caption": "Agar aap dukaan chalate hain, toh ye aapke liye zaroori hai. 15 October se UPI ka niyam badla hai."
+    },
+    {
+      "voice": "मान लीजिए, ये इमरान हैं, एक mobile shop वाले। हर महीने उनके पास करीब दो लाख रुपये UPI से आते हैं।",
+      "caption": "Maan lijiye, ye Imran hain, ek mobile shop wale. Har mahine unke paas kareeb ₹2 lakh UPI se aate hain."
+    },
+    {
+      "voice": "एक ग्राहक ने तीन हज़ार रुपये का सामान लिया, और UPI से पैसे दिए।",
+      "caption": "Ek grahak ne ₹3,000 ka saaman liya, aur UPI se paise diye."
+    },
+    {
+      "voice": "इमरान के account में आए, तीन हज़ार नहीं, दो हज़ार नौ सौ अठासी।",
+      "caption": "Imran ke account mein aaye, ₹3,000 nahi, ₹2,988."
+    },
+    {
+      "voice": "वजह: दो हज़ार से ऊपर के payment पर merchant को शून्य दशमलव चार percent देना पड़ता है।",
+      "caption": "Wajah: ₹2,000 se upar ke payment par merchant ko 0.4% dena padta hai."
+    },
+    {
+      "voice": "दो हज़ार तक के payment पर कुछ नहीं कटता।",
+      "caption": "₹2,000 tak ke payment par kuch nahi katta."
+    },
+    {
+      "voice": "बड़े payment पर कटौती की एक सीमा भी है। पचास हज़ार पर दो सौ रुपये, और पचहत्तर हज़ार या ऊपर पर सिर्फ़ तीन सौ।",
+      "caption": "Bade payment par katauti ki ek seema bhi hai. ₹50,000 par ₹200, aur ₹75,000 ya upar par sirf ₹300."
+    },
+    {
+      "voice": "अब अच्छी ख़बर: जो दुकानदार QR से महीने में एक लाख रुपये तक लेते हैं, उन पर ये charge नहीं लगता।",
+      "caption": "Ab achchi khabar: jo dukaandaar QR se mahine mein ₹1 lakh tak lete hain, un par ye charge nahi lagta."
+    },
+    {
+      "voice": "पर लगातार तीन महीने एक लाख से ज़्यादा आए, तो आप दूसरी category में चले जाते हैं।",
+      "caption": "Par lagaatar 3 mahine ₹1 lakh se zyada aaye, toh aap doosri category mein chale jaate hain."
+    },
+    {
+      "voice": "और ये charge ग्राहक पर नहीं डाल सकते। ग्राहक वही दाम देगा जो लिखा है।",
+      "caption": "Aur ye charge grahak par nahi daal sakte. Grahak wahi daam dega jo likha hai."
+    },
+    {
+      "voice": "तो ग़लती क्या है? अपनी category न देखना, और margin में ये कटौती जोड़ना भूल जाना।",
+      "caption": "Toh galti kya hai? Apni category na dekhna, aur margin mein ye katauti jodna bhool jaana."
+    },
+    {
+      "voice": "पहले अपने bank या UPI app से पूछिए, आपका account किस category में है।",
+      "caption": "Pehle apne bank ya UPI app se poochhiye, aapka account kis category mein hai."
+    },
+    {
+      "voice": "फिर तीन हज़ार से ऊपर के अपने बड़े bills देखिए, और हिसाब लगाइए कि महीने में कितना कटेगा।",
+      "caption": "Phir ₹3,000 se upar ke apne bade bills dekhiye, aur hisaab lagaiye ki mahine mein kitna katega."
+    },
+    {
+      "voice": "अगर margin पतला है, तो ये खर्चा अपने दाम में पहले से जोड़िए, पर ग्राहक से अलग charge मत लीजिए।",
+      "caption": "Agar margin patla hai, toh ye kharcha apne daam mein pehle se jodiye, par grahak se alag charge mat lijiye."
+    },
+    {
+      "voice": "और ये बात अपने दुकानदार दोस्तों तक पहुँचाइए।",
+      "caption": "Aur ye baat apne dukaandaar doston tak pahunchaiye."
+    }
+  ],
+  "scenes": [
+    {
+      "from_line": 0,
+      "kind": "object",
+      "item": "phone",
+      "label": "₹3,000",
+      "action": "slam",
+      "extra": [
+        {
+          "item": "coin",
+          "label": "-₹12",
+          "at": "kate."
+        }
+      ]
+    },
+    {
+      "from_line": 1,
+      "kind": "headline",
+      "paper": "THE MARKET DAILY",
+      "date": "15 OCTOBER 2026",
+      "text": "UPI rules change for merchants",
+      "icon": "phone",
+      "tone": "loss"
+    },
+    {
+      "from_line": 2,
+      "kind": "character",
+      "who": {
+        "name": "Imran",
+        "look": "man",
+        "skin": "medium",
+        "outfit": "blue",
+        "mustache": true,
+        "cap": true
+      },
+      "expression": "confident",
+      "gesture": "point",
+      "props": [
+        {
+          "type": "phone",
+          "label": "₹2L/month",
+          "at": "UPI"
+        }
+      ]
+    },
+    {
+      "from_line": 3,
+      "kind": "money",
+      "boxes": [
+        {
+          "label": "Customer",
+          "icon": "person"
+        },
+        {
+          "label": "Imran",
+          "icon": "cashbox",
+          "value": "₹2,988",
+          "value_at": "₹2,988.",
+          "tone": "loss"
+        },
+        {
+          "label": "UPI fee",
+          "icon": "bank"
+        }
+      ],
+      "flows": [
+        {
+          "from": 0,
+          "to": 1,
+          "at": "UPI",
+          "item": "note",
+          "count": 6,
+          "label": "₹3,000",
+          "tone": "gain"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "at": "nahi,",
+          "item": "coin",
+          "count": 3,
+          "label": "₹12",
+          "tone": "loss"
+        }
+      ]
+    },
+    {
+      "from_line": 5,
+      "kind": "object",
+      "item": "price_tag",
+      "label": "0.4%",
+      "sub": "above ₹2,000",
+      "action": "slam"
+    },
+    {
+      "from_line": 6,
+      "kind": "split",
+      "mode": "vs",
+      "left": {
+        "label": "Up to ₹2,000",
+        "icon": "check",
+        "value": "No charge"
+      },
+      "right": {
+        "label": "Above ₹2,000",
+        "icon": "warning",
+        "value": "0.4%"
+      }
+    },
+    {
+      "from_line": 7,
+      "kind": "chart",
+      "type": "bar",
+      "prefix": "₹",
+      "items": [
+        {
+          "label": "₹3,000",
+          "value": 12,
+          "display": "₹12",
+          "at": "Bade"
+        },
+        {
+          "label": "₹50,000",
+          "value": 200,
+          "display": "₹200",
+          "at": "₹50,000"
+        },
+        {
+          "label": "₹75,000+",
+          "value": 300,
+          "display": "₹300 max",
+          "tone": "loss",
+          "at": "₹75,000"
+        }
+      ],
+      "highlight": 2
+    },
+    {
+      "from_line": 8,
+      "kind": "diorama",
+      "setting": "shop",
+      "time": "day",
+      "sign": "SMALL SHOP",
+      "characters": [
+        {
+          "who": {
+            "name": "Imran",
+            "look": "man",
+            "skin": "medium",
+            "outfit": "blue",
+            "mustache": true,
+            "cap": true
+          },
+          "x": 35,
+          "expression": "happy",
+          "gesture": "cheer",
+          "at": "achchi"
+        }
+      ],
+      "props": [
+        {
+          "type": "signboard",
+          "x": 72,
+          "label": "UP TO ₹1L",
+          "at": "QR"
+        }
+      ]
+    },
+    {
+      "from_line": 9,
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "Month 1",
+          "label": "Above ₹1L",
+          "icon": "calendar",
+          "at": "lagaatar",
+          "tone": "up"
+        },
+        {
+          "year": "Month 2",
+          "label": "Above ₹1L",
+          "icon": "calendar",
+          "at": "3",
+          "tone": "up"
+        },
+        {
+          "year": "Month 3",
+          "label": "New category",
+          "icon": "warning",
+          "at": "doosri",
+          "tone": "down"
+        }
+      ]
+    },
+    {
+      "from_line": 10,
+      "kind": "character",
+      "who": {
+        "name": "Imran",
+        "look": "man",
+        "skin": "medium",
+        "outfit": "blue",
+        "mustache": true,
+        "cap": true
+      },
+      "expression": "worried",
+      "gesture": "shrug",
+      "bubble": "No extra charge on bill",
+      "bubble_at": "Aur"
+    },
+    {
+      "from_line": 12,
+      "kind": "diorama",
+      "setting": "shop",
+      "time": "day",
+      "sign": "IMRAN MOBILES",
+      "characters": [
+        {
+          "who": {
+            "name": "Imran",
+            "look": "man",
+            "skin": "medium",
+            "outfit": "blue",
+            "mustache": true,
+            "cap": true
+          },
+          "x": 35,
+          "expression": "thinking",
+          "gesture": "chin",
+          "at": "Phir"
+        }
+      ],
+      "props": [
+        {
+          "type": "phone",
+          "x": 72,
+          "label": "CATEGORY?",
+          "at": "category"
+        }
+      ]
+    },
+    {
+      "from_line": 14,
+      "kind": "character",
+      "who": {
+        "name": "Imran",
+        "look": "man",
+        "skin": "medium",
+        "outfit": "blue",
+        "mustache": true,
+        "cap": true
+      },
+      "expression": "confident",
+      "gesture": "cheer",
+      "bubble": "Dost ko bhejo!",
+      "bubble_at": "Aur"
+    }
+  ],
+  "cover": {
+    "title": "UPI now charges 0.4%",
+    "key": "0.4%",
+    "key_color": "red",
+    "item": "phone",
+    "item_label": "UPI",
+    "who": null,
+    "expression": "worried",
+    "stamp": null,
+    "bg": "cream",
+    "tag": "MONEY MISTAKE"
+  },
+  "caption": "Since 15 October 2026, UPI payments to merchants above ₹2,000 carry a 0.4% merchant fee, capped at ₹300 per payment, but small merchants receiving up to ₹1 lakh a month through UPI QR codes are exempt. Customers can't be charged for it. Imran is an example, not a real case. Do you know which category your account is in? Save this and send it to a shopkeeper friend.",
+  "hashtags": [
+    "#smallbusiness",
+    "#vigocrest",
+    "#upi",
+    "#upicharges",
+    "#shopkeeper",
+    "#kirana",
+    "#npci",
+    "#moneymistakes"
+  ],
+  "sources": [
+    {
+      "title": "Business Today: UPI MDR rules, ₹12 on ₹3,000, ₹200 on ₹50,000 and ₹300 cap (15 Sep 2026)",
+      "url": "https://www.businesstoday.in/personal-finance/story/upi-mdr-rules-rs12-on-rs3000-rs200-on-rs50000-and-rs300-cap-on-rs75000-payments-check-faqs-555724-2026-09-15",
+      "claims": "0.4% MDR on eligible P2M UPI payments above ₹2,000 from 15 Oct 2026; zero up to ₹2,000; ₹300 cap from ₹75,000; small merchants up to ₹1 lakh a month via QR exempt, over ₹1 lakh for three consecutive months moves to P2M; merchant pays, cannot pass it on."
+    },
+    {
+      "title": "Inc42: UPI MDR regime explained, what will be charged after Oct 15",
+      "url": "https://inc42.com/features/upi-mdr-regime-explained-heres-what-will-be-charged-after-oct-15/",
+      "claims": "Same rate, threshold, cap, date, examples (₹3,000 gives ₹12, ₹50,000 gives ₹200, ₹75,000 and ₹1 lakh give ₹300), small-merchant exemption, three-month rule, and no passing the cost to customers."
+    }
+  ],
+  "_fact_check_notes": "Business Today and Inc42 (opened 2026-12-23) agree on every number used: 15 Oct 2026, 0.4% on eligible P2M payments above ₹2,000, zero up to ₹2,000, ₹12 on ₹3,000, ₹200 on ₹50,000, ₹300 on ₹75,000 and above, merchant pays, cannot be passed to customers, up to ₹1 lakh a month through QR exempt, over ₹1 lakh for three consecutive months moves to P2M. Left out: the 95% volume figure (one source), sector-specific flat ₹5 and 0.02% rates, credit-linked UPI. 'Which category is my account in' is a question for the bank or UPI app because categorisation is by the PSP; the reel does not claim how they assign it. Imran is a made-up example and is said to be one; ₹2,988 is arithmetic (3,000 minus 12). 'Add the cost into your price' is the reel's suggestion, with a separate customer charge not allowed. Timely rule: it is in force, so the topic stays true by 27 Dec. Scores: usefulness 5, story pull 4, visuals 4, verifiability 5. Relevance 5 (costs, customers): check which UPI category the account falls in and price larger bills knowing the 0.4% fee."
+}
