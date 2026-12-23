@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-26",
+  "title": "From a backyard to McDonald's buns: the Cremica story",
+  "topic_id": "bector-cremica-backyard",
+  "pillar": "tips",
+  "segment": "home",
+  "segments": [
+    "home",
+    "makers",
+    "fnb"
+  ],
+  "language": "en",
+  "music": "docu-pluck",
+  "lines": [
+    "From her backyard to McDonald's buns.",
+    "If you run a business from home, you may think big buyers only want big companies.",
+    "Here is a story that says otherwise.",
+    "{Rajni Bector|रजनी बेक्टर} lived in {Ludhiana|लुधियाना}, Punjab. She began at home, making ice cream in her backyard.",
+    "People liked it, orders came in, and she added bakery items.",
+    "In the {1980s|nineteen eighties}, she gave her products a brand name, Cremica.",
+    "Then, in the {mid-1990s|mid nineteen nineties}, McDonald's chose her to make its burger buns.",
+    "A home baker, supplying one of the world's biggest burger chains.",
+    "A burger chain needs every bun to be the same, every single day.",
+    "That is what turns a home kitchen into a business: not size, but sameness.",
+    "So pick one product you already sell well. Write the recipe down, weigh every ingredient, and fix a price per piece.",
+    "Cost it once: ingredients, gas and packing. Then you can quote any order in a minute.",
+    "Next, find one local buyer who orders in bulk: a cafe, an office canteen, a shop or a wedding planner.",
+    "Offer a small sample batch at a clear price. Ask for a repeat order, not a one-time favour.",
+    "A bigger order only helps if your small orders already come out the same every time.",
+    "This week, write down your best seller's recipe, with weights. That is step one."
+  ],
+  "scenes": [
+    {
+      "from_line": 0,
+      "kind": "object",
+      "item": "house",
+      "label": "BACKYARD",
+      "action": "slam",
+      "extra": [
+        {
+          "item": "packet",
+          "label": "BUNS",
+          "at": "buns"
+        }
+      ]
+    },
+    {
+      "from_line": 1,
+      "kind": "character",
+      "who": {
+        "name": "Asha",
+        "look": "woman",
+        "skin": "medium",
+        "outfit": "blue",
+        "apron": true
+      },
+      "expression": "worried",
+      "gesture": "shrug",
+      "bubble": "Only big firms?",
+      "bubble_at": "big"
+    },
+    {
+      "from_line": 3,
+      "kind": "map",
+      "pins": [
+        {
+          "name": "Ludhiana",
+          "label": "Backyard ice cream",
+          "at": "Ludhiana"
+        }
+      ],
+      "route": false,
+      "spread": 0
+    },
+    {
+      "from_line": 4,
+      "kind": "diorama",
+      "setting": "kitchen",
+      "time": "day",
+      "sign": "BACKYARD BAKERY",
+      "characters": [
+        {
+          "who": {
+            "name": "Rajni",
+            "look": "woman",
+            "skin": "wheat",
+            "outfit": "maroon",
+            "apron": true
+          },
+          "x": 38,
+          "expression": "happy",
+          "gesture": "wave",
+          "at": "People"
+        }
+      ],
+      "props": [
+        {
+          "type": "box",
+          "x": 74,
+          "label": "ORDERS",
+          "at": "orders"
+        }
+      ]
+    },
+    {
+      "from_line": 5,
+      "kind": "object",
+      "item": "signboard",
+      "label": "CREMICA",
+      "action": "slam"
+    },
+    {
+      "from_line": 6,
+      "kind": "timeline",
+      "events": [
+        {
+          "year": "1980s",
+          "label": "Cremica brand",
+          "icon": "signboard",
+          "at": "Then",
+          "tone": "up"
+        },
+        {
+          "year": "Mid-1990s",
+          "label": "Burger buns",
+          "icon": "packet",
+          "at": "McDonald's",
+          "tone": "up"
+        }
+      ]
+    },
+    {
+      "from_line": 7,
+      "kind": "split",
+      "mode": "then_now",
+      "left": {
+        "label": "Backyard",
+        "icon": "house"
+      },
+      "right": {
+        "label": "Burger buns",
+        "icon": "factory"
+      }
+    },
+    {
+      "from_line": 8,
+      "kind": "chart",
+      "type": "bar",
+      "items": [
+        {
+          "label": "Mon",
+          "value": 10,
+          "display": "Same",
+          "tone": "gain"
+        },
+        {
+          "label": "Tue",
+          "value": 10,
+          "display": "Same",
+          "tone": "gain"
+        },
+        {
+          "label": "Wed",
+          "value": 10,
+          "display": "Same",
+          "tone": "gain"
+        },
+        {
+          "label": "Thu",
+          "value": 10,
+          "display": "Same",
+          "tone": "gain"
+        }
+      ],
+      "highlight": 0
+    },
+    {
+      "from_line": 10,
+      "kind": "object",
+      "item": "ledger",
+      "label": "RECIPE",
+      "sub": "in grams",
+      "action": "slam"
+    },
+    {
+      "from_line": 11,
+      "kind": "diorama",
+      "setting": "kitchen",
+      "time": "day",
+      "sign": "COST IT ONCE",
+      "characters": [
+        {
+          "who": "priya",
+          "x": 36,
+          "expression": "thinking",
+          "gesture": "chin",
+          "at": "Cost"
+        }
+      ],
+      "props": [
+        {
+          "type": "sack",
+          "x": 62,
+          "label": "FLOUR",
+          "at": "ingredients"
+        },
+        {
+          "type": "lpg",
+          "x": 78,
+          "label": "GAS",
+          "at": "gas"
+        }
+      ]
+    },
+    {
+      "from_line": 12,
+      "kind": "split",
+      "mode": "vs",
+      "left": {
+        "label": "One-time favour",
+        "icon": "cross",
+        "value": "Skip"
+      },
+      "right": {
+        "label": "Repeat order",
+        "icon": "check",
+        "value": "Aim here"
+      }
+    },
+    {
+      "from_line": 14,
+      "kind": "character",
+      "who": {
+        "name": "Asha",
+        "look": "woman",
+        "skin": "medium",
+        "outfit": "blue",
+        "apron": true
+      },
+      "expression": "confident",
+      "gesture": "point",
+      "props": [
+        {
+          "type": "doc",
+          "label": "RECIPE",
+          "at": "recipe"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "title": "Backyard to burger buns",
+    "key": "buns",
+    "key_color": "leaf",
+    "item": "packet",
+    "item_label": "BUNS",
+    "who": null,
+    "expression": "thinking",
+    "stamp": null,
+    "bg": "forest",
+    "tag": "BUSINESS TIP"
+  },
+  "caption": "Rajni Bector began by making ice cream at home in Ludhiana, grew into bakery products under the Cremica name, and by the mid-1990s was supplying McDonald's burger buns. A big buyer wants the same product every time, so if you sell from home, write down one recipe with weights, cost it once and quote any bulk order in a minute. Asha is an example, not a real case. Which of your products could you make the same way every time? Save this and send it to a home baker.",
+  "hashtags": [
+    "#smallbusiness",
+    "#vigocrest",
+    "#homebusiness",
+    "#homebaker",
+    "#businesstips",
+    "#rajnibector",
+    "#cremica",
+    "#madeinindia"
+  ],
+  "sources": [
+    {
+      "title": "Business Standard: Celebrating India's Ma baker (Dec 2020)",
+      "url": "https://www.business-standard.com/amp/article/opinion/celebrating-india-s-ma-baker-120122600027_1.html",
+      "claims": "Rajni Bector churned ice cream in the backyard of her house in Ludhiana; Cremica brand dates to the 1980s; McDonald's signed her in 1995 to bake buns for its burgers."
+    },
+    {
+      "title": "Outlook Business: The Pathbreaker (Nov 2017)",
+      "url": "https://www.outlookbusiness.com/specials/women-of-worth-2017/the-pathbreaker-3970",
+      "claims": "Started an ice cream unit at home in Ludhiana (1978); Cremica named in the early 1980s; ice cream first, then breads and biscuits; around 1995 McDonald's selected Cremica as a bun supplier."
+    },
+    {
+      "title": "YourStory: From Backyard Beginnings to a Rs.6,681 Crore Empire (Dec 2023)",
+      "url": "https://yourstory.com/2023/12/rajni-bector-mrs-bectors-food-success-story",
+      "claims": "Began in the 1970s in Ludhiana making homemade ice creams, cakes, cookies and buns; small bakery in her backyard; supplying burger buns to McDonald's by 1996."
+    }
+  ],
+  "_fact_check_notes": "Business Standard, Outlook Business and YourStory (opened 2026-12-23) agree: backyard/home start in Ludhiana, ice cream first, bakery products added, Cremica brand in the 1980s (BS, Outlook), McDonald's buns in the mid-1990s (1995 in BS and Outlook, 1996 in YourStory, so said as 'mid-1990s'). Not used because sources conflict or are single: starting capital (Rs 300 in BS vs Rs 20,000 in Outlook and YourStory), 1978 start year, the year of trials and losses with McDonald's, the Madhya Pradesh wheat detail, revenue figures. 'A burger chain needs every bun to be the same' is the reel's own point, stated as such and not as the reason McDonald's chose her. Asha and the recipe steps are the reel's suggestions. Scores: usefulness 4, story pull 4, visuals 3, verifiability 4. Relevance 4 (customers, growth): a home seller standardises one product's recipe, cost and price per piece, then pitches one local bulk buyer."
+}

@@ -2,7 +2,7 @@
 
 Generated 2026-12-23 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **13**. Queue: **29** topics (0 fully checked).
+Reels made: **14**. Queue: **29** topics (0 fully checked).
 
 ## Segments
 
@@ -10,7 +10,7 @@ Reels made: **13**. Queue: **29** topics (0 fully checked).
 |---|---|---|---|
 | Shops and retail | 3 | 2 | 11 |
 | Food and beverage | 2 | 1 | 8 |
-| Home businesses | 2 | 2 | 2 |
+| Home businesses | 3 | 2 | 2 |
 | Local services | 2 | 2 | 12 |
 | Professionals | 2 | 8 | 5 |
 | Freelancers and solo | 1 | 8 | 9 |
@@ -23,7 +23,7 @@ Reels made: **13**. Queue: **29** topics (0 fully checked).
 | Real business story | 4 | 1 |
 | Money mistake or success habit | 3 | 10 |
 | The ₹10 business math | 2 | 6 |
-| Business tips and tricks | 2 | 2 |
+| Business tips and tricks | 3 | 2 |
 | What would you do? | 2 | 4 |
 | How giants fell | 0 | 6 |
 
@@ -31,6 +31,7 @@ Reels made: **13**. Queue: **29** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-26 | tips | home | en | From a backyard to McDonald's buns: the Cremica story |  |
 | 2026-12-25 | wwyd | professionals | hinglish | Half his patients free, and it still runs: Aravind's fee rule |  |
 | 2026-12-24 | tips | freelancers | hinglish | Flipkart removed one fear: the cash on delivery tip for freelancers |  |
 | 2026-12-20 | story | services | hinglish | 2 lakh lunches a day, no app: the dabbawala system |  |
