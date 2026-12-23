@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-25",
+  "title": "Half his patients free, and it still runs: Aravind's fee rule",
+  "topic_id": "aravind-cross-subsidy",
+  "pillar": "wwyd",
+  "segment": "professionals",
+  "segments": [
+    "professionals",
+    "services"
+  ],
+  "language": "hinglish",
+  "music": "cinematic-min",
+  "lines": [
+    {
+      "voice": "आधे मरीज़ मुफ़्त, फिर भी चलता है?",
+      "caption": "Aadhe mareez muft, phir bhi chalta hai?"
+    },
+    {
+      "voice": "अगर आप डॉक्टर, CA या वकील हैं, तो एक सवाल आपका भी है: सबसे एक जैसी fees, या हैसियत देखकर?",
+      "caption": "Agar aap doctor, CA ya vakeel hain, toh ek sawaal aapka bhi hai: sabse ek jaisi fees, ya haisiyat dekhkar?"
+    },
+    {
+      "voice": "साल उन्नीस सौ छिहत्तर। डॉक्टर वेंकटस्वामी ने सिर्फ़ ग्यारह बिस्तर का अस्पताल शुरू किया, Aravind Eye Hospital, आँखों के इलाज के लिए।",
+      "caption": "Saal 1976. Dr Venkataswamy ne sirf gyarah bistar ka aspataal shuru kiya, Aravind Eye Hospital, aankhon ke ilaaj ke liye."
+    },
+    {
+      "voice": "उनके सामने सवाल यही था: ग़रीब मरीज़ का इलाज मुफ़्त करें, तो खर्चा कौन उठाएगा?",
+      "caption": "Unke saamne sawaal yahi tha: gareeb mareez ka ilaaj muft karein, toh kharcha kaun uthayega?"
+    },
+    {
+      "voice": "जवाब ये निकला: जो मरीज़ पूरी fees दे सकते हैं, उनसे पूरी fees लीजिए। उसी कमाई से बाकी मरीज़ों का इलाज चलता है।",
+      "caption": "Jawab ye nikla: jo mareez poori fees de sakte hain, unse poori fees lijiye. Usi kamai se baaki mareezon ka ilaaj chalta hai."
+    },
+    {
+      "voice": "आज करीब आधे मरीज़ यहाँ मुफ़्त, या बहुत कम दाम पर इलाज पाते हैं।",
+      "caption": "Aaj kareeb aadhe mareez yahan muft, ya bahut kam daam par ilaaj paate hain."
+    },
+    {
+      "voice": "फिर भी संस्था अपना खर्चा खुद निकाल लेती है। और quality सबके लिए एक जैसी रखी जाती है।",
+      "caption": "Phir bhi sanstha apna kharcha khud nikaal leti hai. Aur quality sabke liye ek jaisi rakhi jaati hai."
+    },
+    {
+      "voice": "राज़ है volume। जितने ज़्यादा मरीज़, हर operation का खर्चा उतना कम।",
+      "caption": "Raaz hai volume. Jitne zyada mareez, har operation ka kharcha utna kam."
+    },
+    {
+      "voice": "अब आपकी बारी। मान लीजिए आपका एक छोटा clinic है। आप क्या करेंगे?",
+      "caption": "Ab aapki baari. Maan lijiye aapka ek chhota clinic hai. Aap kya karenge?"
+    },
+    {
+      "voice": "सबसे एक जैसी fees लेंगे, या पूरी fees वालों की कमाई से कुछ मरीज़ों को कम fees में देखेंगे?",
+      "caption": "Sabse ek jaisi fees lenge, ya poori fees walon ki kamai se kuch mareezon ko kam fees mein dekhenge?"
+    },
+    {
+      "voice": "Aravind ने दूसरा रास्ता चुना। पर उनके पास रोज़ हज़ारों मरीज़ आते हैं, आपके पास शायद कुछ दर्जन।",
+      "caption": "Aravind ne doosra raasta chuna. Par unke paas roz hazaaron mareez aate hain, aapke paas shayad kuch darjan."
+    },
+    {
+      "voice": "इसलिए छोटे से शुरू कीजिए। हफ़्ते में एक तय slot कम fees वालों के लिए रखिए।",
+      "caption": "Isliye chhote se shuru kijiye. Hafte mein ek tay slot kam fees walon ke liye rakhiye."
+    },
+    {
+      "voice": "बाकी slots की fees इतनी रखिए कि clinic का खर्चा पहले निकल जाए।",
+      "caption": "Baaki slots ki fees itni rakhiye ki clinic ka kharcha pehle nikal jaaye."
+    },
+    {
+      "voice": "इस हफ़्ते अपना सबसे खाली slot देखिए, और आज ही उसे तय कर दीजिए।",
+      "caption": "Is hafte apna sabse khaali slot dekhiye, aur aaj hi use tay kar dijiye."
+    }
+  ],
+  "scenes": [
+    {
+      "from_line": 0,
+      "kind": "object",
+      "item": "doctor",
+      "label": "50% FREE",
+      "sub": "still running",
+      "action": "slam"
+    },
+    {
+      "from_line": 1,
+      "kind": "character",
+      "who": {
+        "name": "Dr Meera",
+        "look": "woman",
+        "skin": "wheat",
+        "outfit": "maroon",
+        "coat": true
+      },
+      "expression": "thinking",
+      "gesture": "chin",
+      "props": [
+        {
+          "type": "price_tag",
+          "label": "FEES?",
+          "at": "fees"
+        }
+      ]
+    },
+    {
+      "from_line": 2,
+      "kind": "diorama",
+      "setting": "clinic",
+      "time": "day",
+      "sign": "11 BEDS",
+      "characters": [
+        {
+          "who": {
+            "name": "Dr V",
+            "look": "elder_man",
+            "skin": "medium",
+            "coat": true,
+            "glasses": true
+          },
+          "x": 40,
+          "expression": "confident",
+          "gesture": "wave",
+          "at": "Venkataswamy"
+        }
+      ],
+      "props": [
+        {
+          "type": "calendar",
+          "x": 75,
+          "label": "1976",
+          "sub": "year",
+          "at": "1976"
+        }
+      ]
+    },
+    {
+      "from_line": 3,
+      "kind": "object",
+      "item": "question",
+      "label": "WHO PAYS?",
+      "action": "slam"
+    },
+    {
+      "from_line": 4,
+      "kind": "money",
+      "boxes": [
+        {
+          "label": "Full-fee patient",
+          "icon": "person"
+        },
+        {
+          "label": "Hospital",
+          "icon": "bank"
+        },
+        {
+          "label": "Free patient",
+          "icon": "person",
+          "value": "Free care",
+          "value_at": "baaki",
+          "tone": "gain"
+        }
+      ],
+      "flows": [
+        {
+          "from": 0,
+          "to": 1,
+          "at": "poori",
+          "item": "note",
+          "count": 5,
+          "label": "FULL FEE",
+          "tone": "gain"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "at": "baaki",
+          "item": "coin",
+          "count": 4,
+          "label": "FUNDS CARE",
+          "tone": "gain"
+        }
+      ]
+    },
+    {
+      "from_line": 5,
+      "kind": "counter",
+      "from": 0,
+      "to": 50,
+      "prefix": "",
+      "suffix": "%",
+      "label": "free or low-cost",
+      "at": "aadhe",
+      "duration": 1.4,
+      "tone": "neutral",
+      "icon": "heart",
+      "icon_label": "CARE"
+    },
+    {
+      "from_line": 6,
+      "kind": "split",
+      "mode": "vs",
+      "left": {
+        "label": "Free or subsidised",
+        "icon": "heart",
+        "value": "Same quality"
+      },
+      "right": {
+        "label": "Full fee",
+        "icon": "rupee",
+        "value": "Same quality"
+      }
+    },
+    {
+      "from_line": 7,
+      "kind": "object",
+      "item": "chart_down",
+      "label": "COST / OPERATION",
+      "sub": "more patients",
+      "action": "zoom"
+    },
+    {
+      "from_line": 8,
+      "kind": "split",
+      "mode": "choice",
+      "question": "What would you do?",
+      "question_at": "karenge",
+      "left": {
+        "label": "Same fee for all",
+        "icon": "price_tag"
+      },
+      "right": {
+        "label": "Full-fee patients fund the rest",
+        "icon": "heart"
+      },
+      "reveal": {
+        "side": "right",
+        "at": "doosra",
+        "text": "Aravind's way"
+      }
+    },
+    {
+      "from_line": 11,
+      "kind": "character",
+      "who": {
+        "name": "Dr Meera",
+        "look": "woman",
+        "skin": "wheat",
+        "outfit": "maroon",
+        "coat": true
+      },
+      "expression": "confident",
+      "gesture": "point",
+      "props": [
+        {
+          "type": "calendar",
+          "label": "1",
+          "sub": "slot a week",
+          "at": "slot"
+        }
+      ]
+    },
+    {
+      "from_line": 12,
+      "kind": "diorama",
+      "setting": "clinic",
+      "time": "day",
+      "sign": "DR MEERA CLINIC",
+      "characters": [
+        {
+          "who": {
+            "name": "Dr Meera",
+            "look": "woman",
+            "skin": "wheat",
+            "outfit": "maroon",
+            "coat": true
+          },
+          "x": 38,
+          "expression": "happy",
+          "gesture": "cheer",
+          "at": "khaali"
+        }
+      ],
+      "props": [
+        {
+          "type": "cashbox",
+          "x": 72,
+          "label": "COSTS FIRST",
+          "at": "kharcha"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "title": "Half free, still standing",
+    "key": "standing",
+    "key_color": "leaf",
+    "item": "doctor",
+    "item_label": "50% FREE",
+    "who": null,
+    "expression": "thinking",
+    "stamp": null,
+    "bg": "cream",
+    "tag": "WHAT WOULD YOU DO?"
+  },
+  "caption": "Aravind Eye Hospital began in 1976 with 11 beds. About half its patients get free or heavily subsidised care, paying patients cover the cost, quality stays the same for everyone, and it sustains itself through volume. A small clinic, CA or law office can't copy the scale, but it can set one fixed reduced-fee slot a week once its costs are covered. Dr Meera is an example, not a real case. What would you do: one fee for all, or fund some patients from others? Save this and send it to a doctor friend.",
+  "hashtags": [
+    "#smallbusiness",
+    "#vigocrest",
+    "#whatwouldyoudo",
+    "#doctors",
+    "#clinic",
+    "#pricing",
+    "#businessstory",
+    "#aravind"
+  ],
+  "sources": [
+    {
+      "title": "Aravind Eye Care System: Our story",
+      "url": "https://www.aravind.org/our-story/",
+      "claims": "Founded 1976 by Dr G Venkataswamy as an eleven-bed hospital; 50% of patients get services free or at steeply subsidised rates; same high-quality care regardless of economic status; financially self-sustainable; high volume gives economies of scale."
+    },
+    {
+      "title": "NPR: India eye care center finds middle way to capitalism (2011)",
+      "url": "https://www.npr.org/2011/11/29/142526263/india-eye-care-center-finds-middle-way-to-capitalism",
+      "claims": "Founded 1976 with 11 beds; paying patients at market rates fund free and subsidised surgeries; nearly half of surgeries free; efficiency lowers average cost; quality not sacrificed; about 2,000 patients screened a day at the Madurai hospital."
+    }
+  ],
+  "_fact_check_notes": "aravind.org and NPR (both opened 2026-12-23) agree on: Dr G Venkataswamy, 1976, 11 beds; paying patients fund free/subsidised care; about half of patients/surgeries free or subsidised; quality not compromised; efficiency and volume cut cost per operation. Softened to 'karib aadhe' (aravind.org says 50% free or steeply subsidised; NPR says nearly half of surgeries free). 'Khud kharcha nikaal leti hai' = financially self-sustainable (aravind.org). 'Roz hazaaron mareez' rests on NPR's about 2,000 screened a day at one hospital. Dropped as single-source: the founder retiring at 58, 4 medical officers, surgery counts. The 1-slot-a-week step is the reel's suggestion, not Aravind's rule, and the reel says a small clinic lacks Aravind's volume. Dr Meera is a made-up example. Scores: usefulness 4, story pull 4, visuals 3, verifiability 5. Relevance 4 (customers, income, growth): an owner decides whether to set a fixed reduced-fee slot funded by full-fee clients, after covering costs."
+}
