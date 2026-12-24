@@ -1,4 +1,4 @@
-name: Render 24-26 Dec without sending, and listen (temporary)
+name: Render 24-27 Dec without sending, and listen (temporary)
 on:
   push:
     branches: [claude/project-thread-xw1vxf]
@@ -12,8 +12,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 1
-      matrix: { day: ['2026-12-24', '2026-12-25', '2026-12-26'] }
+      matrix: { day: ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27'] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
