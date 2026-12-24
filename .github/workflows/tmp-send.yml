@@ -1,0 +1,31 @@
+name: Send 24-27 Dec reels to Telegram (temporary)
+on:
+  push:
+    branches: [claude/project-thread-xw1vxf]
+    paths: [".github/workflows/tmp-send.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix: { day: ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27'] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: "fixed-${{ matrix.day }}", path: work, run-id: 51623355021, github-token: "${{ github.token }}" }
+      # The usual name, so the daily render sees the reel as done and the post job picks this copy.
+      - uses: actions/upload-artifact@v4
+        with: { name: "reel-${{ matrix.day }}", path: work, retention-days: 4 }
+      - name: Send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          cp specs/${{ matrix.day }}.json work/spec.json
+          ls -la work
+          for i in 1 2 3; do python3 pipeline/deliver.py work && exit 0; sleep 20; done; exit 1
