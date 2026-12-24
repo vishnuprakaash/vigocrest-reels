@@ -21,10 +21,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from plan import TOKEN  # noqa: E402
 
 SR = 24000
-# Kept short and phrased as a director's note ending in a colon: on 2026-12-16 a long instruction block
-# ("Read this like ... Read aloud exactly this script, nothing else:") was spoken aloud as the first 18 s of the reel.
-STYLE_EN = "In a warm, confident Indian English storyteller voice, at a medium pace, say"
-STYLE_HI = "In a friendly Hinglish storyteller voice from Delhi, mixing Hindi and English naturally, at a medium pace, say"
+# Gemini TTS reads its text input as a verbatim transcript, so a style note put there gets spoken in the reel
+# (16, 20, 21 and 24 Dec 2026). Only the script is ever sent; the voice (REEL_VOICE) sets the tone.
 TTS_MODELS = [m for m in [os.environ.get("TTS_MODEL", "")] if m] + [
     "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 
@@ -96,7 +94,7 @@ def _decode(data):
     return a
 
 
-def gemini_take(text, style, voice):
+def gemini_take(text, voice):
     from google import genai
     from google.genai import types
     c = genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip(), http_options=types.HttpOptions(api_version="v1beta"))
@@ -113,7 +111,7 @@ def gemini_take(text, style, voice):
         for attempt in range(3):
             try:
                 r = c.models.generate_content(
-                    model=model, contents=f"{style}:\n\n{text}" if style else text,
+                    model=model, contents=text,
                     config=types.GenerateContentConfig(response_modalities=["AUDIO"], speech_config=types.SpeechConfig(
                         voice_config=types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice)))))
                 print(f"Gemini TTS: {model}, voice {voice}")
@@ -191,14 +189,14 @@ def tempo(a, f):
 _WM = {}
 
 
-def whisper_words(audio, hinglish, offset=0.0, vad=False):
+def whisper_words(audio, hinglish, offset=0.0, vad=False, language=None):
     from faster_whisper import WhisperModel
     name = os.environ.get("WHISPER_MODEL") or ("small" if hinglish else "base.en")
     if name not in _WM:
         _WM[name] = WhisperModel(name, device="cpu", compute_type="int8")
     a16 = np.interp(np.linspace(0, len(audio) - 1, int(len(audio) * 16000 / SR)), np.arange(len(audio)), audio).astype(np.float32)
     segs, _ = _WM[name].transcribe(a16, word_timestamps=True, beam_size=5, vad_filter=vad, condition_on_previous_text=False,
-                                   language="hi" if hinglish else "en")
+                                   language=language or ("hi" if hinglish else "en"))
     return [(w.word.strip(), w.start + offset, w.end + offset) for s in segs for w in (s.words or [])]
 
 
@@ -377,18 +375,30 @@ _PROMPT_ONLY = ("read this like warm confident indian storyteller telling friend
                 "mixing naturally voice")
 
 
+# Words of a voice direction that a business script hardly ever uses. Used on the English listen below.
+_DIRECTION = set("storyteller storytelling narrator narrate voice accent hinglish mixing naturally pace medium warm "
+                 "confident friendly aloud script tone".split())
+
+
+def english_leak(audio, script):
+    """Hinglish takes are transcribed as Hindi, which garbles or drops English instructions, so the start is also
+    transcribed as English. -> direction words heard there that are not in the script."""
+    heard = {norm(w) for w, _, _ in whisper_words(audio[:20 * SR], True, language="en")}
+    return sorted((heard & _DIRECTION) - set(script))
+
+
 def _ph(ws):
     return [phon(norm(w)) for w in ws]
 
 
-def check_take(audio, lines, hinglish, style):
+def check_take(audio, lines, hinglish):
     """Listen to a TTS take before it is used. Cuts anything spoken before the hook (e.g. the style note read aloud),
     then checks that no prompt words remain, the hook is there and enough of the script is heard.
     -> (audio, report dict with ok + reason)."""
     ww = whisper_words(audio, hinglish)
     script = [norm(w) for t in (tokens(l, hinglish)[1] for l in lines) for w in t.split()]
     sph = set(_ph(script))
-    prompt_words = set(_ph((_PROMPT_ONLY + " " + (style or "")).split())) - sph - {"_"}
+    prompt_words = set(_ph(_PROMPT_ONLY.split())) - sph - {"_"}
     prompt_words = {w for w in prompt_words if len(w) >= 3}
     hook = [norm(w) for w in tokens(lines[0], hinglish)[1].split()][:6]
     early = [x for x in ww if x[1] < 30.0]  # the hook is near the start; don't match its words later in the script
@@ -407,17 +417,20 @@ def check_take(audio, lines, hinglish, style):
         audio = audio[int(cut * SR):]
         ww = [(w, s - cut, e - cut) for w, s, e in ww[start:]]
     leaked = [w for w, _, _ in ww if phon(norm(w)) in prompt_words]
+    english = english_leak(audio, script) if hinglish else []
     keys = [k for k in script if k]
     _, matched = align(keys, ww, len(audio) / SR)
     cover = matched / max(1, len(keys))
     need = 0.55 if hinglish else 0.8
     rep = {"cut_lead_s": round(cut, 2), "hook_found": start is not None, "heard": round(cover, 2),
-           "prompt_words": leaked[:12], "heard_start": " ".join(w for w, _, _ in ww[:12])}
+           "prompt_words": (leaked + english)[:12], "heard_start": " ".join(w for w, _, _ in ww[:12])}
     why = []
     if start is None and not hinglish:  # Hinglish whisper spells too loosely to insist on this
         why.append("hook not heard at the start")
     if len(leaked) >= 3:
         why.append(f"instruction words spoken: {' '.join(leaked[:8])}")
+    if len(english) >= 2:
+        why.append(f"English instructions spoken at the start: {' '.join(english)}")
     if cover < need:
         why.append(f"only {cover:.0%} of the script heard (need {need:.0%})")
     rep["ok"], rep["reason"] = not why, "; ".join(why)
@@ -444,19 +457,17 @@ def main():
         engine = "reused"
         print(f"reusing voice from {reuse}")
     elif engine == "gemini" and os.environ.get("GEMINI_API_KEY", "").strip():
-        style = STYLE_HI if hinglish else STYLE_EN
-        # one normal try, and only if that take fails the check, one more with no style note at all (no quota spent otherwise)
-        for attempt, st in enumerate((style, None)):
+        for attempt in range(2):  # a second request only if the first take fails the check
             try:
-                take = trim(gemini_take("\n".join(voice_texts), st, os.environ.get("REEL_VOICE", "Charon")))
+                take = trim(gemini_take("\n".join(voice_texts), os.environ.get("REEL_VOICE", "Charon")))
             except Exception as e:
                 print(f"Gemini TTS unavailable ({str(e)[:200]}); using the free local voice instead")
                 break
-            take, check = check_take(take, lines, hinglish, st)
+            take, check = check_take(take, lines, hinglish)
             if check["ok"]:
                 audio = take
                 break
-            print(f"Gemini take {attempt + 1} failed the voice check; " + ("retrying without a style note" if st else "using the free local voice"))
+            print(f"Gemini take {attempt + 1} failed the voice check; " + ("using the free local voice" if attempt else "trying once more"))
     if audio is None:
         engine = "indic"
         tts = Indic(hinglish)
@@ -465,7 +476,7 @@ def main():
             parts += [trim(tts.say(t, i)), np.zeros(int(0.35 * SR), np.float32)]
             print(f"voiced line {i}: {t}", flush=True)
         audio = np.concatenate(parts)
-        check = dict(check_take(audio, lines, hinglish, None)[1], engine="indic")
+        check = dict(check_take(audio, lines, hinglish)[1], engine="indic")
     f = 1.0
     if engine != "reused":
         audio = np.concatenate([np.zeros(int(0.2 * SR), np.float32), audio])
