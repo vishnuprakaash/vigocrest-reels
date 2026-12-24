@@ -1,4 +1,4 @@
-name: Render 24 Dec without sending, and listen (temporary)
+name: Render 24-26 Dec without sending, and listen (temporary)
 on:
   push:
     branches: [claude/project-thread-xw1vxf]
@@ -10,21 +10,29 @@ jobs:
   go:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: { day: ['2026-12-24', '2026-12-25', '2026-12-26'] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - uses: actions/setup-node@v4
         with: { node-version: "20", cache: npm, cache-dependency-path: studio/package-lock.json }
-      - uses: actions/download-artifact@v4
-        with: { name: reel-2026-12-24, path: old, run-id: 51529668261, github-token: "${{ github.token }}" }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q -r requirements.txt
           cd studio && npm ci --no-audit --no-fund && npx remotion browser ensure
       - uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: whisper-base-en-small-v1 }
+      - name: Fetch old take
+        if: matrix.day == '2026-12-24'
+        uses: actions/download-artifact@v4
+        with: { name: reel-2026-12-24, path: old, run-id: 51529668261, github-token: "${{ github.token }}" }
       - name: Old take
+        if: matrix.day == '2026-12-24'
+        continue-on-error: true
         run: |
           python .tmp/listen.py old/voice.wav
           cd pipeline && python -c "
@@ -35,18 +43,18 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           REEL_VOICE: ${{ vars.REEL_VOICE || 'Charon' }}
-        run: python pipeline/make_reel.py specs/2026-12-24.json
+        run: python pipeline/make_reel.py specs/${{ matrix.day }}.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-2026-12-24
+          name: fixed-${{ matrix.day }}
           path: |
-            out/2026-12-24/reel.mp4
-            out/2026-12-24/cover.png
-            out/2026-12-24/plan.json
-            out/2026-12-24/timing.json
-            out/2026-12-24/voice.wav
-            out/2026-12-24/qa/sheet.jpg
+            out/${{ matrix.day }}/reel.mp4
+            out/${{ matrix.day }}/cover.png
+            out/${{ matrix.day }}/plan.json
+            out/${{ matrix.day }}/timing.json
+            out/${{ matrix.day }}/voice.wav
+            out/${{ matrix.day }}/qa/sheet.jpg
           retention-days: 3
       - name: Listen to the new take
-        run: python .tmp/listen.py out/2026-12-24/voice.wav; ffprobe -v error -show_entries format=duration out/2026-12-24/reel.mp4
+        run: python .tmp/listen.py out/${{ matrix.day }}/voice.wav; ffprobe -v error -show_entries format=duration out/${{ matrix.day }}/reel.mp4
