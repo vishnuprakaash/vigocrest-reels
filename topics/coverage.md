@@ -2,19 +2,19 @@
 
 Generated 2026-12-27 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **17**. Queue: **27** topics (0 fully checked).
+Reels made: **18**. Queue: **26** topics (0 fully checked).
 
 ## Segments
 
 | Segment | Reels | Days since last | Queued |
 |---|---|---|---|
-| Shops and retail | 4 | 1 | 10 |
+| Shops and retail | 4 | 1 | 9 |
 | Food and beverage | 3 | 2 | 7 |
-| Home businesses | 3 | 2 | 2 |
+| Home businesses | 4 | 2 | 2 |
 | Local services | 2 | 1 | 11 |
 | Professionals | 2 | 1 | 4 |
 | Freelancers and solo | 2 | 4 | 8 |
-| Small manufacturers and traders | 1 | 1 | 9 |
+| Small manufacturers and traders | 1 | 1 | 8 |
 
 ## Pillars
 
@@ -25,12 +25,13 @@ Reels made: **17**. Queue: **27** topics (0 fully checked).
 | The ₹10 business math | 2 | 6 |
 | Business tips and tricks | 4 | 1 |
 | What would you do? | 2 | 4 |
-| How giants fell | 0 | 6 |
+| How giants fell | 1 | 5 |
 
 ## Last 14 reels
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-30 | giants | home | hinglish | Nokia number one thi, phir der se badli |  |
 | 2026-12-29 | tips | fnb | hinglish | Zomato ka pehla menu: bas scanned photos |  |
 | 2026-12-28 | story | freelancers | hinglish | Purani photos, naya business: ImagesBazaar |  |
 | 2026-12-27 | money | shops | hinglish | UPI par 0.4% charge? Abhi ruka hua hai |  |
@@ -44,4 +45,3 @@ Reels made: **17**. Queue: **27** topics (0 fully checked).
 | 2026-12-20 | story | home | hinglish | ₹80, 7 women and one rule: the Lijjat papad story |  |
 | 2026-12-18 | wwyd | fnb | hinglish | Burn ₹320 crore of your own stock? The Maggi recall |  |
 | 2026-12-17 | tips | shops | hinglish | 5 empty sachets, 1 free: the Chik shampoo trick |  |
-| 2026-12-16 | math | professionals | en | Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees |  |

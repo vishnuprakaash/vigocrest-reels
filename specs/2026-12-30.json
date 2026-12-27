@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-30",
+ "title": "Nokia number one thi, phir der se badli",
+ "topic_id": "nokia-sold",
+ "pillar": "giants",
+ "segment": "home",
+ "segments": [
+  "home",
+  "shops",
+  "makers"
+ ],
+ "language": "hinglish",
+ "music": "cinematic-min",
+ "lines": [
+  {
+   "voice": "दुनिया की नंबर वन phone company कहाँ गई?",
+   "caption": "Duniya ki number one phone company kahan gayi?"
+  },
+  {
+   "voice": "अगर आप घर से बेचती या बनाती हैं, तो ये कहानी आपके सबसे चलते product के बारे में है।",
+   "caption": "Agar aap ghar se bechti ya banati hain, toh ye kahani aapke sabse chalte product ke baare mein hai."
+  },
+  {
+   "voice": "उन्नीस सौ अट्ठानवे में Nokia दुनिया की सबसे बड़ी mobile phone company बन गई।",
+   "caption": "1998 mein Nokia duniya ki sabse badi mobile phone company ban gayi."
+  },
+  {
+   "voice": "फिर दो हज़ार सात में Apple ने iPhone launch किया।",
+   "caption": "Phir 2007 mein Apple ne iPhone launch kiya."
+  },
+  {
+   "voice": "लोग touchscreen और apps की तरफ़ जाने लगे।",
+   "caption": "Log touchscreen aur apps ki taraf jaane lage."
+  },
+  {
+   "voice": "Nokia अपने पुराने Symbian software से बहुत देर तक चिपकी रही।",
+   "caption": "Nokia apne purane Symbian software se bahut der tak chipki rahi."
+  },
+  {
+   "voice": "और जब बदली, तो Android की जगह Microsoft का Windows Phone चुना।",
+   "caption": "Aur jab badli, toh Android ki jagah Microsoft ka Windows Phone chuna."
+  },
+  {
+   "voice": "नतीजा: दो हज़ार तेरह में Nokia ने अपना phone business Microsoft को बेच दिया।",
+   "caption": "Nateeja: 2013 mein Nokia ne apna phone business Microsoft ko bech diya."
+  },
+  {
+   "voice": "क़ीमत थी पाँच पॉइंट चार चार billion euro, जिसमें patents का license भी शामिल था।",
+   "caption": "Keemat thi €5.44 billion, jisme patents ka license bhi shamil tha."
+  },
+  {
+   "voice": "क़रीब बत्तीस हज़ार कर्मचारियों को Microsoft में जाना था।",
+   "caption": "Kareeb 32,000 karmchariyon ko Microsoft mein jaana tha."
+  },
+  {
+   "voice": "ग़लती ये नहीं थी कि Nokia के पास phone अच्छे नहीं थे। ग़लती ये थी कि बदलते customer के साथ वो देर से बदली।",
+   "caption": "Galti ye nahi thi ki Nokia ke paas phone achhe nahi the. Galti ye thi ki badalte customer ke saath woh der se badli."
+  },
+  {
+   "voice": "अब मान लीजिए, ये हैं प्रिया, एक home baker। उनका सबसे चलता product है plain cake।",
+   "caption": "Ab maan lijiye, ye hain Priya, ek home baker. Unka sabse chalta product hai plain cake."
+  },
+  {
+   "voice": "पर आख़िरी दस orders में लोग eggless और sugar-free माँग रहे हैं।",
+   "caption": "Par aakhiri 10 orders mein log eggless aur sugar-free maang rahe hain."
+  },
+  {
+   "voice": "तो आज अपने पिछले दस customers से पूछिए: अब आपको क्या चाहिए?",
+   "caption": "Toh aaj apne pichhle 10 customers se poochhiye: ab aapko kya chahiye?"
+  },
+  {
+   "voice": "फिर उस नई चीज़ का छोटा batch बनाकर बेचिए, पुराने product के गिरने से पहले।",
+   "caption": "Phir us nayi cheez ka chhota batch banakar bechiye, purane product ke girne se pehle."
+  },
+  {
+   "voice": "और ये बात किसी घर से काम करने वाले दोस्त को भेजिए।",
+   "caption": "Aur ye baat kisi ghar se kaam karne wale dost ko bhejiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "oldphone",
+   "label": "NO. 1",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "question",
+     "label": "",
+     "at": "kahan"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "character",
+   "who": "priya",
+   "expression": "thinking",
+   "gesture": "chin",
+   "bubble": "Mera best seller",
+   "bubble_at": "chalte"
+  },
+  {
+   "from_line": 2,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "1998",
+     "label": "Number one",
+     "icon": "trophy",
+     "at": "1998",
+     "tone": "up"
+    },
+    {
+     "year": "2007",
+     "label": "iPhone aaya",
+     "icon": "phone",
+     "at": "2007",
+     "tone": "down"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Purana",
+    "icon": "oldphone",
+    "value": "Symbian"
+   },
+   "right": {
+    "label": "Naya",
+    "icon": "phone",
+    "value": "Touchscreen apps"
+   }
+  },
+  {
+   "from_line": 6,
+   "kind": "object",
+   "item": "phone",
+   "label": "NAYA OS",
+   "action": "spin"
+  },
+  {
+   "from_line": 7,
+   "kind": "headline",
+   "paper": "THE MARKET DAILY",
+   "date": "3 SEPTEMBER 2013",
+   "text": "Phone business Microsoft ko bika",
+   "icon": "phone",
+   "tone": "loss"
+  },
+  {
+   "from_line": 8,
+   "kind": "object",
+   "item": "coin",
+   "label": "€5.44 bn",
+   "sub": "patents ke saath",
+   "action": "slam"
+  },
+  {
+   "from_line": 9,
+   "kind": "counter",
+   "from": 0,
+   "to": 32000,
+   "prefix": "",
+   "suffix": "",
+   "label": "karmchari",
+   "at": "32,000",
+   "duration": 1.6,
+   "tone": "neutral"
+  },
+  {
+   "from_line": 10,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Phone",
+    "icon": "check",
+    "value": "Achhe the"
+   },
+   "right": {
+    "label": "Badlav",
+    "icon": "clock",
+    "value": "Der se"
+   }
+  },
+  {
+   "from_line": 11,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "time": "day",
+   "sign": "PRIYA BAKES",
+   "characters": [
+    {
+     "who": "priya",
+     "x": 33,
+     "expression": "confident",
+     "gesture": "point",
+     "at": "Priya"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 72,
+     "label": "PLAIN CAKE",
+     "at": "plain"
+    }
+   ]
+  },
+  {
+   "from_line": 13,
+   "kind": "character",
+   "who": "priya",
+   "expression": "thinking",
+   "gesture": "wave",
+   "bubble": "Ab kya chahiye?",
+   "bubble_at": "kya"
+  },
+  {
+   "from_line": 14,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "time": "day",
+   "sign": "PRIYA BAKES",
+   "characters": [
+    {
+     "who": "priya",
+     "x": 33,
+     "expression": "happy",
+     "gesture": "cheer",
+     "at": "Phir"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 72,
+     "label": "CHHOTA BATCH",
+     "at": "chhota"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Nokia der se badli",
+  "key": "der",
+  "key_color": "red",
+  "item": "oldphone",
+  "item_label": "NO. 1",
+  "who": null,
+  "expression": "worried",
+  "stamp": null,
+  "bg": "forest",
+  "tag": "GIANTS KAISE GIRE"
+ },
+ "caption": "Nokia 1998 mein duniya ki sabse badi mobile phone company thi, par touchscreen ke daur mein purane software se chipki rahi. 2013 mein usne apna phone business Microsoft ko bech diya. Priya ek example hai, asli case nahi. Aapke sabse chalte product ke baad customers ab kya maang rahe hain? Save karo aur kisi ghar se kaam karne wale dost ko bhejo.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#homebusiness",
+  "#homebaker",
+  "#nokia",
+  "#businesslessons",
+  "#giantsfall",
+  "#businessstory"
+ ],
+ "sources": [
+  {
+   "title": "Microsoft News: Microsoft to acquire Nokia's devices & services business (3 Sep 2013)",
+   "url": "https://news.microsoft.com/source/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/",
+   "claims": "Announced 3 Sep 2013; EUR 3.79bn business + EUR 1.65bn patent license = EUR 5.44bn in cash; about 32,000 people expected to transfer."
+  },
+  {
+   "title": "Irish Times: Nokia timeline",
+   "url": "https://www.irishtimes.com/business/technology/nokia-timeline-1.1514981",
+   "claims": "Nokia became world leader in mobile phones in 1998; Apple launched iPhone in 2007; Microsoft bought handset business for EUR 5.44bn."
+  },
+  {
+   "title": "CNN Money: Nokia overtakes Motorola (8 Feb 1999)",
+   "url": "https://money.cnn.com/1999/02/08/europe/nokia/",
+   "claims": "1998: Nokia passed Motorola to become global market leader (Gartner Dataquest)."
+  },
+  {
+   "title": "TechCrunch: Nokia's $7.2BN Devices & Services exit",
+   "url": "https://techcrunch.com/?p=870934",
+   "claims": "Nokia failed to move quickly enough, hung on to Symbian too long, and chose Windows Phone over Android."
+  }
+ ],
+ "_fact_check_notes": "Price/date/people: Microsoft press release + Irish Times (EUR 5.44bn). Leader since 1998 and iPhone 2007: Irish Times; 1998 leadership also confirmed by CNN Money (Feb 1999, Gartner/Dataquest: Nokia passed Motorola, 22.9% share). Symbian too long / Windows Phone over Android: TechCrunch (2013 analysis), phrased as fact about the choice, not as a verdict that Android would have saved it. Dropped the dollar price and any market-share percentage. 32,000 is the number expected to transfer at closing, said as 'jaana tha'. Priya's orders are an illustrative example, stated as such in the caption. Relevance 3 (customers, growth): ask recent customers what they now want and test a small batch before the old product slows. Scores: usefulness 3, story pull 4, visual 4, verifiability 4."
+}
