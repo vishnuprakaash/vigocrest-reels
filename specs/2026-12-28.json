@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-28",
+ "title": "Purani photos, naya business: ImagesBazaar",
+ "topic_id": "imagesbazaar-reuse-portfolio",
+ "pillar": "story",
+ "segment": "freelancers",
+ "segments": [
+  "freelancers",
+  "makers",
+  "services"
+ ],
+ "language": "hinglish",
+ "music": "docu-pluck",
+ "lines": [
+  {
+   "voice": "पुरानी photos से बना नया business।",
+   "caption": "Purani photos se bana naya business."
+  },
+  {
+   "voice": "अगर आप freelancer हैं, तो आपके folder में भी ऐसा काम पड़ा होगा, जो एक बार बिका और फिर सो गया।",
+   "caption": "Agar aap freelancer hain, toh aapke folder mein bhi aisa kaam pada hoga, jo ek baar bika aur phir so gaya."
+  },
+  {
+   "voice": "ये हैं संदीप माहेश्वरी। वो एक photographer थे, और models के portfolio की photos खींचते थे।",
+   "caption": "Ye hain Sandeep Maheshwari. Woh ek photographer the, aur models ke portfolio ki photos khinchte the."
+  },
+  {
+   "voice": "एक shoot, एक client, बस।",
+   "caption": "Ek shoot, ek client, bas."
+  },
+  {
+   "voice": "फिर, उनके अपने बयान के मुताबिक़, ad agencies पूछने लगीं: क्या हम ये photos अपने campaign में इस्तेमाल कर सकते हैं?",
+   "caption": "Phir, unke apne bayan ke mutabiq, ad agencies poochne lagin: kya hum ye photos apne campaign mein istemal kar sakte hain?"
+  },
+  {
+   "voice": "संदीप ने सोचा: मेरे पास तो ऐसी हज़ारों photos पहले से रखी हैं।",
+   "caption": "Sandeep ne socha: mere paas toh aisi hazaron photos pehle se rakhi hain."
+  },
+  {
+   "voice": "उन्होंने market देखी। उनके मुताबिक़, भारतीय चेहरों वाली photos कोई बेच ही नहीं रहा था।",
+   "caption": "Unhone market dekhi. Unke mutabiq, Indian chehron wali photos koi bech hi nahi raha tha."
+  },
+  {
+   "voice": "तो दो हज़ार छह में उन्होंने ImagesBazaar शुरू किया, जहाँ वही photos बार-बार बिक सकती थीं।",
+   "caption": "Toh 2006 mein unhone ImagesBazaar shuru kiya, jahan wahi photos baar-baar bik sakti thin."
+  },
+  {
+   "voice": "शुरुआत में library में बस कुछ हज़ार photos थीं।",
+   "caption": "Shuruaat mein library mein bas kuch hazaar photos thin."
+  },
+  {
+   "voice": "दो हज़ार दस तक वो सात लाख से ज़्यादा photos की हो गई।",
+   "caption": "2010 tak woh 7 lakh se zyada photos ki ho gayi."
+  },
+  {
+   "voice": "छह हज़ार से ज़्यादा customers थे, बयालीस से ज़्यादा देशों में।",
+   "caption": "6,000 se zyada customers the, 42 se zyada deshon mein."
+  },
+  {
+   "voice": "यानी जो photos एक client के लिए खिंचीं, वही अब हज़ारों customers के काम आ रही थीं।",
+   "caption": "Yaani jo photos ek client ke liye khinchin, wahi ab hazaron customers ke kaam aa rahi thin."
+  },
+  {
+   "voice": "सबक़ ये है: जो काम आपने एक client के लिए बनाया, उसे दोबारा बेचने का तरीक़ा सोचिए। Designer हैं, तो templates। Writer हैं, तो ready drafts।",
+   "caption": "Sabaq ye hai: jo kaam aapne ek client ke liye banaya, use dobara bechne ka tareeka sochiye. Designer hain, toh templates. Writer hain, toh ready drafts."
+  },
+  {
+   "voice": "बस पहले पुराना agreement देख लीजिए, कि उस काम के rights किसके पास हैं।",
+   "caption": "Bas pehle purana agreement dekh lijiye, ki us kaam ke rights kiske paas hain."
+  },
+  {
+   "voice": "तो आज अपना पुराना folder खोलिए, एक चीज़ चुनिए, और ये बात किसी freelancer दोस्त को भेजिए।",
+   "caption": "Toh aaj apna purana folder kholiye, ek cheez chuniye, aur ye baat kisi freelancer dost ko bhejiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "camera",
+   "label": "PORTFOLIO",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "coin",
+     "label": "1 baar",
+     "at": "business"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "character",
+   "who": {
+    "name": "Neha",
+    "look": "young_woman",
+    "skin": "wheat",
+    "outfit": "maroon"
+   },
+   "expression": "thinking",
+   "gesture": "chin",
+   "bubble": "Purana kaam?",
+   "bubble_at": "folder",
+   "props": [
+    {
+     "type": "laptop",
+     "label": "FOLDER",
+     "at": "folder"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "diorama",
+   "setting": "office",
+   "time": "day",
+   "sign": "PHOTO STUDIO",
+   "characters": [
+    {
+     "who": {
+      "name": "Sandeep",
+      "look": "man",
+      "skin": "medium",
+      "outfit": "blue",
+      "glasses": true
+     },
+     "x": 35,
+     "expression": "neutral",
+     "gesture": "none",
+     "at": "Sandeep",
+     "change": [
+      {
+       "at": "client",
+       "expression": "thinking"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "camera",
+     "x": 72,
+     "label": "MODEL",
+     "at": "portfolio"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "question",
+   "label": "REUSE?",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "megaphone",
+     "label": "AGENCY",
+     "at": "agencies"
+    }
+   ]
+  },
+  {
+   "from_line": 6,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Videshi stock",
+    "icon": "cross",
+    "value": "Chehre kam"
+   },
+   "right": {
+    "label": "ImagesBazaar",
+    "icon": "check",
+    "value": "Apne chehre"
+   }
+  },
+  {
+   "from_line": 7,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "2006",
+     "label": "ImagesBazaar shuru",
+     "icon": "camera",
+     "at": "2006",
+     "tone": "up"
+    },
+    {
+     "year": "2010",
+     "label": "7 lakh+ photos",
+     "icon": "chart_up",
+     "at": "2010",
+     "tone": "up"
+    }
+   ]
+  },
+  {
+   "from_line": 9,
+   "kind": "counter",
+   "from": 0,
+   "to": 700000,
+   "prefix": "",
+   "suffix": "+",
+   "label": "photos",
+   "at": "lakh",
+   "duration": 1.8,
+   "tone": "gain"
+  },
+  {
+   "from_line": 10,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Delhi",
+     "label": "India",
+     "at": "customers"
+    }
+   ],
+   "route": false,
+   "spread": 40,
+   "spread_at": "deshon"
+  },
+  {
+   "from_line": 11,
+   "kind": "split",
+   "mode": "then_now",
+   "left": {
+    "label": "Pehle",
+    "icon": "person",
+    "value": "Ek client"
+   },
+   "right": {
+    "label": "Ab",
+    "icon": "chart_up",
+    "value": "Hazaron log"
+   }
+  },
+  {
+   "from_line": 12,
+   "kind": "object",
+   "item": "box",
+   "label": "PURANA KAAM",
+   "action": "float",
+   "extra": [
+    {
+     "item": "doc",
+     "label": "RIGHTS?",
+     "at": "agreement"
+    }
+   ]
+  },
+  {
+   "from_line": 14,
+   "kind": "character",
+   "who": {
+    "name": "Neha",
+    "look": "young_woman",
+    "skin": "wheat",
+    "outfit": "maroon"
+   },
+   "expression": "happy",
+   "gesture": "cheer",
+   "bubble": "Dost ko bhejo!",
+   "bubble_at": "bhejiye."
+  }
+ ],
+ "cover": {
+  "title": "Purani photos, naya business",
+  "key": "naya",
+  "key_color": "leaf",
+  "item": "camera",
+  "item_label": "PHOTOS",
+  "who": null,
+  "expression": "thinking",
+  "stamp": null,
+  "bg": "forest",
+  "tag": "KAHANI"
+ },
+ "caption": "Sandeep Maheshwari ki photos ek client ke liye khinchi gayi thin, phir wahi photos ImagesBazaar par baar-baar bikne lagin. Unke apne interview ke mutabiq, ad agencies ne hi unse puchha tha ki kya woh ye photos use kar sakti hain. Aap apne purane kaam ka kaun sa hissa dobara bech sakte hain? Save karo aur kisi freelancer dost ko bhejo.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#freelancer",
+  "#businessstory",
+  "#imagesbazaar",
+  "#photographer",
+  "#sidehustle",
+  "#freelanceindia"
+ ],
+ "sources": [
+  {
+   "title": "exchange4media: Sandeep Maheshwari, Founder & CEO, ImagesBazaar",
+   "url": "https://www.exchange4media.com/digital-news/bsandeep-maheshwarib-founder-ceo-imagesbazaar-86006.html",
+   "claims": "Shot model portfolio photos; ad agencies wanted to use them (his account); built a site from thousands of portfolio pictures; no one offered creative images with Indian faces (his account); launched Feb 2006; 6,000+ customers in 42+ countries."
+  },
+  {
+   "title": "YourStory: Sandeep Maheshwari (Apr 2010)",
+   "url": "https://yourstory.com/2010/04/sandeep-maheshwari",
+   "claims": "Fashion photographer; ImagesBazaar launched 2006 to buy and download Indian images; over 700,000 images; over 6000 customers in more than 42 countries."
+  }
+ ],
+ "_fact_check_notes": "2 sources agree: launch 2006, 700,000+ images by 2010, 6,000+ customers in 42+ countries, photographer background. Agencies asking to reuse photos and the 'no Indian faces' gap are from his own interview (exchange4media only), so both are said as 'unke mutabiq'. Launch library size differs by source (8,000 vs 16,000), so said 'kuch hazaar'. Figures are self-reported, 2010. Do not state they are current. Relevance 4 (customers, income, growth): repackage past client work into something resellable after checking rights. Scores: same-day usefulness 4, story pull 4, visual 3, verifiability 3. Neha is an illustrative character."
+}
