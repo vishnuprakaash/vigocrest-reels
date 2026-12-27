@@ -58,36 +58,6 @@
   }
  },
  {
-  "id": "zomato-scanned-menus",
-  "pillar": "tips",
-  "segments": [
-   "fnb",
-   "freelancers"
-  ],
-  "hook": "Zomato started with scanned menu cards",
-  "story": "In 2008 Foodiebay was just scanned Delhi menu cards with plain links and no search. Lesson: start ugly, start now.",
-  "sources": [
-   {
-    "title": "Entrepreneur India: The Zomato story",
-    "url": "https://india.entrepreneur.com/news-and-trends/from-featuring-scanned-restaurant-menu-cards-to-ipo-the/377361",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc",
-  "relevance": {
-   "score": 4,
-   "areas": [
-    "customers",
-    "growth"
-   ],
-   "angle": "Put a plain menu or price list online today instead of waiting for a perfect website or app."
-  }
- },
- {
   "id": "nykaa-at-49",
   "pillar": "tips",
   "segments": [

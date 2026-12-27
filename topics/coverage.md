@@ -2,18 +2,18 @@
 
 Generated 2026-12-27 from used.jsonl and queue.json. Do not edit by hand.
 
-Reels made: **16**. Queue: **28** topics (0 fully checked).
+Reels made: **17**. Queue: **27** topics (0 fully checked).
 
 ## Segments
 
 | Segment | Reels | Days since last | Queued |
 |---|---|---|---|
 | Shops and retail | 4 | 1 | 10 |
-| Food and beverage | 2 | 2 | 8 |
+| Food and beverage | 3 | 2 | 7 |
 | Home businesses | 3 | 2 | 2 |
 | Local services | 2 | 1 | 11 |
 | Professionals | 2 | 1 | 4 |
-| Freelancers and solo | 2 | 4 | 9 |
+| Freelancers and solo | 2 | 4 | 8 |
 | Small manufacturers and traders | 1 | 1 | 9 |
 
 ## Pillars
@@ -23,7 +23,7 @@ Reels made: **16**. Queue: **28** topics (0 fully checked).
 | Real business story | 5 | 1 |
 | Money mistake or success habit | 4 | 9 |
 | The ₹10 business math | 2 | 6 |
-| Business tips and tricks | 3 | 2 |
+| Business tips and tricks | 4 | 1 |
 | What would you do? | 2 | 4 |
 | How giants fell | 0 | 6 |
 
@@ -31,6 +31,7 @@ Reels made: **16**. Queue: **28** topics (0 fully checked).
 
 | Date | Pillar | Segment | Lang | Title | Link |
 |---|---|---|---|---|---|
+| 2026-12-29 | tips | fnb | hinglish | Zomato ka pehla menu: bas scanned photos |  |
 | 2026-12-28 | story | freelancers | hinglish | Purani photos, naya business: ImagesBazaar |  |
 | 2026-12-27 | money | shops | hinglish | UPI par 0.4% charge? Abhi ruka hua hai |  |
 | 2026-12-26 | tips | home | hinglish | Ghar ke aangan se McDonald's ke buns tak: Cremica ki kahani |  |
@@ -44,4 +45,3 @@ Reels made: **16**. Queue: **28** topics (0 fully checked).
 | 2026-12-18 | wwyd | fnb | hinglish | Burn ₹320 crore of your own stock? The Maggi recall |  |
 | 2026-12-17 | tips | shops | hinglish | 5 empty sachets, 1 free: the Chik shampoo trick |  |
 | 2026-12-16 | math | professionals | en | Billed ₹1 lakh, got ₹90,000: the 10% TDS on professional fees |  |
-| 2026-12-15 | money | home | hinglish | Udyam registration is free: never pay an agent |  |

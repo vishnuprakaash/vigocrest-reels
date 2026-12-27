@@ -1,14 +1,14 @@
-# Zomato started with scanned menu cards
+# Zomato ka pehla menu: bas scanned photos
 
-Pillar: tips · Segments: fnb, freelancers
-
-In 2008 Foodiebay was just scanned Delhi menu cards with plain links and no search. Lesson: start ugly, start now.
+Pillar: tips · Segments: fnb, shops, freelancers · Checked 2026-12-27
 
 ## Sources
-
-1. [Entrepreneur India: The Zomato story](https://india.entrepreneur.com/news-and-trends/from-featuring-scanned-restaurant-menu-cards-to-ipo-the/377361) (opened 2026-12-13, concept doc)
-2. _Second independent source: added by the morning task before this topic is used._
+1. [Wharton: Menu and restaurant listing sites search for scale in India](https://knowledge.wharton.upenn.edu/article/menu-and-restaurant-listing-sites-search-for-scale-in-india/)
+2. [Entrepreneur India: scanned menu cards to IPO](https://india.entrepreneur.com/news-and-trends/from-featuring-scanned-restaurant-menu-cards-to-ipo-the/377361)
+3. [YourStory: Foodiebay to Zomato](https://yourstory.com/2021/07/zomato-ipo-foodiebay-deepinder-goyal-foodtech-unicorn/amp)
 
 ## Claims checked
-
-- _Filled in when the topic is used._
+- Wharton + Entrepreneur: 2008, Goyal and Chaddah, scanned actual menu cards, Delhi.
+- Entrepreneur + YourStory: Foodiebay renamed Zomato in 2010.
+- Wharton only (said 'kareeb'): about 50 menus, office intranet, colleagues' traffic.
+- Dropped as single-source: restaurants paying for ads (2009), 41,000 listings in 2012.

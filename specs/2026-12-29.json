@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-29",
+ "title": "Zomato ka pehla menu: bas scanned photos",
+ "topic_id": "zomato-scanned-menus",
+ "pillar": "tips",
+ "segment": "fnb",
+ "segments": [
+  "fnb",
+  "shops",
+  "freelancers"
+ ],
+ "language": "hinglish",
+ "music": "lofi-warm",
+ "lines": [
+  {
+   "voice": "Zomato की शुरुआत? Scanned menu cards।",
+   "caption": "Zomato ki shuruaat? Scanned menu cards."
+  },
+  {
+   "voice": "अगर आपका restaurant या cloud kitchen है, तो ये कहानी आज के आपके काम की है।",
+   "caption": "Agar aapka restaurant ya cloud kitchen hai, toh ye kahani aaj ke aapke kaam ki hai."
+  },
+  {
+   "voice": "दो हज़ार आठ में दीपिंदर गोयल और पंकज चड्ढा, दिल्ली की एक consulting firm में काम करते थे।",
+   "caption": "2008 mein Deepinder Goyal aur Pankaj Chaddah, Delhi ki ek consulting firm mein kaam karte the."
+  },
+  {
+   "voice": "वो पास के restaurants से खाना मँगाते थे, और office में उनके menu cards का एक पुलिंदा रखा रहता था।",
+   "caption": "Woh paas ke restaurants se khana mangate the, aur office mein unke menu cards ka ek pulinda rakha rehta tha."
+  },
+  {
+   "voice": "उन्हें लगा: ये menus तो online होने चाहिए।",
+   "caption": "Unhe laga: ye menus toh online hone chahiye."
+  },
+  {
+   "voice": "तो उन्होंने क़रीब पचास menu cards scan किए, और office की अपनी site पर डाल दिए।",
+   "caption": "Toh unhone kareeb 50 menu cards scan kiye, aur office ki apni site par daal diye."
+  },
+  {
+   "voice": "कोई standard format नहीं, कोई perfect design नहीं। बस असली menu cards की scanned photos।",
+   "caption": "Koi standard format nahi, koi perfect design nahi. Bas asli menu cards ki scanned photos."
+  },
+  {
+   "voice": "फिर बात बदली: उनके office के साथी उस site पर आने लगे।",
+   "caption": "Phir baat badli: unke office ke saathi us site par aane lage."
+  },
+  {
+   "voice": "इसी से उन्हें भरोसा हुआ कि ये सच में business बन सकता है।",
+   "caption": "Isi se unhe bharosa hua ki ye sach mein business ban sakta hai."
+  },
+  {
+   "voice": "उन्होंने उसे Foodiebay नाम से दिल्ली-NCR के restaurants तक फैलाया।",
+   "caption": "Unhone use Foodiebay naam se Delhi-NCR ke restaurants tak phailaya."
+  },
+  {
+   "voice": "और दो हज़ार दस में उसका नाम बदलकर Zomato हो गया।",
+   "caption": "Aur 2010 mein uska naam badalkar Zomato ho gaya."
+  },
+  {
+   "voice": "सबक़ ये है: आपके customer को आपका menu देखने के लिए perfect website नहीं चाहिए।",
+   "caption": "Sabaq ye hai: aapke customer ko aapka menu dekhne ke liye perfect website nahi chahiye."
+  },
+  {
+   "voice": "तो आज अपने menu card की साफ़ photos खींचिए, और उन्हें अपनी Google listing और WhatsApp पर डाल दीजिए।",
+   "caption": "Toh aaj apne menu card ki saaf photos khinchiye, aur unhe apni Google listing aur WhatsApp par daal dijiye."
+  },
+  {
+   "voice": "पहले सादा डालिए, बेहतर बनाना बाद में होता रहेगा।",
+   "caption": "Pehle saada daaliye, behtar banana baad mein hota rahega."
+  },
+  {
+   "voice": "और ये बात किसी restaurant वाले दोस्त को भेजिए।",
+   "caption": "Aur ye baat kisi restaurant wale dost ko bhejiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "receipt",
+   "label": "MENU CARD",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "printer",
+     "label": "SCAN",
+     "at": "Scanned"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "character",
+   "who": "ramesh",
+   "expression": "thinking",
+   "gesture": "chin",
+   "bubble": "Mera menu?",
+   "bubble_at": "restaurant"
+  },
+  {
+   "from_line": 2,
+   "kind": "diorama",
+   "setting": "office",
+   "time": "day",
+   "sign": "CONSULTING FIRM",
+   "characters": [
+    {
+     "who": {
+      "name": "Deepinder",
+      "look": "young_man",
+      "skin": "medium",
+      "outfit": "blue"
+     },
+     "x": 30,
+     "expression": "neutral",
+     "gesture": "none",
+     "at": "Deepinder"
+    },
+    {
+     "who": {
+      "name": "Pankaj",
+      "look": "young_man",
+      "skin": "wheat",
+      "outfit": "maroon",
+      "glasses": true
+     },
+     "x": 62,
+     "expression": "neutral",
+     "gesture": "none",
+     "at": "Pankaj"
+    }
+   ],
+   "props": [
+    {
+     "type": "receipt",
+     "x": 88,
+     "label": "MENU",
+     "at": "menu",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "printer",
+   "label": "SCAN",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "bulb",
+     "label": "",
+     "at": "online"
+    }
+   ]
+  },
+  {
+   "from_line": 5,
+   "kind": "counter",
+   "from": 0,
+   "to": 50,
+   "prefix": "",
+   "suffix": "",
+   "label": "menu cards",
+   "at": "50",
+   "duration": 1.5,
+   "tone": "neutral"
+  },
+  {
+   "from_line": 6,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Perfect site",
+    "icon": "clock",
+    "value": "Intezaar"
+   },
+   "right": {
+    "label": "Scanned menu",
+    "icon": "check",
+    "value": "Shuru"
+   }
+  },
+  {
+   "from_line": 7,
+   "kind": "character",
+   "who": {
+    "name": "Deepinder",
+    "look": "young_man",
+    "skin": "medium",
+    "outfit": "blue"
+   },
+   "expression": "happy",
+   "gesture": "cheer",
+   "bubble": "Log aa rahe hain!",
+   "bubble_at": "aane"
+  },
+  {
+   "from_line": 9,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "2008",
+     "label": "Scanned menus",
+     "icon": "receipt",
+     "at": "Foodiebay",
+     "tone": "up"
+    },
+    {
+     "year": "2010",
+     "label": "Zomato",
+     "icon": "star",
+     "at": "2010",
+     "tone": "up"
+    }
+   ]
+  },
+  {
+   "from_line": 11,
+   "kind": "object",
+   "item": "laptop",
+   "label": "PERFECT SITE?",
+   "action": "float",
+   "stamp": "ZAROORI NAHI",
+   "stamp_at": "nahi"
+  },
+  {
+   "from_line": 12,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "time": "day",
+   "sign": "RAMESH CATERERS",
+   "characters": [
+    {
+     "who": "ramesh",
+     "x": 33,
+     "expression": "confident",
+     "gesture": "point",
+     "at": "aaj"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "x": 72,
+     "label": "MENU",
+     "at": "Google"
+    }
+   ]
+  },
+  {
+   "from_line": 14,
+   "kind": "character",
+   "who": "ramesh",
+   "expression": "happy",
+   "gesture": "cheer",
+   "bubble": "Dost ko bhejo!",
+   "bubble_at": "bhejiye."
+  }
+ ],
+ "cover": {
+  "title": "Zomato shuru hua scan se",
+  "key": "scan",
+  "key_color": "leaf",
+  "item": "receipt",
+  "item_label": "MENU",
+  "who": null,
+  "expression": "thinking",
+  "stamp": null,
+  "bg": "cream",
+  "tag": "BUSINESS TIP"
+ },
+ "caption": "Zomato ki shuruaat ek perfect app se nahi, scanned menu cards se hui thi. Unke founders ne pehle apne office ke saathiyon ke liye bas kareeb 50 menus online daale. Aapka menu aaj online kahan hai? Save karo aur kisi restaurant wale dost ko bhejo.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#restaurantowner",
+  "#cloudkitchen",
+  "#zomato",
+  "#businesstips",
+  "#foodbusiness",
+  "#startupstory"
+ ],
+ "sources": [
+  {
+   "title": "Wharton: Menu and restaurant listing sites search for scale in India",
+   "url": "https://knowledge.wharton.upenn.edu/article/menu-and-restaurant-listing-sites-search-for-scale-in-india/",
+   "claims": "Goyal and Chaddah at Bain & Company in New Delhi; office cafe kept stapled menus; about 50 menu cards put online on an intranet site; colleagues' traffic convinced them; 2008; called Foodiebay.com; scanned actual menu cards; began in Delhi-NCR."
+  },
+  {
+   "title": "Entrepreneur India: From scanned menu cards to IPO, the Zomato story",
+   "url": "https://india.entrepreneur.com/news-and-trends/from-featuring-scanned-restaurant-menu-cards-to-ipo-the/377361",
+   "claims": "2008 Foodiebay by Deepinder Goyal and Pankaj Chaddah; Delhi; scanned menu cards; renamed Zomato in 2010."
+  },
+  {
+   "title": "YourStory: Zomato's evolution from Foodiebay",
+   "url": "https://yourstory.com/2021/07/zomato-ipo-foodiebay-deepinder-goyal-foodtech-unicorn/amp",
+   "claims": "Founded 2008 as Foodiebay, idea to put restaurant menus online; rebranded Zomato in 2010."
+  }
+ ],
+ "_fact_check_notes": "Confirmed by 2+: 2008, Foodiebay, Goyal and Chaddah, scanned menu cards, Delhi, rename to Zomato in 2010 (Entrepreneur + YourStory). About 50 menus, Bain/office intranet and colleague traffic: Wharton only, so said 'kareeb' and kept low-key; the firm is not named in the reel. Dropped: restaurants paying for ads in 2009 and 41,000 listings (single source). Practical advice (Google listing, WhatsApp) is the reel's own tip, not a sourced claim. Relevance 4 (customers, growth). Scores: usefulness 4, story pull 4, visual 3, verifiability 4. Ramesh is an illustrative character."
+}
