@@ -1,0 +1,363 @@
+{
+ "date": "2027-01-03",
+ "title": "Client payment late? Ye niyam yaad rakhiye",
+ "topic_id": "msme-payment-treds-2026",
+ "pillar": "money",
+ "segment": "freelancers",
+ "segments": [
+  "freelancers",
+  "services",
+  "makers"
+ ],
+ "language": "hinglish",
+ "music": "soft-pad",
+ "lines": [
+  {
+   "voice": "Client पैसे लटकाए, तो ब्याज लगता है!",
+   "caption": "Client paise latkaye, toh byaaj lagta hai!"
+  },
+  {
+   "voice": "मान लीजिए, नेहा एक freelance designer हैं। काम दे दिया, client ने मान भी लिया, पर पैसे नहीं आए।",
+   "caption": "Maan lijiye, Neha ek freelance designer hain. Kaam de diya, client ne maan bhi liya, par paise nahi aaye."
+  },
+  {
+   "voice": "हर बार वही जवाब: अगले महीने पक्का।",
+   "caption": "Har baar wahi jawab: agle mahine pakka."
+  },
+  {
+   "voice": "नेहा चुप रह जाती हैं, क्योंकि उन्हें लगता है कि छोटे काम वाले कुछ कर नहीं सकते।",
+   "caption": "Neha chup reh jaati hain, kyunki unhe lagta hai ki chhote kaam wale kuch kar nahi sakte."
+  },
+  {
+   "voice": "यही ग़लती है। भारत में micro और small business के लिए payment का क़ानून है, MSMED Act।",
+   "caption": "Yahi galti hai. India mein micro aur small business ke liye payment ka kanoon hai, MSMED Act."
+  },
+  {
+   "voice": "अगर लिखित में कुछ तय नहीं है, तो client को काम मानने के पंद्रह दिन के अंदर पैसे देने हैं।",
+   "caption": "Agar likhit mein kuch tay nahi hai, toh client ko kaam maanne ke 15 din ke andar paise dene hain."
+  },
+  {
+   "voice": "लिखित में तारीख़ तय है, तब भी पैंतालीस दिन से ज़्यादा नहीं।",
+   "caption": "Likhit mein tareekh tay hai, tab bhi 45 din se zyada nahi."
+  },
+  {
+   "voice": "और देर हुई, तो RBI के bank rate का तीन गुना ब्याज, जो हर महीने जुड़ता जाता है।",
+   "caption": "Aur der hui, toh RBI ke bank rate ka 3 guna byaaj, jo har mahine judta jaata hai."
+  },
+  {
+   "voice": "पर इसमें एक शर्त है, और ज़्यादातर लोग यहीं चूक जाते हैं।",
+   "caption": "Par isme ek shart hai, aur zyadatar log yahin chook jaate hain."
+  },
+  {
+   "voice": "आपका Udyam registration काम देने से पहले का होना चाहिए। बाद में कराया, तो पुराने bill पर मदद मिलना मुश्किल है।",
+   "caption": "Aapka Udyam registration kaam dene se pehle ka hona chahiye. Baad mein karaya, toh purane bill par madad milna mushkil hai."
+  },
+  {
+   "voice": "Registration सरकारी site पर मुफ़्त है। ये नियम सामान बनाने और service देने वालों के लिए है, सिर्फ़ trading वालों के लिए नहीं।",
+   "caption": "Registration sarkari site par muft hai. Ye niyam saamaan banane aur service dene walon ke liye hai, sirf trading walon ke liye nahi."
+  },
+  {
+   "voice": "फिर भी पैसे न आएँ, तो शिकायत सरकार के MSME ODR portal पर online होती है।",
+   "caption": "Phir bhi paise na aayein, toh shikayat sarkar ke MSME ODR portal par online hoti hai."
+  },
+  {
+   "voice": "पर बात वहाँ तक जाने से पहले, एक साफ़ invoice से ही शुरू होती है।",
+   "caption": "Par baat wahan tak jaane se pehle, ek saaf invoice se hi shuru hoti hai."
+  },
+  {
+   "voice": "तो आज दो काम कीजिए। Udyam number लीजिए, और हर invoice पर वो number और payment की तारीख़ लिखिए।",
+   "caption": "Toh aaj 2 kaam kijiye. Udyam number lijiye, aur har invoice par woh number aur payment ki tareekh likhiye."
+  },
+  {
+   "voice": "और ये उस दोस्त को भेजिए, जिसका payment अटका है।",
+   "caption": "Aur ye us dost ko bhejiye, jiska payment atka hai."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "receipt",
+   "label": "BILL",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "clock",
+     "label": "",
+     "at": "latkaye"
+    },
+    {
+     "item": "coin",
+     "label": "+",
+     "at": "byaaj"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "diorama",
+   "setting": "home",
+   "time": "day",
+   "sign": "NEHA DESIGNS",
+   "characters": [
+    {
+     "who": {
+      "name": "Neha",
+      "look": "young_woman",
+      "skin": "wheat",
+      "outfit": "maroon",
+      "glasses": true
+     },
+     "x": 35,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "Neha",
+     "change": [
+      {
+       "at": "par",
+       "expression": "worried",
+       "gesture": "none"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "laptop",
+     "x": 72,
+     "label": "DESIGN",
+     "at": "designer"
+    }
+   ]
+  },
+  {
+   "from_line": 2,
+   "kind": "character",
+   "who": {
+    "name": "Client",
+    "look": "man",
+    "skin": "medium",
+    "outfit": "blue",
+    "mustache": true
+   },
+   "expression": "confident",
+   "gesture": "shrug",
+   "bubble": "Agle mahine!",
+   "bubble_at": "agle"
+  },
+  {
+   "from_line": 3,
+   "kind": "diorama",
+   "setting": "home",
+   "time": "night",
+   "sign": "NEHA DESIGNS",
+   "characters": [
+    {
+     "who": {
+      "name": "Neha",
+      "look": "young_woman",
+      "skin": "wheat",
+      "outfit": "maroon",
+      "glasses": true
+     },
+     "x": 40,
+     "expression": "sad",
+     "gesture": "none",
+     "at": "Neha"
+    }
+   ],
+   "props": [
+    {
+     "type": "receipt",
+     "x": 74,
+     "label": "UNPAID",
+     "at": "chup"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "object",
+   "item": "doc",
+   "label": "MSMED",
+   "action": "slam",
+   "stamp": "KANOON",
+   "stamp_at": "kanoon"
+  },
+  {
+   "from_line": 5,
+   "kind": "chart",
+   "type": "bar",
+   "items": [
+    {
+     "label": "Likhit nahi",
+     "value": 15,
+     "display": "15 din",
+     "at": "15",
+     "tone": "gain"
+    },
+    {
+     "label": "Likhit hai",
+     "value": 45,
+     "display": "Max 45 din",
+     "at": "45",
+     "tone": "neutral"
+    }
+   ],
+   "highlight": 0
+  },
+  {
+   "from_line": 7,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Client",
+     "icon": "person"
+    },
+    {
+     "label": "Neha",
+     "icon": "cashbox",
+     "value": "3x byaaj",
+     "value_at": "byaaj",
+     "tone": "gain"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "RBI",
+     "item": "coin",
+     "count": 6,
+     "label": "BYAAJ"
+    }
+   ]
+  },
+  {
+   "from_line": 8,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Pehle Udyam",
+    "icon": "check",
+    "value": "Phir kaam"
+   },
+   "right": {
+    "label": "Pehle kaam",
+    "icon": "cross",
+    "value": "Phir Udyam"
+   }
+  },
+  {
+   "from_line": 10,
+   "kind": "object",
+   "item": "signboard",
+   "label": "UDYAM: MUFT",
+   "action": "float",
+   "extra": [
+    {
+     "item": "check",
+     "label": "",
+     "at": "service"
+    }
+   ]
+  },
+  {
+   "from_line": 11,
+   "kind": "character",
+   "who": {
+    "name": "Neha",
+    "look": "young_woman",
+    "skin": "wheat",
+    "outfit": "maroon",
+    "glasses": true
+   },
+   "expression": "confident",
+   "gesture": "point",
+   "bubble": "Online shikayat",
+   "bubble_at": "online",
+   "props": [
+    {
+     "type": "laptop",
+     "label": "ODR",
+     "at": "portal"
+    }
+   ]
+  },
+  {
+   "from_line": 12,
+   "kind": "object",
+   "item": "receipt",
+   "label": "INVOICE",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "calendar",
+     "label": "15",
+     "at": "tareekh"
+    }
+   ]
+  },
+  {
+   "from_line": 14,
+   "kind": "character",
+   "who": {
+    "name": "Neha",
+    "look": "young_woman",
+    "skin": "wheat",
+    "outfit": "maroon",
+    "glasses": true
+   },
+   "expression": "happy",
+   "gesture": "cheer",
+   "bubble": "Dost ko bhejo!",
+   "bubble_at": "bhejiye,"
+  }
+ ],
+ "cover": {
+  "title": "Client paise latkaye? Byaaj!",
+  "key": "Byaaj!",
+  "key_color": "red",
+  "item": "receipt",
+  "item_label": "UNPAID",
+  "who": null,
+  "expression": "angry",
+  "stamp": null,
+  "bg": "forest",
+  "tag": "PAISE KI GALTI"
+ },
+ "caption": "Micro aur small business ka payment kanoon ke hisaab se 15 din mein, ya likhit agreement ho toh zyada se zyada 45 din mein aana chahiye. Shart: Udyam registration kaam dene se pehle ka ho. Neha sirf ek example hai, aur ye legal salaah nahi hai, apne case ke liye CA ya vakeel se poochho. Kiska payment atka hai? Save karo aur use bhejo.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#freelancerindia",
+  "#msme",
+  "#udyam",
+  "#latepayment",
+  "#invoice",
+  "#paisekigalti"
+ ],
+ "sources": [
+  {
+   "title": "Ministry of MSME (RAMP): Delayed payments to micro and small enterprises",
+   "url": "https://ramp.msme.gov.in/ramp/sites/default/files/2026-05/msefc.pdf",
+   "claims": "Payment by the agreed date, at most 45 days from acceptance; compound interest with monthly rests at three times the RBI bank rate; Udyam-registered micro and small units in manufacturing and services only, not trading."
+  },
+  {
+   "title": "TaxGuru: MSME 45-day payment rule, a supplier's guide (13 Nov 2026)",
+   "url": "https://taxguru.in/income-tax/msme-45-day-payment-rule-suppliers-guide-recovering-overdue-dues.html",
+   "claims": "15 days without a written agreement, 45 days maximum with one; 3x bank rate; new claims go to the MSME ODR portal."
+  },
+  {
+   "title": "MSME ODR scheme guidelines (odr.msme.gov.in)",
+   "url": "https://odr.msme.gov.in/assets/pdf/MSE_Scheme_on_ODR_for_Delayed_Payment_Guidelines.pdf",
+   "claims": "Udyam-registered micro and small enterprises file online on the ODR portal."
+  },
+  {
+   "title": "TaxGuru: Udyam registration guide",
+   "url": "https://taxguru.in/?p=1104911",
+   "claims": "No government registration fee; delayed payment protection applies only to supplies made after registration."
+  }
+ ],
+ "_fact_check_notes": "45 days, 3x bank rate, monthly compounding, traders excluded: MSME ministry page + TaxGuru. 15 days without a written agreement: TaxGuru + BUSY's note on the 2026 amendment. ODR portal: ministry guidelines + TaxGuru. Udyam before supply: TaxGuru Udyam guide + BillBabu quoting the portal FAQ, said as 'mushkil', not impossible. The MSMED (Amendment) Act 2026 (assent 13 Aug 2026, being brought into force in parts) leaves the 45-day limit and the interest unchanged per BUSY and BillBabu. No rupee interest figure is given because the bank rate can change. Relevance 5 (income, compliance). Scores: usefulness 5, story pull 4, visual 4, verifiability 5."
+}

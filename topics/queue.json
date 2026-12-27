@@ -397,36 +397,6 @@
   }
  },
  {
-  "id": "zerodha-zero-brokerage",
-  "pillar": "wwyd",
-  "segments": [
-   "services",
-   "professionals"
-  ],
-  "hook": "Give your main product away free?",
-  "story": "In December 2015 Zerodha made equity delivery brokerage free for retail investors. What would you do?",
-  "sources": [
-   {
-    "title": "Zerodha: Going zero brokerage",
-    "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage",
-    "checked": "2026-12-13"
-   }
-  ],
-  "added": "2026-12-13",
-  "checked": "2026-12-13",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "concept doc",
-  "relevance": {
-   "score": 4,
-   "areas": [
-    "customers",
-    "income"
-   ],
-   "angle": "Consider which service could be free to bring customers in, and which one then has to pay for it."
-  }
- },
- {
   "id": "sudha-murty-10000",
   "pillar": "wwyd",
   "segments": [
@@ -683,36 +653,6 @@
   }
  },
  {
-  "id": "msme-payment-treds-2026",
-  "pillar": "money",
-  "segments": [
-   "makers",
-   "services"
-  ],
-  "hook": "MSME payment rules changed in 2026",
-  "story": "MSME payment rules and TReDS: 2026 amendments. one source seen; needs official MSME ministry confirmation",
-  "sources": [
-   {
-    "title": "MSME payment rules and TReDS: 2026 amendments",
-    "url": "https://themunim.com/blog/msme-new-rules-and-amendments/",
-    "checked": "2026-12-20"
-   }
-  ],
-  "added": "2026-12-20",
-  "checked": "2026-12-20",
-  "status": "needs_check",
-  "timely": false,
-  "origin": "https://themunim.com/blog/msme-new-rules-and-amendments/",
-  "relevance": {
-   "score": 5,
-   "areas": [
-    "income",
-    "compliance"
-   ],
-   "angle": "Use the payment-time rules or TReDS to get paid sooner by bigger buyers."
-  }
- },
- {
   "id": "gst-small-seller-nov-2026",
   "pillar": "money",
   "segments": [
@@ -742,5 +682,35 @@
    ],
    "angle": "Check whether selling online now needs a different registration or filing, once CBIC confirms it."
   }
+ },
+ {
+  "id": "dominos-30-min-guarantee",
+  "pillar": "tips",
+  "segments": [
+   "fnb",
+   "services"
+  ],
+  "hook": "30 minute mein nahi, toh muft",
+  "story": "Domino's India kept its 30 minutes or free promise by timing every step and leaving a buffer. Needs a second independent source for the numbers and current terms.",
+  "sources": [
+   {
+    "title": "Harvard Business School: Domino's India, 30 min or free",
+    "url": "https://d3.harvard.edu/platform-rctom/submission/dominos-india-30-min-or-free-creating-the-market/",
+    "checked": "2026-12-27"
+   }
+  ],
+  "relevance": {
+   "score": 4,
+   "areas": [
+    "customers",
+    "growth"
+   ],
+   "angle": "Make one promise you can measure, time each step, and keep a buffer before you advertise it."
+  },
+  "added": "2026-12-27",
+  "checked": "2026-12-27",
+  "status": "needs_check",
+  "timely": false,
+  "origin": "https://d3.harvard.edu/platform-rctom/submission/dominos-india-30-min-or-free-creating-the-market/"
  }
 ]

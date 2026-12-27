@@ -1,0 +1,350 @@
+{
+ "date": "2027-01-02",
+ "title": "Ek machine ne Tanishq ko bharosa dilaya",
+ "topic_id": "tanishq-karatmeter",
+ "pillar": "tips",
+ "segment": "makers",
+ "segments": [
+  "makers",
+  "shops",
+  "home"
+ ],
+ "language": "hinglish",
+ "music": "cinematic-min",
+ "lines": [
+  {
+   "voice": "एक machine ने लोगों का भरोसा जीता।",
+   "caption": "Ek machine ne logon ka bharosa jeeta."
+  },
+  {
+   "voice": "अगर आप कुछ बनाकर बेचते हैं, मसाला, साबुन या furniture, तो आप भी कहते होंगे: हमारी quality सबसे अच्छी है।",
+   "caption": "Agar aap kuch banakar bechte hain, masala, sabun ya furniture, toh aap bhi kehte honge: hamari quality sabse achhi hai."
+  },
+  {
+   "voice": "पर ये तो हर कोई कहता है। तो customer माने किसकी?",
+   "caption": "Par ye toh har koi kehta hai. Toh customer maane kiski?"
+  },
+  {
+   "voice": "यही दिक़्क़त Tanishq की थी। उन्नीस सौ छियानवे में Chennai में पहली दुकान खुली।",
+   "caption": "Yahi dikkat Tanishq ki thi. 1996 mein Chennai mein pehli dukaan khuli."
+  },
+  {
+   "voice": "पर लोग सोना अपने पुराने family jeweller से ही लेते थे।",
+   "caption": "Par log sona apne purane family jeweller se hi lete the."
+  },
+  {
+   "voice": "तो Tanishq दुकानों में एक machine लाई, Karatmeter। वो X-ray से बताती थी कि सोना कितना शुद्ध है।",
+   "caption": "Toh Tanishq dukaanon mein ek machine laayi, Karatmeter. Woh X-ray se batati thi ki sona kitna shuddh hai."
+  },
+  {
+   "voice": "लोग अपना पुराना सोना जाँचने लगे। Tata के मुताबिक़, जो बाईस carat होना था, वो औसतन उन्नीस-बीस ही निकला।",
+   "caption": "Log apna purana sona jaanchne lage. Tata ke mutabiq, jo 22 carat hona tha, woh ausatan 19-20 hi nikla."
+  },
+  {
+   "voice": "पर sales फिर भी नहीं बढ़ी। लोग दुखी होकर घर लौट गए।",
+   "caption": "Par sales phir bhi nahi badhi. Log dukhi hokar ghar laut gaye."
+  },
+  {
+   "voice": "क्योंकि machine ने सिर्फ़ बुरी ख़बर दी थी, हल नहीं।",
+   "caption": "Kyunki machine ne sirf buri khabar di thi, hal nahi."
+  },
+  {
+   "voice": "फिर Tanishq ने offer दिया: उन्नीस carat से ऊपर का सोना लाओ, और बाईस carat का गहना ले जाओ। बस बनवाई के पैसे दो।",
+   "caption": "Phir Tanishq ne offer diya: 19 carat se upar ka sona laao, aur 22 carat ka gehna le jaao. Bas banwai ke paise do."
+  },
+  {
+   "voice": "सोने का फ़र्क़ Tanishq ने ख़ुद उठाया, और दुकानें भर गईं।",
+   "caption": "Sone ka farq Tanishq ne khud uthaya, aur dukaanein bhar gayin."
+  },
+  {
+   "voice": "सबक़ ये है: quality बोलिए मत, दिखाइए। और साथ में हल भी दीजिए।",
+   "caption": "Sabaq ye hai: quality boliye mat, dikhaiye. Aur saath mein hal bhi dijiye."
+  },
+  {
+   "voice": "मान लीजिए लता मसाला बनाती हैं। वो customer के सामने पीसकर दिखाएँ, और पहला छोटा packet वापसी की guarantee के साथ दें।",
+   "caption": "Maan lijiye Lata masala banati hain. Woh customer ke saamne peeskar dikhayein, aur pehla chhota packet waapsi ki guarantee ke saath dein."
+  },
+  {
+   "voice": "तो आज सोचिए: आपकी quality का एक सबूत क्या है, जो customer अपनी आँखों से देख सके?",
+   "caption": "Toh aaj sochiye: aapki quality ka ek saboot kya hai, jo customer apni aankhon se dekh sake?"
+  },
+  {
+   "voice": "उसका video बनाइए, और किसी maker दोस्त को भी भेजिए।",
+   "caption": "Uska video banaiye, aur kisi maker dost ko bhi bhejiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "shield",
+   "label": "",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "star",
+     "label": "",
+     "at": "jeeta"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "character",
+   "who": {
+    "name": "Lata",
+    "look": "woman",
+    "skin": "medium",
+    "outfit": "maroon",
+    "apron": true
+   },
+   "expression": "confident",
+   "gesture": "point",
+   "bubble": "Sabse achhi!",
+   "bubble_at": "quality",
+   "change": [
+    {
+     "at": "maane",
+     "expression": "thinking",
+     "gesture": "chin"
+    }
+   ]
+  },
+  {
+   "from_line": 3,
+   "kind": "map",
+   "pins": [
+    {
+     "name": "Chennai",
+     "label": "Pehli dukaan",
+     "at": "Chennai"
+    }
+   ],
+   "route": false,
+   "spread": 0
+  },
+  {
+   "from_line": 4,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "JEWELLER",
+   "crowd": 3,
+   "characters": [
+    {
+     "who": {
+      "name": "Jeweller",
+      "look": "elder_man",
+      "skin": "wheat",
+      "outfit": "maroon",
+      "mustache": true
+     },
+     "x": 35,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "log"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 72,
+     "label": "SONA",
+     "at": "sona"
+    }
+   ]
+  },
+  {
+   "from_line": 5,
+   "kind": "object",
+   "item": "laptop",
+   "label": "X-RAY",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "question",
+     "label": "",
+     "at": "kitna"
+    }
+   ]
+  },
+  {
+   "from_line": 6,
+   "kind": "chart",
+   "type": "bar",
+   "items": [
+    {
+     "label": "Hona tha",
+     "value": 22,
+     "display": "22 carat",
+     "at": "22",
+     "tone": "gain"
+    },
+    {
+     "label": "Nikla (ausat)",
+     "value": 19.5,
+     "display": "19-20",
+     "at": "19-20",
+     "tone": "loss"
+    }
+   ],
+   "highlight": 1
+  },
+  {
+   "from_line": 7,
+   "kind": "character",
+   "who": {
+    "name": "Sunita",
+    "look": "woman",
+    "skin": "wheat",
+    "outfit": "blue"
+   },
+   "expression": "sad",
+   "gesture": "shrug",
+   "bubble": "Ab kya karoon?",
+   "bubble_at": "laut"
+  },
+  {
+   "from_line": 9,
+   "kind": "split",
+   "mode": "then_now",
+   "left": {
+    "label": "Purana sona",
+    "icon": "box",
+    "value": "19 carat+"
+   },
+   "right": {
+    "label": "Naya gehna",
+    "icon": "star",
+    "value": "22 carat"
+   }
+  },
+  {
+   "from_line": 10,
+   "kind": "diorama",
+   "setting": "shop",
+   "time": "day",
+   "sign": "TANISHQ",
+   "crowd": 5,
+   "characters": [
+    {
+     "who": {
+      "name": "Sunita",
+      "look": "woman",
+      "skin": "wheat",
+      "outfit": "blue"
+     },
+     "x": 40,
+     "expression": "happy",
+     "gesture": "cheer",
+     "at": "dukaanein"
+    }
+   ],
+   "props": []
+  },
+  {
+   "from_line": 11,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Bolna",
+    "icon": "megaphone"
+   },
+   "right": {
+    "label": "Dikhana",
+    "icon": "check"
+   }
+  },
+  {
+   "from_line": 12,
+   "kind": "diorama",
+   "setting": "kitchen",
+   "time": "day",
+   "sign": "LATA MASALA",
+   "characters": [
+    {
+     "who": {
+      "name": "Lata",
+      "look": "woman",
+      "skin": "medium",
+      "outfit": "maroon",
+      "apron": true
+     },
+     "x": 33,
+     "expression": "happy",
+     "gesture": "point",
+     "at": "Lata"
+    }
+   ],
+   "props": [
+    {
+     "type": "jar",
+     "x": 62,
+     "label": "MASALA",
+     "at": "peeskar"
+    },
+    {
+     "type": "packet",
+     "x": 84,
+     "label": "GUARANTEE",
+     "at": "guarantee"
+    }
+   ]
+  },
+  {
+   "from_line": 13,
+   "kind": "object",
+   "item": "camera",
+   "label": "SABOOT",
+   "action": "float",
+   "extra": [
+    {
+     "item": "check",
+     "label": "",
+     "at": "dekh"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Machine ne jeeta bharosa",
+  "key": "bharosa",
+  "key_color": "leaf",
+  "item": "shield",
+  "item_label": "",
+  "who": null,
+  "expression": "happy",
+  "stamp": null,
+  "bg": "cream",
+  "tag": "BUSINESS TIP"
+ },
+ "caption": "Tanishq ne sirf 'hum shuddh hain' nahi kaha, machine se dikhaya. Par dukaanein tab bharin jab unhone hal bhi diya: 19 carat se upar ka sona laao, 22 carat ka gehna le jaao, bas banwai do. Ye purana offer tha, aaj ke niyam alag ho sakte hain. Lata sirf ek example hai. Aapki quality ka saboot kya hai? Save karo aur batao.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#tanishq",
+  "#businesstips",
+  "#madeinindia",
+  "#d2cindia",
+  "#brandstory",
+  "#homebusiness"
+ ],
+ "sources": [
+  {
+   "title": "Tata: A Titan of transformation",
+   "url": "https://www.tata.com/newsroom/business/titan-company-india-75-years-independence",
+   "claims": "First Tanishq store in Chennai in 1996; Karatmeter launched 1997; customers tested old gold in store; average purity only 19-20kt instead of 22kt; dislodged blind trust in family jewellers."
+  },
+  {
+   "title": "BloombergQuint: The story of Titan's Tanishq turnaround",
+   "url": "https://www.bloombergquint.com/opinion/the-story-of-titans-tanishq-turnaround",
+   "claims": "Karatmeter alone did not lift sales; customers upset; 19=22 scheme: gold above 19 carat exchanged for 22-carat jewellery for making charges only; Tanishq absorbed the gold cost; stores filled."
+  },
+  {
+   "title": "domain-b: Tanishq reopens Impure to Pure exchange offer (June 2003)",
+   "url": "https://www.domain-b.com/companies/companies_t/tanishq/20030617_reopens.htm",
+   "claims": "Free Karatmeter check, X-ray based; 19k jewellery valued at 22k for exchange; offer also ran the previous year."
+  }
+ ],
+ "_fact_check_notes": "1996 Chennai store and 19-20kt average: Tata (own company figure, so 'Tata ke mutabiq'). X-ray Karatmeter and 19-for-22 exchange: BloombergQuint + domain-b. Sales not rising until the exchange, and stores filling up: BloombergQuint. No year is given for the offer on screen; the first run was around 2002. The reel doesn't say any jeweller cheated on purpose. Caption says it is an old offer. Lata and Sunita are examples. Relevance 4 (customers, growth). Scores: usefulness 4, story pull 5, visual 4, verifiability 4."
+}
