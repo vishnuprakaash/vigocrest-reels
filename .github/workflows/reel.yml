@@ -70,6 +70,8 @@ jobs:
             done
             echo "missing=${MISSING# }" >> "$GITHUB_OUTPUT"
             [ -f "specs/$TODAY.json" ] || skip "No spec for today ($TODAY)."
+            # Reels made ahead of time and already sent to Telegram (their copies may have expired).
+            grep -qx "$TODAY" topics/delivered.txt 2>/dev/null && skip "Today's reel ($TODAY) was already sent to Telegram."
             for r in $(gh api "repos/${{ github.repository }}/actions/artifacts?name=reel-$TODAY&per_page=20" \
                        --jq '.artifacts[] | select(.expired == false) | .workflow_run.id'); do
               [ "$(gh api "repos/${{ github.repository }}/actions/runs/$r" --jq .conclusion)" = "success" ] \
