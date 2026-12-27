@@ -1,0 +1,342 @@
+{
+ "date": "2027-01-01",
+ "title": "Zerodha ne ek service muft kar di. Aap karte?",
+ "topic_id": "zerodha-zero-brokerage",
+ "pillar": "wwyd",
+ "segment": "professionals",
+ "segments": [
+  "professionals",
+  "services"
+ ],
+ "language": "hinglish",
+ "music": "docu-pluck",
+ "lines": [
+  {
+   "voice": "अपनी एक service मुफ़्त कर देंगे आप?",
+   "caption": "Apni ek service muft kar denge aap?"
+  },
+  {
+   "voice": "अगर आप consultant, architect या CA हैं, तो ये सवाल आपने भी सोचा होगा: पहली सलाह के पैसे लूँ, या नहीं?",
+   "caption": "Agar aap consultant, architect ya CA hain, toh ye sawaal aapne bhi socha hoga: pehli salaah ke paise loon, ya nahi?"
+  },
+  {
+   "voice": "नितिन कामत के सामने भी ऐसा ही सवाल था।",
+   "caption": "Nithin Kamath ke saamne bhi aisa hi sawaal tha."
+  },
+  {
+   "voice": "उन्होंने दो हज़ार दस में Zerodha शुरू की, जहाँ लोग shares ख़रीदते और बेचते हैं।",
+   "caption": "Unhone 2010 mein Zerodha shuru ki, jahan log shares khareedte aur bechte hain."
+  },
+  {
+   "voice": "शुरुआत धीमी थी। पहले दस हज़ार customers आने में तीन साल लग गए।",
+   "caption": "Shuruaat dheemi thi. Pehle 10,000 customers aane mein 3 saal lag gaye."
+  },
+  {
+   "voice": "फिर आया दो हज़ार पंद्रह। जो लोग shares ख़रीदकर लंबे समय तक रखते हैं, उनसे fees लें, या छोड़ दें?",
+   "caption": "Phir aaya 2015. Jo log shares khareedkar lambe samay tak rakhte hain, unse fees lein, ya chhod dein?"
+  },
+  {
+   "voice": "आप क्या करते? एक पल सोचिए।",
+   "caption": "Aap kya karte? Ek pal sochiye."
+  },
+  {
+   "voice": "उन्होंने fees छोड़ दी। दिसंबर दो हज़ार पंद्रह से वो service मुफ़्त हो गई।",
+   "caption": "Unhone fees chhod di. December 2015 se woh service muft ho gayi."
+  },
+  {
+   "voice": "पर सब कुछ मुफ़्त नहीं किया। रोज़ trading करने वालों से हर order पर बीस रुपये तक की fees चलती रही।",
+   "caption": "Par sab kuch muft nahi kiya. Roz trading karne walon se har order par ₹20 tak ki fees chalti rahi."
+  },
+  {
+   "voice": "नतीजा: क़रीब एक साल में लगभग नब्बे हज़ार नए लोग जुड़ गए।",
+   "caption": "Nateeja: kareeb ek saal mein lagbhag 90,000 naye log jud gaye."
+  },
+  {
+   "voice": "और दो हज़ार उन्नीस में, active customers के हिसाब से, वो देश की सबसे बड़ी broker बन गई।",
+   "caption": "Aur 2019 mein, active customers ke hisaab se, woh desh ki sabse badi broker ban gayi."
+  },
+  {
+   "voice": "सबक़ ये नहीं कि सब कुछ मुफ़्त कर दो। सबक़ ये है: जो चीज़ भरोसा बनाती है, वो मुफ़्त। जिसमें आपका असली समय लगता है, उसके पूरे पैसे।",
+   "caption": "Sabaq ye nahi ki sab kuch muft kar do. Sabaq ye hai: jo cheez bharosa banati hai, woh muft. Jisme aapka asli samay lagta hai, uske poore paise."
+  },
+  {
+   "voice": "मान लीजिए, कविता एक consultant हैं। पहली पंद्रह minute की call free, और पूरी report की fees पहले से तय।",
+   "caption": "Maan lijiye, Kavita ek consultant hain. Pehli 15 minute ki call free, aur poori report ki fees pehle se tay."
+  },
+  {
+   "voice": "बस अपने profession के rules देख लीजिए, फिर आज ही लिखिए: क्या free, और क्या paid।",
+   "caption": "Bas apne profession ke rules dekh lijiye, phir aaj hi likhiye: kya free, aur kya paid."
+  },
+  {
+   "voice": "आप क्या मुफ़्त करते? Comment में बताइए।",
+   "caption": "Aap kya muft karte? Comment mein bataiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "price_tag",
+   "label": "₹0",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "question",
+     "label": "",
+     "at": "muft"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "character",
+   "who": {
+    "name": "Kavita",
+    "look": "woman",
+    "skin": "wheat",
+    "outfit": "blue",
+    "glasses": true
+   },
+   "expression": "thinking",
+   "gesture": "chin",
+   "bubble": "Paise loon?",
+   "bubble_at": "paise"
+  },
+  {
+   "from_line": 2,
+   "kind": "diorama",
+   "setting": "office",
+   "time": "day",
+   "sign": "ZERODHA",
+   "characters": [
+    {
+     "who": {
+      "name": "Nithin",
+      "look": "man",
+      "skin": "medium",
+      "outfit": "leaf",
+      "beard": true
+     },
+     "x": 35,
+     "expression": "thinking",
+     "gesture": "chin",
+     "at": "Nithin",
+     "change": [
+      {
+       "at": "shuru",
+       "expression": "happy",
+       "gesture": "wave"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "laptop",
+     "x": 72,
+     "label": "SHARES",
+     "at": "shares"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "counter",
+   "from": 0,
+   "to": 10000,
+   "prefix": "",
+   "suffix": "",
+   "label": "customers, 3 saal mein",
+   "at": "10,000",
+   "duration": 2.2,
+   "tone": "neutral"
+  },
+  {
+   "from_line": 5,
+   "kind": "split",
+   "mode": "choice",
+   "question": "Aap kya karte?",
+   "question_at": "kya",
+   "left": {
+    "label": "Fees lo",
+    "icon": "rupee"
+   },
+   "right": {
+    "label": "Muft kar do",
+    "icon": "heart"
+   },
+   "reveal": {
+    "side": "right",
+    "at": "Unhone",
+    "text": "Fees chhod di"
+   }
+  },
+  {
+   "from_line": 8,
+   "kind": "money",
+   "boxes": [
+    {
+     "label": "Roz trading",
+     "icon": "person"
+    },
+    {
+     "label": "Zerodha",
+     "icon": "cashbox",
+     "value": "₹20 tak",
+     "value_at": "₹20",
+     "tone": "gain"
+    }
+   ],
+   "flows": [
+    {
+     "from": 0,
+     "to": 1,
+     "at": "order",
+     "item": "coin",
+     "count": 6,
+     "label": "FEES"
+    }
+   ]
+  },
+  {
+   "from_line": 9,
+   "kind": "counter",
+   "from": 0,
+   "to": 90000,
+   "prefix": "",
+   "suffix": "",
+   "label": "naye log",
+   "at": "90,000",
+   "duration": 1.8,
+   "tone": "gain"
+  },
+  {
+   "from_line": 10,
+   "kind": "object",
+   "item": "trophy",
+   "label": "2019",
+   "action": "zoom"
+  },
+  {
+   "from_line": 11,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Bharosa",
+    "icon": "handshake",
+    "value": "Muft"
+   },
+   "right": {
+    "label": "Asli samay",
+    "icon": "clock",
+    "value": "Poore paise"
+   }
+  },
+  {
+   "from_line": 12,
+   "kind": "diorama",
+   "setting": "office",
+   "time": "day",
+   "sign": "CONSULTANT",
+   "characters": [
+    {
+     "who": {
+      "name": "Kavita",
+      "look": "woman",
+      "skin": "wheat",
+      "outfit": "blue",
+      "glasses": true
+     },
+     "x": 33,
+     "expression": "confident",
+     "gesture": "point",
+     "at": "Kavita"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "x": 62,
+     "label": "FREE",
+     "at": "15"
+    },
+    {
+     "type": "doc",
+     "x": 84,
+     "label": "PAID",
+     "at": "report"
+    }
+   ]
+  },
+  {
+   "from_line": 13,
+   "kind": "object",
+   "item": "ledger",
+   "label": "FREE / PAID",
+   "action": "float",
+   "extra": [
+    {
+     "item": "check",
+     "label": "",
+     "at": "likhiye"
+    }
+   ]
+  },
+  {
+   "from_line": 14,
+   "kind": "character",
+   "who": {
+    "name": "Kavita",
+    "look": "woman",
+    "skin": "wheat",
+    "outfit": "blue",
+    "glasses": true
+   },
+   "expression": "happy",
+   "gesture": "wave",
+   "bubble": "Aap batao!",
+   "bubble_at": "Comment"
+  }
+ ],
+ "cover": {
+  "title": "Muft karke number one?",
+  "key": "Muft",
+  "key_color": "leaf",
+  "item": "price_tag",
+  "item_label": "₹0",
+  "who": null,
+  "expression": "thinking",
+  "stamp": null,
+  "bg": "forest",
+  "tag": "AAP KYA KARENGE?"
+ },
+ "caption": "December 2015 mein Zerodha ne lambe samay wale investors ke liye brokerage muft kar di, par roz trading karne walon se fees leti rahi. Jo bharosa banaye woh muft, jo asli samay le uske poore paise. Kavita sirf ek example hai, aur ye investment ki salaah nahi hai. Aap apni kaun si service muft karte? Comment mein batao.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#zerodha",
+  "#consultant",
+  "#businessstory",
+  "#pricing",
+  "#freelanceindia",
+  "#aapkyakarenge"
+ ],
+ "sources": [
+  {
+   "title": "Zerodha: Going zero brokerage (30 Nov 2015)",
+   "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage",
+   "claims": "Equity delivery brokerage free for retail investors from 1 December 2015; F&O and intraday stay at ₹20 or 0.01%, whichever is lower."
+  },
+  {
+   "title": "Inc42: From 10K users in first 3 years to 1.9 lakh (Dec 2016)",
+   "url": "https://inc42.com/startups/zerodha-startup/",
+   "claims": "Three years to the first 10,000 customers; free equity investing from December 2015 brought in about 90K people; ₹20 on F&O and intraday continues."
+  },
+  {
+   "title": "Business Today: Zerodha, Upstox and traditional broking (Dec 2020)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/zerodha-upstox-demolish-traditional-broking-biz-customers-the-ultimate-winners-280271-2020-12-02",
+   "claims": "Zero brokerage on delivery from December 2015; largest broker by active NSE clients, passing ICICI Securities in 2019."
+  }
+ ],
+ "_fact_check_notes": "Zero brokerage date: Zerodha + Inc42 + Business Today. ₹20 cap: Zerodha + Inc42 (said 'tak' because it was ₹20 or 0.01%, whichever is lower, in 2015). 2010 start: Inc42 + Entrepreneur India. 10,000 customers in 3 years and about 90,000 joining: Inc42 only (founder interview), so 'kareeb/lagbhag'. Largest by active clients in 2019: Business Today; stated as 2019, not as today's rank. Growth is not claimed to come only from the free offer. Kavita is an example; professional bodies limit how some professions advertise, so the reel says check your rules. Relevance 4 (customers, income). Scores: usefulness 4, story pull 4, visual 4, verifiability 5."
+}

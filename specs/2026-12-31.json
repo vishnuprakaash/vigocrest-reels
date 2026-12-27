@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-31",
+ "title": "Aadhi kamai band karke badi hui Urban Company",
+ "topic_id": "urban-company-dropped-leads",
+ "pillar": "tips",
+ "segment": "services",
+ "segments": [
+  "services",
+  "home",
+  "professionals"
+ ],
+ "language": "hinglish",
+ "music": "lofi-warm",
+ "lines": [
+  {
+   "voice": "आधी कमाई ख़ुद बंद कर दी। क्यों?",
+   "caption": "Aadhi kamai khud band kar di. Kyun?"
+  },
+  {
+   "voice": "अगर आप AC repair, salon या plumbing का काम करते हैं, तो इस फ़ैसले में आपके लिए एक सीधी tip है।",
+   "caption": "Agar aap AC repair, salon ya plumbing ka kaam karte hain, toh is faisle mein aapke liye ek seedhi tip hai."
+  },
+  {
+   "voice": "दो हज़ार चौदह में अभिराज सिंह भाल, राघव चंद्रा और वरुण खेतान ने UrbanClap शुरू किया।",
+   "caption": "2014 mein Abhiraj Singh Bhal, Raghav Chandra aur Varun Khaitan ne UrbanClap shuru kiya."
+  },
+  {
+   "voice": "आप app पर काम बताते, और app आपको तीन से पाँच लोगों के नाम दे देता।",
+   "caption": "Aap app par kaam batate, aur app aapko 3 se 5 logon ke naam de deta."
+  },
+  {
+   "voice": "फिर quote माँगो, मोलभाव करो, और उम्मीद करो कि काम ठीक हो।",
+   "caption": "Phir quote maango, molbhaav karo, aur ummeed karo ki kaam theek ho."
+  },
+  {
+   "voice": "साथ में एक दूसरा तरीक़ा भी चल रहा था। दाम पहले से साफ़, काम का तरीक़ा तय, और आदमी सीधा घर पर।",
+   "caption": "Saath mein ek doosra tareeka bhi chal raha tha. Daam pehle se saaf, kaam ka tareeka tay, aur aadmi seedha ghar par."
+  },
+  {
+   "voice": "दोनों से कमाई लगभग आधी-आधी थी।",
+   "caption": "Dono se kamai lagbhag aadhi-aadhi thi."
+  },
+  {
+   "voice": "पर customer लौटकर दूसरे वाले पर ज़्यादा आ रहे थे।",
+   "caption": "Par customer lautkar doosre wale par zyada aa rahe the."
+  },
+  {
+   "voice": "तो दो हज़ार अठारह में उन्होंने नामों वाला business बंद करने का फ़ैसला किया, यानी क़रीब आधी कमाई छोड़ दी।",
+   "caption": "Toh 2018 mein unhone naamon wala business band karne ka faisla kiya, yaani kareeb aadhi kamai chhod di."
+  },
+  {
+   "voice": "जो काम एक जैसे तरीक़े से नहीं हो सकते थे, जैसे शादी की photography, वो भी हटा दिए।",
+   "caption": "Jo kaam ek jaise tareeke se nahi ho sakte the, jaise shaadi ki photography, woh bhi hata diye."
+  },
+  {
+   "voice": "तीन साल बाद, दो हज़ार इक्कीस में, वही company unicorn बन गई। आज नाम है Urban Company।",
+   "caption": "3 saal baad, 2021 mein, wahi company unicorn ban gayi. Aaj naam hai Urban Company."
+  },
+  {
+   "voice": "सबक़ ये है: customer को सबसे सस्ता आदमी नहीं, सबसे साफ़ जवाब चाहिए। कितना लगेगा, और क्या-क्या होगा?",
+   "caption": "Sabaq ye hai: customer ko sabse sasta aadmi nahi, sabse saaf jawab chahiye. Kitna lagega, aur kya-kya hoga?"
+  },
+  {
+   "voice": "तो आज अपने पाँच सबसे आम काम लिखिए। हर एक के आगे दाम, और उसमें क्या शामिल है।",
+   "caption": "Toh aaj apne 5 sabse aam kaam likhiye. Har ek ke aage daam, aur usme kya shamil hai."
+  },
+  {
+   "voice": "उसकी एक photo WhatsApp पर डाल दीजिए, ताकि अगला customer पूछने से पहले ही जान ले।",
+   "caption": "Uski ek photo WhatsApp par daal dijiye, taaki agla customer poochhne se pehle hi jaan le."
+  },
+  {
+   "voice": "और ये बात किसी service वाले दोस्त को भेजिए।",
+   "caption": "Aur ye baat kisi service wale dost ko bhejiye."
+  }
+ ],
+ "scenes": [
+  {
+   "from_line": 0,
+   "kind": "object",
+   "item": "cashbox",
+   "label": "KAMAI",
+   "action": "slam",
+   "extra": [
+    {
+     "item": "scissors",
+     "label": "",
+     "at": "band"
+    }
+   ]
+  },
+  {
+   "from_line": 1,
+   "kind": "character",
+   "who": {
+    "name": "Imran",
+    "look": "man",
+    "skin": "medium",
+    "outfit": "blue",
+    "cap": true
+   },
+   "expression": "thinking",
+   "gesture": "chin",
+   "bubble": "Mere liye tip?",
+   "bubble_at": "tip"
+  },
+  {
+   "from_line": 2,
+   "kind": "diorama",
+   "setting": "office",
+   "time": "day",
+   "sign": "URBANCLAP",
+   "characters": [
+    {
+     "who": {
+      "name": "Abhiraj",
+      "look": "young_man",
+      "skin": "wheat",
+      "outfit": "maroon",
+      "glasses": true
+     },
+     "x": 22,
+     "expression": "happy",
+     "gesture": "wave",
+     "at": "Abhiraj"
+    },
+    {
+     "who": {
+      "name": "Raghav",
+      "look": "young_man",
+      "skin": "medium",
+      "outfit": "blue"
+     },
+     "x": 50,
+     "expression": "happy",
+     "gesture": "none",
+     "at": "Raghav"
+    },
+    {
+     "who": {
+      "name": "Varun",
+      "look": "young_man",
+      "skin": "wheat",
+      "outfit": "leaf",
+      "beard": true
+     },
+     "x": 78,
+     "expression": "happy",
+     "gesture": "none",
+     "at": "Varun"
+    }
+   ],
+   "props": []
+  },
+  {
+   "from_line": 3,
+   "kind": "object",
+   "item": "phone",
+   "label": "NAAM",
+   "action": "zoom",
+   "extra": [
+    {
+     "item": "question",
+     "label": "",
+     "at": "naam"
+    }
+   ]
+  },
+  {
+   "from_line": 4,
+   "kind": "character",
+   "who": {
+    "name": "Meena",
+    "look": "woman",
+    "skin": "medium",
+    "outfit": "maroon"
+   },
+   "expression": "worried",
+   "gesture": "shrug",
+   "bubble": "Kitna loge?",
+   "bubble_at": "quote"
+  },
+  {
+   "from_line": 5,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Naam lo",
+    "icon": "question",
+    "value": "Molbhaav"
+   },
+   "right": {
+    "label": "Seedhi booking",
+    "icon": "check",
+    "value": "Daam saaf"
+   }
+  },
+  {
+   "from_line": 6,
+   "kind": "chart",
+   "type": "bar",
+   "items": [
+    {
+     "label": "Naam wala",
+     "value": 50,
+     "display": "~50%",
+     "tone": "neutral",
+     "at": "Dono"
+    },
+    {
+     "label": "Booking wala",
+     "value": 50,
+     "display": "~50%",
+     "tone": "gain",
+     "at": "kamai"
+    }
+   ],
+   "highlight": 1
+  },
+  {
+   "from_line": 8,
+   "kind": "object",
+   "item": "shutter",
+   "label": "NAAM WALA",
+   "action": "slam",
+   "stamp": "BAND",
+   "stamp_at": "band"
+  },
+  {
+   "from_line": 10,
+   "kind": "timeline",
+   "events": [
+    {
+     "year": "2018",
+     "label": "Aadhi kamai chhodi",
+     "icon": "scissors",
+     "at": "3",
+     "tone": "down"
+    },
+    {
+     "year": "2021",
+     "label": "Unicorn",
+     "icon": "trophy",
+     "at": "2021",
+     "tone": "up"
+    }
+   ]
+  },
+  {
+   "from_line": 11,
+   "kind": "split",
+   "mode": "vs",
+   "left": {
+    "label": "Sabse sasta",
+    "icon": "price_tag"
+   },
+   "right": {
+    "label": "Sabse saaf",
+    "icon": "check"
+   }
+  },
+  {
+   "from_line": 12,
+   "kind": "chart",
+   "type": "bar",
+   "prefix": "₹",
+   "items": [
+    {
+     "label": "AC service",
+     "value": 599,
+     "display": "₹599",
+     "at": "kaam",
+     "tone": "gain"
+    },
+    {
+     "label": "Gas check",
+     "value": 349,
+     "display": "₹349",
+     "at": "Har",
+     "tone": "gain"
+    },
+    {
+     "label": "Fitting",
+     "value": 1299,
+     "display": "₹1,299",
+     "at": "daam",
+     "tone": "gain"
+    }
+   ],
+   "title": "Misaal: rate card"
+  },
+  {
+   "from_line": 13,
+   "kind": "character",
+   "who": {
+    "name": "Imran",
+    "look": "man",
+    "skin": "medium",
+    "outfit": "blue",
+    "cap": true
+   },
+   "expression": "happy",
+   "gesture": "cheer",
+   "bubble": "Rate card ready!",
+   "bubble_at": "photo",
+   "props": [
+    {
+     "type": "phone",
+     "label": "RATES",
+     "at": "WhatsApp"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "title": "Aadhi kamai band kar di",
+  "key": "band",
+  "key_color": "red",
+  "item": "cashbox",
+  "item_label": "KAMAI",
+  "who": null,
+  "expression": "shocked",
+  "stamp": "50%",
+  "bg": "cream",
+  "tag": "BUSINESS TIP"
+ },
+ "caption": "UrbanClap ke founders ne 2018 mein apni kareeb aadhi kamai wala model band kiya, kyunki customers saaf daam aur tay tareeke wali booking par zyada laut rahe the. Aaj wahi Urban Company hai. Imran aur uske rates sirf ek example hain. Aapke 5 sabse aam kaam ka rate card bana hai? Save karo aur kisi service wale dost ko bhejo.",
+ "hashtags": [
+  "#smallbusiness",
+  "#vigocrest",
+  "#urbancompany",
+  "#localbusiness",
+  "#businesstips",
+  "#acrepair",
+  "#salonowner",
+  "#startupstory"
+ ],
+ "sources": [
+  {
+   "title": "YourStory: UrbanClap to Urban Company product roadmap",
+   "url": "https://yourstory.com/2021/03/product-roadmap-urban-company-home-services-startup-survived-test-time",
+   "claims": "Founded 2014; 'connect' model matched customers with 3-5 professionals; revenue roughly 50/50 with the standardised booking model; NPS and retention favoured booking; price transparency and guaranteed fulfilment; lead-gen model shut."
+  },
+  {
+   "title": "Outlook Business: 90% of what we did didn't work",
+   "url": "https://www.outlookbusiness.com/corporate/90-of-what-we-did-didnt-work-6347",
+   "claims": "Started 2014; in 2018 cut non-standardised services such as wedding photography, losing 50 per cent of revenue (Khaitan); unicorn in April 2021."
+  },
+  {
+   "title": "Seed to Scale (Accel): the UrbanClap pivot",
+   "url": "https://www.seedtoscale.com/legendary-pivots-internal",
+   "claims": "Open marketplace was about 50% of sales; January 2018 board meeting: shut it."
+  }
+ ],
+ "_fact_check_notes": "2014 start, about 50% of revenue given up and the 2018 timing: Outlook Business + Seed to Scale (Accel, an investor), with the 50/50 split also in YourStory. 3-5 names, better retention and price transparency are from YourStory only (product head interview). Founders' names: YourStory 2022. Unicorn April 2021: Outlook Business (YourStory puts it a few months earlier or later depending on the round), said as '2021'. One source dates the full shutdown to 2019, so the reel says the decision was taken in 2018. Imran and the rate-card prices are an example, labelled on screen (Misaal) and in the caption. Relevance 5 (customers, income). Scores: usefulness 5, story pull 5, visual 4, verifiability 4."
+}

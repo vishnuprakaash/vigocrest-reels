@@ -153,7 +153,7 @@ export const Counter = ({ sc, t, at, bg }: SP) => {
       </Svg>
       <div style={{ position: "absolute", left: 0, right: 0, top: sc.icon ? 800 : 720, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: fs,
         letterSpacing: -4, color: col, transform: `translateX(${shake}px) scale(${0.85 + 0.15 * s})`, opacity: s }}>{txt}</div>
-      {sc.label && <Label x={80} y={(sc.icon ? 800 : 720) + fs * 1.15} w={920} text={sc.label} size={54} bg={bg} />}
+      {sc.label && <Label x={80} y={(sc.icon ? 800 : 720) + fs * 1.4} w={920} text={sc.label} size={54} bg={bg} />}
     </>
   );
 };
