@@ -59,6 +59,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'specs/*.json' | grep -qx "specs/$TODAY.json" \
               || skip "This push has no spec for today ($TODAY); each spec renders on its own day."
+            grep -qx "$TODAY" topics/delivered.txt 2>/dev/null && skip "Today's reel ($TODAY) was already sent to Telegram."
             SPEC="specs/$TODAY.json"
           fi
           if [ "${{ github.event_name }}" = "schedule" ]; then
