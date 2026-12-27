@@ -1,0 +1,28 @@
+name: Listen to 3 Jan, 33-52 s (temporary)
+on:
+  push:
+    branches: [claude/project-thread-0f7ufj]
+    paths: [".github/workflows/tmp-listen.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: week-2027-01-03, path: w, run-id: 52128514079, github-token: "${{ github.token }}" }
+      - run: |
+          pip install -q faster-whisper soundfile numpy
+          python - <<'P'
+          import soundfile as sf, numpy as np
+          from faster_whisper import WhisperModel
+          a,sr=sf.read("w/voice.wav",dtype="float32")
+          m=WhisperModel("small",compute_type="int8")
+          for s,e in ((33,42),(33,52)):
+              b=a[int(s*sr):int(e*sr)]; b=np.interp(np.arange(0,len(b)/sr,1/16000),np.arange(len(b))/sr,b).astype(np.float32)
+              for l in ("hi","en"): print("HEARD",s,e,l," ".join(x.text for x in m.transcribe(b,language=l)[0]))
+          P
